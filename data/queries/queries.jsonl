@@ -1,0 +1,41 @@
+{"query_id": "q01", "required_criteria": {"classification": "Painting"}, "split": "test", "text": "a portrait of a man in a dark coat with a white collar"}
+{"query_id": "q02", "required_criteria": {"classification": "Painting"}, "split": "test", "text": "a portrait painting of a woman in an elegant dress"}
+{"query_id": "q03", "split": "test", "text": "ballet dancers in pink and green costumes"}
+{"query_id": "q04", "required_criteria": {"medium_contains": "Bronze"}, "split": "val", "text": "a bronze sculpture of a dancing woman"}
+{"query_id": "q05", "split": "val", "text": "a stormy sea with a waterspout over the ocean"}
+{"query_id": "q06", "split": "test", "text": "a mountain landscape with a lake"}
+{"query_id": "q07", "required_criteria": {"culture_contains": "China"}, "split": "test", "text": "a Chinese hanging scroll of mountains and streams painted in ink"}
+{"query_id": "q08", "required_criteria": {"culture_contains": "Japan"}, "split": "test", "text": "a Japanese painting of a tiger"}
+{"query_id": "q09", "split": "test", "text": "cherry blossoms in bloom"}
+{"query_id": "q10", "required_criteria": {"classification": "Ceramics"}, "split": "val", "text": "a porcelain figurine of a dancing couple"}
+{"query_id": "q11", "required_criteria": {"classification": "Ceramics"}, "split": "val", "text": "a porcelain cup and saucer with painted decoration"}
+{"query_id": "q12", "required_criteria": {"medium_contains": "Silver"}, "split": "val", "text": "a silver teapot"}
+{"query_id": "q13", "split": "val", "text": "silver spoons"}
+{"query_id": "q14", "split": "test", "text": "a sugar bowl with a lid"}
+{"query_id": "q15", "required_criteria": {"artist_contains": "Chippendale"}, "split": "test", "text": "a design drawing of chairs and furniture"}
+{"query_id": "q16", "required_criteria": {"classification": "Drawings"}, "split": "test", "text": "an architectural drawing of a building facade"}
+{"query_id": "q17", "required_criteria": {"classification": "Photographs"}, "split": "test", "text": "a black and white photograph of a rocky canyon"}
+{"query_id": "q18", "split": "test", "text": "a photograph of a waterfall in a forest"}
+{"query_id": "q19", "required_criteria": {"classification": "Photographs", "date_before": 1900}, "split": "test", "text": "a studio portrait photograph of a standing person"}
+{"query_id": "q20", "split": "test", "text": "an old photograph of ancient ruins and columns"}
+{"query_id": "q21", "required_criteria": {"classification": "Sculpture"}, "split": "test", "text": "a marble bust of a man"}
+{"query_id": "q22", "split": "val", "text": "a marble portrait bust of a young girl"}
+{"query_id": "q23", "split": "val", "text": "a terracotta sculpture of a woman holding fruit"}
+{"query_id": "q24", "split": "val", "text": "a winged angel carved in wood"}
+{"query_id": "q25", "split": "test", "text": "a figure of a horse galloping"}
+{"query_id": "q26", "required_criteria": {"date_before": 1900}, "split": "test", "text": "a hound dog painted in oil"}
+{"query_id": "q27", "split": "val", "text": "a still life with flowers in a vase"}
+{"query_id": "q28", "split": "test", "text": "a still life of fruit"}
+{"query_id": "q29", "required_criteria": {"date_before": 1700}, "split": "val", "text": "the dead Christ mourned by grieving figures"}
+{"query_id": "q30", "required_criteria": {"classification": "Prints"}, "split": "test", "text": "an engraving of a saint holding a book"}
+{"query_id": "q31", "required_criteria": {"classification": "Prints"}, "split": "val", "text": "an etching of a street vendor selling goods"}
+{"query_id": "q32", "required_criteria": {"classification": "Textiles"}, "split": "val", "text": "a woven silk textile with a floral pattern"}
+{"query_id": "q33", "split": "test", "text": "a ship sailing into a harbor"}
+{"query_id": "q34", "split": "val", "text": "a winter street scene with snow"}
+{"query_id": "q35", "split": "test", "text": "lions in a rocky landscape"}
+{"query_id": "q36", "split": "val", "text": "a moonlit castle at night"}
+{"query_id": "q37", "split": "test", "text": "a portrait of George Washington"}
+{"query_id": "q38", "required_criteria": {"classification": "Prints", "culture_contains": "China"}, "split": "test", "text": "a woodblock print page of bamboo and flowers from a Chinese painting manual"}
+{"query_id": "q39", "split": "test", "text": "a dying stag lying on the ground"}
+{"adversarial": true, "query_id": "adv01", "required_criteria": {"date_before": 1800}, "split": "test", "text": "ballet dancers in pink and green tutus, painted before 1800"}
+{"adversarial": true, "query_id": "adv02", "required_criteria": {"artist_contains": "Rodin"}, "split": "test", "text": "a bronze sculpture of a dancing woman by Auguste Rodin"}
