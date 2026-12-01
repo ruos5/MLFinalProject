@@ -1,0 +1,93 @@
+{
+  "GalleryNumber": "",
+  "accessionNumber": "2024.89.2",
+  "accessionYear": "2024",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/as/original/LC-2024_89_2_bt-002.jpg"
+  ],
+  "artistAlphaSort": "Unidentified artist",
+  "artistBeginDate": "",
+  "artistDisplayBio": "",
+  "artistDisplayName": "Unidentified artist",
+  "artistEndDate": "",
+  "artistGender": "",
+  "artistNationality": "",
+  "artistPrefix": "",
+  "artistRole": "Artist",
+  "artistSuffix": ", Korean",
+  "artistULAN_URL": "",
+  "artistWikidata_URL": "",
+  "city": "",
+  "classification": "Paintings",
+  "constituents": [
+    {
+      "constituentID": 37502,
+      "constituentULAN_URL": "",
+      "constituentWikidata_URL": "",
+      "gender": "",
+      "name": "Unidentified artist",
+      "role": "Artist"
+    }
+  ],
+  "country": "",
+  "county": "",
+  "creditLine": "Gift of the children of Lea R. Sneider, 2024",
+  "culture": "Korea",
+  "department": "Asian Art",
+  "dimensions": "Image: 33 × 39 in. (83.8 × 99.1 cm)\r\nFramed: 37 × 49 in. (94 × 124.5 cm)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 93.98019,
+        "Width": 124.46025
+      },
+      "elementName": "Framed"
+    },
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 83.82017,
+        "Width": 99.060196
+      },
+      "elementName": "Image"
+    }
+  ],
+  "medium": "Framed painting; ink and color on silk",
+  "metadataDate": "2026-02-18T04:57:56.22Z",
+  "objectBeginDate": 1867,
+  "objectDate": "late 19th century",
+  "objectEndDate": 1899,
+  "objectID": 853891,
+  "objectName": "Painting",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/853891",
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q126118993",
+  "period": "Joseon dynasty (1392–1910)",
+  "portfolio": "",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/as/original/LC-2024_89_2_at-002.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/LC-2024_89_2_at-002.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": [
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300249063",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q19939",
+      "term": "Tigers"
+    }
+  ],
+  "title": "Mountain god with tiger"
+}

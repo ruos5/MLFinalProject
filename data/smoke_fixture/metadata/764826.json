@@ -1,0 +1,90 @@
+{
+  "GalleryNumber": "",
+  "accessionNumber": "2017.69.31",
+  "accessionYear": "2017",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/ph/original/DP-15801-154.jpg"
+  ],
+  "artistAlphaSort": "Courret, Eugenio",
+  "artistBeginDate": "1839",
+  "artistDisplayBio": "French, 1839–1920, active Peru, 1860–1887",
+  "artistDisplayName": "Eugenio Courret",
+  "artistEndDate": "1920",
+  "artistGender": "",
+  "artistNationality": "French",
+  "artistPrefix": "",
+  "artistRole": "Artist",
+  "artistSuffix": "",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500036770",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q5408267",
+  "city": "",
+  "classification": "Photographs",
+  "constituents": [
+    {
+      "constituentID": 200705,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500036770",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q5408267",
+      "gender": "",
+      "name": "Eugenio Courret",
+      "role": "Artist"
+    }
+  ],
+  "country": "",
+  "county": "",
+  "creditLine": "The Horace W. Goldsmith Foundation Fund, through Joyce and Robert Menschel, 2017",
+  "culture": "",
+  "department": "Photographs",
+  "dimensions": "Image: 9.0 x 5.5 cm\nMount: 10.5 x 6.3 cm",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 10.16002,
+        "Width": 6.350013
+      },
+      "elementName": "Overall"
+    }
+  ],
+  "medium": "Albumen silver print",
+  "metadataDate": "2025-05-06T04:49:05.27Z",
+  "objectBeginDate": 1860,
+  "objectDate": "1860s–70s",
+  "objectEndDate": 1879,
+  "objectID": 764826,
+  "objectName": "Carte-de-visite",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/764826",
+  "objectWikidata_URL": "",
+  "period": "",
+  "portfolio": "",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/ph/original/DP-15801-153.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ph/web-large/DP-15801-153.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": [
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300025928",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q8441",
+      "term": "Men"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300015637",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q134307",
+      "term": "Portraits"
+    }
+  ],
+  "title": "[Studio Portrait: Two Men, one with Box Tied to his Back, Lima]"
+}

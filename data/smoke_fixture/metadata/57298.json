@@ -1,0 +1,85 @@
+{
+  "GalleryNumber": "",
+  "accessionNumber": "56.124.5",
+  "accessionYear": "1956",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/as/original/56_124_5_d1.jpg"
+  ],
+  "artistAlphaSort": "Shibata Zeshin",
+  "artistBeginDate": "1807",
+  "artistDisplayBio": "Japanese, 1807–1891",
+  "artistDisplayName": "Shibata Zeshin",
+  "artistEndDate": "1891",
+  "artistGender": "",
+  "artistNationality": "Japanese",
+  "artistPrefix": "",
+  "artistRole": "Artist",
+  "artistSuffix": "",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500325954",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q2386947",
+  "city": "",
+  "classification": "Paintings",
+  "constituents": [
+    {
+      "constituentID": 165386,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500325954",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q2386947",
+      "gender": "",
+      "name": "Shibata Zeshin",
+      "role": "Artist"
+    }
+  ],
+  "country": "",
+  "county": "",
+  "creditLine": "Funds from various donors, by exchange, 1956",
+  "culture": "Japan",
+  "department": "Asian Art",
+  "dimensions": "14 x 2 1/2 in. (35.6 x 6.4 cm)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 35.6,
+        "Width": 6.4
+      },
+      "elementName": "Overall"
+    }
+  ],
+  "medium": "Painting; ink and color on paper (tanzaku)",
+  "metadataDate": "2025-03-06T04:54:30Z",
+  "objectBeginDate": 1807,
+  "objectDate": "19th century",
+  "objectEndDate": 1891,
+  "objectID": 57298,
+  "objectName": "Painting",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/57298",
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q78724396",
+  "period": "",
+  "portfolio": "",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/as/original/56_124_5_O1.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/56_124_5_O1.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": [
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300211087",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q168658",
+      "term": "Dolls"
+    }
+  ],
+  "title": "Dolls (Tate-bina)"
+}

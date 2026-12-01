@@ -1,0 +1,85 @@
+{
+  "GalleryNumber": "",
+  "accessionNumber": "20.40.1(2)",
+  "accessionYear": "1920",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/dp/original/DP-14278-002.jpg"
+  ],
+  "artistAlphaSort": "Chippendale, Thomas",
+  "artistBeginDate": "1718",
+  "artistDisplayBio": "British, baptised Otley, West Yorkshire 1718–1779 London",
+  "artistDisplayName": "Thomas Chippendale",
+  "artistEndDate": "1779",
+  "artistGender": "",
+  "artistNationality": "British",
+  "artistPrefix": "",
+  "artistRole": "Artist",
+  "artistSuffix": "",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500015768",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q314278",
+  "city": "London",
+  "classification": "Drawings",
+  "constituents": [
+    {
+      "constituentID": 161434,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500015768",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q314278",
+      "gender": "",
+      "name": "Thomas Chippendale",
+      "role": "Artist"
+    }
+  ],
+  "country": "",
+  "county": "",
+  "creditLine": "Rogers Fund, 1920",
+  "culture": "",
+  "department": "Drawings and Prints",
+  "dimensions": "sheet: 14 1/8 x 8 7/8 in. (35.9 x 22.5 cm)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "Published in",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 35.87757,
+        "Width": 22.542545
+      },
+      "elementName": "Sheet"
+    }
+  ],
+  "medium": "Black ink and gray wash",
+  "metadataDate": "2025-03-15T04:53:58.313Z",
+  "objectBeginDate": 1753,
+  "objectDate": "1753",
+  "objectEndDate": 1753,
+  "objectID": 390478,
+  "objectName": "Drawing Ornament and Architecture",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/390478",
+  "objectWikidata_URL": "",
+  "period": "",
+  "portfolio": "",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP104115.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/dp/web-large/DP104115.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": [
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300001571",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q4817",
+      "term": "Columns"
+    }
+  ],
+  "title": "The General Proportion of the Doric Order, in Chippendale Drawings, Vol. I"
+}

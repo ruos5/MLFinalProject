@@ -1,0 +1,99 @@
+{
+  "GalleryNumber": "",
+  "accessionNumber": "56.597.40(15)",
+  "accessionYear": "1956",
+  "additionalImages": [],
+  "artistAlphaSort": "Swanenburg, Willem van",
+  "artistBeginDate": "1581",
+  "artistDisplayBio": "Netherlandish, ca. 1581/82–1612",
+  "artistDisplayName": "Willem van Swanenburg",
+  "artistEndDate": "1612",
+  "artistGender": "",
+  "artistNationality": "Netherlandish",
+  "artistPrefix": "",
+  "artistRole": "Artist",
+  "artistSuffix": "",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500005645",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q1961244",
+  "city": "",
+  "classification": "Prints",
+  "constituents": [
+    {
+      "constituentID": 90389,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500005645",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q1961244",
+      "gender": "",
+      "name": "Willem van Swanenburg",
+      "role": "Artist"
+    },
+    {
+      "constituentID": 166028,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500014644",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q541644",
+      "gender": "",
+      "name": "After Joachim Wtewael",
+      "role": "Artist"
+    },
+    {
+      "constituentID": 98280,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500001140",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q29422046",
+      "gender": "",
+      "name": "Christoffel van Sichem I",
+      "role": "Publisher"
+    }
+  ],
+  "country": "",
+  "county": "",
+  "creditLine": "The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1956",
+  "culture": "",
+  "department": "Drawings and Prints",
+  "dimensions": "Sheet: 12 3/16 × 15 1/16 in. (30.9 × 38.3 cm)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 30.9,
+        "Width": 38.3
+      },
+      "elementName": "Sheet"
+    }
+  ],
+  "medium": "Engraving",
+  "metadataDate": "2025-04-16T04:58:43.807Z",
+  "objectBeginDate": 1606,
+  "objectDate": "1606",
+  "objectEndDate": 1606,
+  "objectID": 650766,
+  "objectName": "Print",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/650766",
+  "objectWikidata_URL": "",
+  "period": "",
+  "portfolio": "Thronus Justitiae, tredecim pulcherrimus tabulis...",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP836868.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/dp/web-large/DP836868.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": [
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/ia/901001027",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q1821239",
+      "term": "Last Judgement"
+    }
+  ],
+  "title": "The Last Judgment, plate 13 from \"Thronus Justitiae, tredecim pulcherrimus tabulis...\""
+}

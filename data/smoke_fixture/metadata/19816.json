@@ -1,0 +1,93 @@
+{
+  "GalleryNumber": "",
+  "accessionNumber": "2008.243",
+  "accessionYear": "2008",
+  "additionalImages": [],
+  "artistAlphaSort": "Pratt, Matthew",
+  "artistBeginDate": "1734",
+  "artistDisplayBio": "1734–1805",
+  "artistDisplayName": "Matthew Pratt",
+  "artistEndDate": "1805",
+  "artistGender": "",
+  "artistNationality": "American",
+  "artistPrefix": "",
+  "artistRole": "Artist",
+  "artistSuffix": "",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500022721",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q6791089",
+  "city": "",
+  "classification": "",
+  "constituents": [
+    {
+      "constituentID": 2813,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500022721",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q6791089",
+      "gender": "",
+      "name": "Matthew Pratt",
+      "role": "Artist"
+    }
+  ],
+  "country": "United States",
+  "county": "",
+  "creditLine": "Purchase, Maria Jesup Fund, 2008",
+  "culture": "American",
+  "department": "The American Wing",
+  "dimensions": "Sight: 30 x 25 in. (76.2 x 63.5 cm)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "Made in",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 76.2002,
+        "Width": 63.5001
+      },
+      "elementName": "Sight"
+    }
+  ],
+  "medium": "Oil on canvas",
+  "metadataDate": "2025-01-30T04:54:21.21Z",
+  "objectBeginDate": 1768,
+  "objectDate": "ca. 1769",
+  "objectEndDate": 1770,
+  "objectID": 19816,
+  "objectName": "Painting",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/19816",
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q19925039",
+  "period": "",
+  "portfolio": "",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/ad/original/DP165121.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ad/web-large/DP165121.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": [
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300123319",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q4382010",
+      "term": "Profiles"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300025943",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q467",
+      "term": "Women"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300132399",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q506",
+      "term": "Flowers"
+    }
+  ],
+  "title": "Christiana Stille Keen"
+}

@@ -1,0 +1,7 @@
+# Keep data, run evidence and hashed artifacts byte-exact on every platform
+# (their SHA-256 hashes are recorded in manifests and receipts).
+data/** -text
+experiments/** -text
+artifacts/** -text
+*.jpg binary
+*.npy binary

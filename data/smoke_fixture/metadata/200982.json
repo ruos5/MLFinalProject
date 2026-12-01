@@ -1,0 +1,99 @@
+{
+  "GalleryNumber": "512",
+  "accessionNumber": "51.35.3a, b",
+  "accessionYear": "1951",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/es/original/DP-15518-040.jpg",
+    "https://images.metmuseum.org/CRDImages/es/original/DP-15518-069.jpg"
+  ],
+  "artistAlphaSort": "Bow Porcelain Factory",
+  "artistBeginDate": "1747",
+  "artistDisplayBio": "British, 1747–1776",
+  "artistDisplayName": "Bow Porcelain Factory",
+  "artistEndDate": "1776",
+  "artistGender": "",
+  "artistNationality": "British",
+  "artistPrefix": "",
+  "artistRole": "Factory",
+  "artistSuffix": "",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500332807",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q3816631",
+  "city": "",
+  "classification": "Ceramics-Porcelain",
+  "constituents": [
+    {
+      "constituentID": 34736,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500332807",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q3816631",
+      "gender": "",
+      "name": "Bow Porcelain Factory",
+      "role": "Factory"
+    },
+    {
+      "constituentID": 34014,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500091895",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q6134623",
+      "gender": "",
+      "name": "Probably decorated by James Giles",
+      "role": "Decorator"
+    }
+  ],
+  "country": "",
+  "county": "",
+  "creditLine": "Gift of Irwin Untermyer, 1951",
+  "culture": "",
+  "department": "European Sculpture and Decorative Arts",
+  "dimensions": "Height (wt. confirmed): 12 9/16 in., 4 lb. (31.9 cm, 1.8 kg)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": "wt. confirmed",
+      "elementMeasurements": {
+        "Height": 31.908813,
+        "Weight": 1.8143882
+      },
+      "elementName": "Height"
+    }
+  ],
+  "medium": "Soft-paste porcelain",
+  "metadataDate": "2026-08-06T04:51:07.753Z",
+  "objectBeginDate": 1760,
+  "objectDate": "ca. 1765–70",
+  "objectEndDate": 1775,
+  "objectID": 200982,
+  "objectName": "Vase with cover",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/200982",
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116399427",
+  "period": "",
+  "portfolio": "",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/es/original/DP-15518-039.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/es/web-large/DP-15518-039.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": [
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300266506",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q5113",
+      "term": "Birds"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300132399",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q506",
+      "term": "Flowers"
+    }
+  ],
+  "title": "Vase with cover (part of a garniture)"
+}

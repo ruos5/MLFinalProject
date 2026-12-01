@@ -1,0 +1,108 @@
+{
+  "GalleryNumber": "512",
+  "accessionNumber": "64.101.691",
+  "accessionYear": "1964",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/es/original/DP-14759-052.jpg",
+    "https://images.metmuseum.org/CRDImages/es/original/DP-14759-061.jpg"
+  ],
+  "artistAlphaSort": "Bow Porcelain Factory",
+  "artistBeginDate": "1747",
+  "artistDisplayBio": "British, 1747–1776",
+  "artistDisplayName": "Bow Porcelain Factory",
+  "artistEndDate": "1776",
+  "artistGender": "",
+  "artistNationality": "British",
+  "artistPrefix": "",
+  "artistRole": "Factory",
+  "artistSuffix": "",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500332807",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q3816631",
+  "city": "",
+  "classification": "Ceramics-Porcelain",
+  "constituents": [
+    {
+      "constituentID": 34736,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500332807",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q3816631",
+      "gender": "",
+      "name": "Bow Porcelain Factory",
+      "role": "Factory"
+    },
+    {
+      "constituentID": 98772,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500016209",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q18730082",
+      "gender": "",
+      "name": "After an engraving by Charles Mosley",
+      "role": "Artist"
+    },
+    {
+      "constituentID": 81211,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500031623",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q7795306",
+      "gender": "",
+      "name": "After a drawing by Thomas Worlidge",
+      "role": "Artist"
+    }
+  ],
+  "country": "",
+  "county": "",
+  "creditLine": "Gift of Irwin Untermyer, 1964",
+  "culture": "",
+  "department": "European Sculpture and Decorative Arts",
+  "dimensions": "Overall (confirmed): 9 3/4 × 6 1/2 × 4 3/4 in. (24.8 × 16.5 × 12.1 cm)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": "confirmed",
+      "elementMeasurements": {
+        "Depth": 12.065024,
+        "Height": 24.765049,
+        "Width": 16.510033
+      },
+      "elementName": "Overall"
+    }
+  ],
+  "medium": "Soft-paste porcelain",
+  "metadataDate": "2026-08-06T04:51:07.753Z",
+  "objectBeginDate": 1745,
+  "objectDate": "ca. 1750",
+  "objectEndDate": 1755,
+  "objectID": 203532,
+  "objectName": "Figure",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/203532",
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116400127",
+  "period": "",
+  "portfolio": "",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/es/original/DP-14759-051.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/es/web-large/DP-14759-051.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": [
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300025943",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q467",
+      "term": "Women"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300265714",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q144",
+      "term": "Dogs"
+    }
+  ],
+  "title": "Kitty Clive"
+}

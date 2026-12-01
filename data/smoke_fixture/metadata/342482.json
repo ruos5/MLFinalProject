@@ -1,0 +1,98 @@
+{
+  "GalleryNumber": "",
+  "accessionNumber": "17.50.16-104",
+  "accessionYear": "1917",
+  "additionalImages": [],
+  "artistAlphaSort": "Dente, Marco",
+  "artistBeginDate": "1515",
+  "artistDisplayBio": "Italian, Ravenna, active by 1515–died 1527 Rome",
+  "artistDisplayName": "Marco Dente",
+  "artistEndDate": "1527",
+  "artistGender": "",
+  "artistNationality": "Italian",
+  "artistPrefix": "",
+  "artistRole": "Artist",
+  "artistSuffix": "",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500023820",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q712750",
+  "city": "",
+  "classification": "Prints",
+  "constituents": [
+    {
+      "constituentID": 161828,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500023820",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q712750",
+      "gender": "",
+      "name": "Marco Dente",
+      "role": "Artist"
+    }
+  ],
+  "country": "",
+  "county": "",
+  "creditLine": "Purchase, Joseph Pulitzer Bequest, 1917",
+  "culture": "",
+  "department": "Drawings and Prints",
+  "dimensions": "Sheet (Trimmed): 4 3/16 × 6 13/16 in. (10.7 × 17.3 cm)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": "Trimmed",
+      "elementMeasurements": {
+        "Height": 10.7,
+        "Width": 17.3
+      },
+      "elementName": "Sheet"
+    }
+  ],
+  "medium": "Engraving",
+  "metadataDate": "2025-03-06T04:54:30Z",
+  "objectBeginDate": 1510,
+  "objectDate": "ca. 1515–27",
+  "objectEndDate": 1532,
+  "objectID": 342482,
+  "objectName": "Print",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/342482",
+  "objectWikidata_URL": "",
+  "period": "",
+  "portfolio": "Ancient Bas-Reliefs",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP818616.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/dp/web-large/DP818616.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": [
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300189568",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q40446",
+      "term": "Male Nudes"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300380105",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q5011",
+      "term": "Cupid"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300379159",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q373916",
+      "term": "Nymphs"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300132410",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q10884",
+      "term": "Trees"
+    }
+  ],
+  "title": "A naked man pursing a naiad and a cupid into the water"
+}

@@ -1,0 +1,104 @@
+{
+  "GalleryNumber": "",
+  "accessionNumber": "2018.836.3",
+  "accessionYear": "2018",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/ad/original/DP-46937-002.jpg",
+    "https://images.metmuseum.org/CRDImages/ad/original/DP-46937-001.jpg"
+  ],
+  "artistAlphaSort": "Unknown",
+  "artistBeginDate": "",
+  "artistDisplayBio": "",
+  "artistDisplayName": "Unknown",
+  "artistEndDate": "",
+  "artistGender": "",
+  "artistNationality": "",
+  "artistPrefix": "",
+  "artistRole": "Artist",
+  "artistSuffix": "artist, Peru (Cuzco), 18th century",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500125274",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q24238356",
+  "city": "",
+  "classification": "",
+  "constituents": [
+    {
+      "constituentID": 169986,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500125274",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q24238356",
+      "gender": "",
+      "name": "Unknown",
+      "role": "Artist"
+    }
+  ],
+  "country": "",
+  "county": "",
+  "creditLine": "Gift of James Ming Bo Li and He Xiaoyuli, in honor of James Kung Wei Li, 2018",
+  "culture": "Peru (Cuzco)",
+  "department": "The American Wing",
+  "dimensions": "25 9/16 × 21 1/4 in. (65 × 54 cm)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 79,
+        "Width": 66
+      },
+      "elementName": "Framed"
+    },
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 65,
+        "Width": 54
+      },
+      "elementName": "Overall"
+    }
+  ],
+  "medium": "Oil and gold on canvas",
+  "metadataDate": "2026-09-04T04:58:44.81Z",
+  "objectBeginDate": 1700,
+  "objectDate": "18th century",
+  "objectEndDate": 1799,
+  "objectID": 764096,
+  "objectName": "Painting",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/764096",
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116445000",
+  "period": "",
+  "portfolio": "",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/ad/original/DP-18755-013.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-18755-013.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": [
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/ia/901000052",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q9309699",
+      "term": "Madonna and Child"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/ia/901000032",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q345",
+      "term": "Virgin Mary"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/ia/901000087",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q302",
+      "term": "Jesus"
+    }
+  ],
+  "title": "The Soul of the Virgin Mary"
+}

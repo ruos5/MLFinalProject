@@ -1,0 +1,114 @@
+{
+  "GalleryNumber": "",
+  "accessionNumber": "56.597.40(11)",
+  "accessionYear": "1956",
+  "additionalImages": [],
+  "artistAlphaSort": "Swanenburg, Willem van",
+  "artistBeginDate": "1581",
+  "artistDisplayBio": "Netherlandish, ca. 1581/82–1612",
+  "artistDisplayName": "Willem van Swanenburg",
+  "artistEndDate": "1612",
+  "artistGender": "",
+  "artistNationality": "Netherlandish",
+  "artistPrefix": "",
+  "artistRole": "Artist",
+  "artistSuffix": "",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500005645",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q1961244",
+  "city": "",
+  "classification": "Prints",
+  "constituents": [
+    {
+      "constituentID": 90389,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500005645",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q1961244",
+      "gender": "",
+      "name": "Willem van Swanenburg",
+      "role": "Artist"
+    },
+    {
+      "constituentID": 166028,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500014644",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q541644",
+      "gender": "",
+      "name": "After Joachim Wtewael",
+      "role": "Artist"
+    },
+    {
+      "constituentID": 98280,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500001140",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q29422046",
+      "gender": "",
+      "name": "Christoffel van Sichem I",
+      "role": "Publisher"
+    }
+  ],
+  "country": "",
+  "county": "",
+  "creditLine": "The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1956",
+  "culture": "",
+  "department": "Drawings and Prints",
+  "dimensions": "Sheet: 11 11/16 × 15 1/4 in. (29.7 × 38.8 cm)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 29.7,
+        "Width": 38.8
+      },
+      "elementName": "Sheet"
+    }
+  ],
+  "medium": "Engraving",
+  "metadataDate": "2025-04-16T04:58:43.807Z",
+  "objectBeginDate": 1605,
+  "objectDate": "1605–6",
+  "objectEndDate": 1606,
+  "objectID": 650794,
+  "objectName": "Print",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/650794",
+  "objectWikidata_URL": "",
+  "period": "",
+  "portfolio": "Thronus Justitiae, tredecim pulcherrimus tabulis...",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP836864.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/dp/web-large/DP836864.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": [
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300041620",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q34379",
+      "term": "Musical Instruments"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300036926",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q728",
+      "term": "Weapons"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300025928",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q8441",
+      "term": "Men"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300025943",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q467",
+      "term": "Women"
+    }
+  ],
+  "title": "The Judge Bias Shedding Tears, plate 9 from \"Thronus Justitiae, tredecim pulcherrimus tabulis...\""
+}

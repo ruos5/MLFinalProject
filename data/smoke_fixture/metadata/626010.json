@@ -1,0 +1,104 @@
+{
+  "GalleryNumber": "",
+  "accessionNumber": "29.16.29",
+  "accessionYear": "1929",
+  "additionalImages": [],
+  "artistAlphaSort": "ANONYMOUS",
+  "artistBeginDate": "",
+  "artistDisplayBio": "",
+  "artistDisplayName": "Anonymous",
+  "artistEndDate": "",
+  "artistGender": "",
+  "artistNationality": "",
+  "artistPrefix": "",
+  "artistRole": "Artist",
+  "artistSuffix": ", Florentine, 15th century",
+  "artistULAN_URL": "",
+  "artistWikidata_URL": "",
+  "city": "",
+  "classification": "Prints",
+  "constituents": [
+    {
+      "constituentID": 46733,
+      "constituentULAN_URL": "",
+      "constituentWikidata_URL": "",
+      "gender": "",
+      "name": "Anonymous",
+      "role": "Artist"
+    },
+    {
+      "constituentID": 73154,
+      "constituentULAN_URL": "",
+      "constituentWikidata_URL": "",
+      "gender": "",
+      "name": "Circle of Francesco Rosselli",
+      "role": "Artist"
+    }
+  ],
+  "country": "",
+  "county": "",
+  "creditLine": "Harris Brisbane Dick Fund, 1929",
+  "culture": "",
+  "department": "Drawings and Prints",
+  "dimensions": "Plate: 7 × 4 1/4 in. (17.8 × 10.8 cm)\r\nSheet: 11 9/16 in. × 8 in. (29.3 × 20.3 cm)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 29.3,
+        "Width": 20.3
+      },
+      "elementName": "Sheet"
+    },
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Depth": 17.8,
+        "Width": 10.8
+      },
+      "elementName": "Plate"
+    }
+  ],
+  "medium": "Engraving; first state of three (Hind)",
+  "metadataDate": "2025-03-06T04:54:30Z",
+  "objectBeginDate": 1480,
+  "objectDate": "1480–90",
+  "objectEndDate": 1490,
+  "objectID": 626010,
+  "objectName": "Print",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/626010",
+  "objectWikidata_URL": "",
+  "period": "",
+  "portfolio": "Prophets and Sibyls",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP833954.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/dp/web-large/DP833954.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": [
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300025928",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q8441",
+      "term": "Men"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300015637",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q134307",
+      "term": "Portraits"
+    }
+  ],
+  "title": "The Prophet Malachi, from \"Prophets and Sibyls\""
+}

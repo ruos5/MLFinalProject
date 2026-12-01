@@ -1,0 +1,89 @@
+{
+  "GalleryNumber": "",
+  "accessionNumber": "2009.505.4",
+  "accessionYear": "2009",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/ad/original/DP222676.jpg",
+    "https://images.metmuseum.org/CRDImages/ad/original/DP284588.jpg"
+  ],
+  "artistAlphaSort": "Wilson, Robert and William",
+  "artistBeginDate": "1825",
+  "artistDisplayBio": "active ca. 1825–ca.1846",
+  "artistDisplayName": "Robert and William Wilson",
+  "artistEndDate": "1846",
+  "artistGender": "",
+  "artistNationality": "American",
+  "artistPrefix": "",
+  "artistRole": "Maker",
+  "artistSuffix": "",
+  "artistULAN_URL": "",
+  "artistWikidata_URL": "",
+  "city": "Philadelphia",
+  "classification": "",
+  "constituents": [
+    {
+      "constituentID": 1512,
+      "constituentULAN_URL": "",
+      "constituentWikidata_URL": "",
+      "gender": "",
+      "name": "Robert and William Wilson",
+      "role": "Maker"
+    }
+  ],
+  "country": "United States",
+  "county": "",
+  "creditLine": "Gift of Peter A. Feld, 2009",
+  "culture": "American",
+  "department": "The American Wing",
+  "dimensions": "6 3/4 x 12 x 4 1/2 in. (17.1 x 30.5 x 11.4 cm) 22 oz. 6 dwt. (693.2 g)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "Made in",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Depth": 11.430023,
+        "Height": 17.145035,
+        "Weight": 0.6932,
+        "Width": 30.48006
+      },
+      "elementName": "Overall"
+    },
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Weight": 0.008926627
+      },
+      "elementName": "Overall"
+    }
+  ],
+  "medium": "Silver",
+  "metadataDate": "2026-03-31T09:41:00.23Z",
+  "objectBeginDate": 1825,
+  "objectDate": "ca. 1830",
+  "objectEndDate": 1835,
+  "objectID": 20425,
+  "objectName": "Teapot",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/20425",
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116327334",
+  "period": "",
+  "portfolio": "",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/ad/original/DP222675.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ad/web-large/DP222675.jpg",
+  "region": "Mid-Atlantic",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "Pennsylvania",
+  "subregion": "",
+  "tags": null,
+  "title": "Teapot"
+}

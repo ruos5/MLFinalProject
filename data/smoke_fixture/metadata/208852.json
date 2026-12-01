@@ -1,0 +1,98 @@
+{
+  "GalleryNumber": "",
+  "accessionNumber": "1997.392",
+  "accessionYear": "1997",
+  "additionalImages": [],
+  "artistAlphaSort": "Morlaiter, Giovanni Maria",
+  "artistBeginDate": "1699",
+  "artistDisplayBio": "Italian, Niederdorf, Tyrol 1699–1781 Venice",
+  "artistDisplayName": "Giovanni Maria Morlaiter",
+  "artistEndDate": "1781",
+  "artistGender": "",
+  "artistNationality": "Italian",
+  "artistPrefix": "",
+  "artistRole": "Artist",
+  "artistSuffix": "",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500029061",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q339474",
+  "city": "",
+  "classification": "Sculpture",
+  "constituents": [
+    {
+      "constituentID": 35329,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500029061",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q339474",
+      "gender": "",
+      "name": "Giovanni Maria Morlaiter",
+      "role": "Artist"
+    }
+  ],
+  "country": "",
+  "county": "",
+  "creditLine": "Gift of Michael Hall, Esq., 1997",
+  "culture": "",
+  "department": "European Sculpture and Decorative Arts",
+  "dimensions": "22 × 18 1/2 in. (55.9 × 47 cm)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 55.88011,
+        "Width": 46.990093
+      },
+      "elementName": "Overall"
+    }
+  ],
+  "medium": "Terracotta",
+  "metadataDate": "2026-02-06T04:55:31.413Z",
+  "objectBeginDate": 1730,
+  "objectDate": "mid-18th century",
+  "objectEndDate": 1765,
+  "objectID": 208852,
+  "objectName": "Relief",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/208852",
+  "objectWikidata_URL": "",
+  "period": "",
+  "portfolio": "",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/es/original/268591.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/es/web-large/268591.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": [
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300025945",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q7569",
+      "term": "Children"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300025928",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q8441",
+      "term": "Men"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300025943",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q467",
+      "term": "Women"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300379004",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q235113",
+      "term": "Angels"
+    }
+  ],
+  "title": "The Flight Into Egypt"
+}

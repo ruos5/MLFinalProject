@@ -1,0 +1,114 @@
+{
+  "GalleryNumber": "",
+  "accessionNumber": "53.601.12(44)L",
+  "accessionYear": "1953",
+  "additionalImages": [],
+  "artistAlphaSort": "Dente, Marco",
+  "artistBeginDate": "1515",
+  "artistDisplayBio": "Italian, Ravenna, active by 1515–died 1527 Rome",
+  "artistDisplayName": "Marco Dente",
+  "artistEndDate": "1527",
+  "artistGender": "",
+  "artistNationality": "Italian",
+  "artistPrefix": "",
+  "artistRole": "Artist",
+  "artistSuffix": "",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500023820",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q712750",
+  "city": "",
+  "classification": "Prints",
+  "constituents": [
+    {
+      "constituentID": 161828,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500023820",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q712750",
+      "gender": "",
+      "name": "Marco Dente",
+      "role": "Artist"
+    },
+    {
+      "constituentID": 162286,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500030773",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q728375",
+      "gender": "",
+      "name": "After Marcantonio Raimondi",
+      "role": "Artist"
+    },
+    {
+      "constituentID": 162291,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500023578",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q5597",
+      "gender": "",
+      "name": "After Raphael (Raffaello Sanzio or Santi)",
+      "role": "Artist"
+    }
+  ],
+  "country": "",
+  "county": "",
+  "creditLine": "Harris Brisbane Dick Fund, 1953",
+  "culture": "",
+  "department": "Drawings and Prints",
+  "dimensions": "Sheet (Trimmed): 8 1/4 × 5 9/16 in. (21 × 14.2 cm)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": "Trimmed",
+      "elementMeasurements": {
+        "Height": 21,
+        "Width": 14.2
+      },
+      "elementName": "Sheet"
+    }
+  ],
+  "medium": "Engraving",
+  "metadataDate": "2025-03-06T04:54:30Z",
+  "objectBeginDate": 1510,
+  "objectDate": "ca. 1515–27",
+  "objectEndDate": 1532,
+  "objectID": 341445,
+  "objectName": "Print",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/341445",
+  "objectWikidata_URL": "",
+  "period": "",
+  "portfolio": "Christ and the Apostles",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP818636.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/dp/web-large/DP818636.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": [
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300028051",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q571",
+      "term": "Books"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300025928",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q8441",
+      "term": "Men"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300150555",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q43115",
+      "term": "Saints"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300024841",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q39546",
+      "term": "Tools"
+    }
+  ],
+  "title": "Saint Simon standing facing left, holding a saw and a book"
+}

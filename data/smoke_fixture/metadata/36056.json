@@ -1,0 +1,101 @@
+{
+  "GalleryNumber": "",
+  "accessionNumber": "47.18.83",
+  "accessionYear": "1947",
+  "additionalImages": [],
+  "artistAlphaSort": "Unidentified artist",
+  "artistBeginDate": "",
+  "artistDisplayBio": "",
+  "artistDisplayName": "Unidentified artist",
+  "artistEndDate": "",
+  "artistGender": "",
+  "artistNationality": "",
+  "artistPrefix": "",
+  "artistRole": "Artist",
+  "artistSuffix": "Chinese,  late 12th century",
+  "artistULAN_URL": "",
+  "artistWikidata_URL": "",
+  "city": "",
+  "classification": "Paintings",
+  "constituents": [
+    {
+      "constituentID": 37502,
+      "constituentULAN_URL": "",
+      "constituentWikidata_URL": "",
+      "gender": "",
+      "name": "Unidentified artist",
+      "role": "Artist"
+    }
+  ],
+  "country": "",
+  "county": "",
+  "creditLine": "From the Collection of A. W. Bahr, Purchase, Fletcher Fund, 1947",
+  "culture": "China",
+  "department": "Asian Art",
+  "dimensions": "Image: 9 5/8 × 10 1/4 in. (24.4 × 26 cm)\r\nMat: 15 1/2 × 15 1/2 in. (39.4 × 39.4 cm)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 39.37008,
+        "Width": 39.37008
+      },
+      "elementName": "Mat"
+    },
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 24.44755,
+        "Width": 26.035051
+      },
+      "elementName": "Image"
+    }
+  ],
+  "medium": "Fan mounted as an album leaf; ink and color on silk",
+  "metadataDate": "2025-10-31T08:58:03.45Z",
+  "objectBeginDate": 1271,
+  "objectDate": "late 12th century",
+  "objectEndDate": 1299,
+  "objectID": 36056,
+  "objectName": "Fan mounted as an album leaf",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/36056",
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q78926021",
+  "period": "Song dynasty (960–1279)",
+  "portfolio": "",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/as/original/DP153500.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/DP153500.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": [
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300132294",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q191163",
+      "term": "Landscapes"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300054734",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q81054",
+      "term": "Storms"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300178749",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q35872",
+      "term": "Boats"
+    }
+  ],
+  "title": "Towing a Boat in a Rainstorm"
+}

@@ -1,0 +1,105 @@
+{
+  "GalleryNumber": "",
+  "accessionNumber": "61.162.2",
+  "accessionYear": "1961",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/dp/original/61.162.2.jpg"
+  ],
+  "artistAlphaSort": "Albani, Francesco",
+  "artistBeginDate": "1578",
+  "artistDisplayBio": "Italian, Bologna 1578–1660 Bologna",
+  "artistDisplayName": "Francesco Albani",
+  "artistEndDate": "1660",
+  "artistGender": "",
+  "artistNationality": "Italian",
+  "artistPrefix": "",
+  "artistRole": "Artist",
+  "artistSuffix": "",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500005860",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q358147",
+  "city": "",
+  "classification": "Drawings",
+  "constituents": [
+    {
+      "constituentID": 161575,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500005860",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q358147",
+      "gender": "",
+      "name": "Francesco Albani",
+      "role": "Artist"
+    }
+  ],
+  "country": "",
+  "county": "",
+  "creditLine": "Rogers Fund, 1961",
+  "culture": "",
+  "department": "Drawings and Prints",
+  "dimensions": "8 x 6 7/8in. (20.3 x 17.5cm)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 20.3,
+        "Width": 17.5
+      },
+      "elementName": "Overall"
+    }
+  ],
+  "medium": "Pen and brown ink, brush and brown wash",
+  "metadataDate": "2025-03-06T04:54:30Z",
+  "objectBeginDate": 1578,
+  "objectDate": "1578–1660",
+  "objectEndDate": 1660,
+  "objectID": 338000,
+  "objectName": "Drawing",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/338000",
+  "objectWikidata_URL": "",
+  "period": "",
+  "portfolio": "",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP807553.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/dp/web-large/DP807553.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": [
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/ia/901000118",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q132543",
+      "term": "Diana"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300265714",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q144",
+      "term": "Dogs"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300250148",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q726",
+      "term": "Horses"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300132410",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q10884",
+      "term": "Trees"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300343854",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q327651",
+      "term": "Bathing"
+    }
+  ],
+  "title": "Diana Bathing"
+}

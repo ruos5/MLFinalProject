@@ -1,0 +1,116 @@
+{
+  "GalleryNumber": "",
+  "accessionNumber": "59.570.331(53)",
+  "accessionYear": "1959",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/dp/original/DP830811.jpg"
+  ],
+  "artistAlphaSort": "Fenice (Fénis)",
+  "artistBeginDate": "",
+  "artistDisplayBio": "",
+  "artistDisplayName": "Bartolomeo Fenice (Fénis)",
+  "artistEndDate": "",
+  "artistGender": "",
+  "artistNationality": "Italian",
+  "artistPrefix": "",
+  "artistRole": "Artist",
+  "artistSuffix": "",
+  "artistULAN_URL": "",
+  "artistWikidata_URL": "",
+  "city": "Modena",
+  "classification": "Prints",
+  "constituents": [
+    {
+      "constituentID": 81497,
+      "constituentULAN_URL": "",
+      "constituentWikidata_URL": "",
+      "gender": "",
+      "name": "Bartolomeo Fenice (Fénis)",
+      "role": "Artist"
+    },
+    {
+      "constituentID": 81498,
+      "constituentULAN_URL": "",
+      "constituentWikidata_URL": "",
+      "gender": "",
+      "name": "Domenico Gamberti",
+      "role": "Author"
+    }
+  ],
+  "country": "Italy",
+  "county": "",
+  "creditLine": "The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1959",
+  "culture": "",
+  "department": "Drawings and Prints",
+  "dimensions": "Sheet: 4 15/16 × 6 5/16 in. (12.5 × 16 cm)\r\nPlate: 4 13/16 × 6 1/8 in. (12.2 × 15.5 cm)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "Published in",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 12.5,
+        "Width": 16
+      },
+      "elementName": "Sheet"
+    },
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 12.2,
+        "Width": 15.5
+      },
+      "elementName": "Plate"
+    }
+  ],
+  "medium": "Etching",
+  "metadataDate": "2025-03-06T04:54:30Z",
+  "objectBeginDate": 1659,
+  "objectDate": "1659",
+  "objectEndDate": 1659,
+  "objectID": 427323,
+  "objectName": "Print",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/427323",
+  "objectWikidata_URL": "",
+  "period": "",
+  "portfolio": "L'Idea di un Principe ed Eroe Cristiano in Francesco I d'Este, di Modena e Reggio Duca VIII [...]",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP830802.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/dp/web-large/DP830802.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": [
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300025928",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q8441",
+      "term": "Men"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300250148",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q726",
+      "term": "Horses"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300132294",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q191163",
+      "term": "Landscapes"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300132410",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q10884",
+      "term": "Trees"
+    }
+  ],
+  "title": "Thankful for Having Survived, Francesco I d'Este Finds Refuge in the Shade of a Tree, as Anone is Overtaken with Heavy Musket Fire and the Example of His Own Survival, from \"L'Idea di un Principe ed Eroe Cristiano in Francesco I d'Este, di Modena e Reggio Duca VIII [...]\""
+}

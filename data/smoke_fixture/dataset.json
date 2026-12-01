@@ -1,0 +1,212 @@
+{
+  "dataset_hash": "523071d0796d84a42652ddea084b15bc0f744bfbb68fed78a68a0404e9720907",
+  "object_count": 24,
+  "objects": [
+    {
+      "category": "silver_metalwork",
+      "image_path": "data/smoke_fixture/images/1466.jpg",
+      "image_sha256": "c3f7891a26a2229e73c6892faf1e0e36528e05678b2a559f3e9030d60ca28f19",
+      "metadata_path": "data/smoke_fixture/metadata/1466.json",
+      "metadata_sha256": "af4c46cb3d8295a968402b78a15f4dce009208aba0b409e17adfe4f4687135e5",
+      "object_id": 1466
+    },
+    {
+      "category": "american_paintings",
+      "image_path": "data/smoke_fixture/images/14483.jpg",
+      "image_sha256": "601de4a6be60ea4b25cb19fdb632ae5f5c62327a45920ea7899bfdff6b4da090",
+      "metadata_path": "data/smoke_fixture/metadata/14483.json",
+      "metadata_sha256": "48df37ccd9ba3d8eded213025b86327432c35952c3dc84612aed3b63cfa799b4",
+      "object_id": 14483
+    },
+    {
+      "category": "silver_metalwork",
+      "image_path": "data/smoke_fixture/images/16311.jpg",
+      "image_sha256": "2f00b66ad21c93c2db0b66b5b437de9da021c4c605059a6c9f0f7df036ac690b",
+      "metadata_path": "data/smoke_fixture/metadata/16311.json",
+      "metadata_sha256": "9adb09661fe22333c444a1553c7180bd3878f01503af9838c2bdd4bcb540f7f7",
+      "object_id": 16311
+    },
+    {
+      "category": "asian_paintings",
+      "image_path": "data/smoke_fixture/images/36056.jpg",
+      "image_sha256": "d722efc01aa2c4b581104dcf60489aa60d2625b9cb6115ae61247aa3cc592a2a",
+      "metadata_path": "data/smoke_fixture/metadata/36056.json",
+      "metadata_sha256": "6e02042e8740d8684cfab4e3297d84f0730c2fd88a3aec4a0c1d676865ecf433",
+      "object_id": 36056
+    },
+    {
+      "category": "asian_paintings",
+      "image_path": "data/smoke_fixture/images/63230.jpg",
+      "image_sha256": "f49012259a1a0ddeaaece1a0558e59341bed6c4b7b966984df59e394269dda22",
+      "metadata_path": "data/smoke_fixture/metadata/63230.json",
+      "metadata_sha256": "3c7ec3a7e7835fe6ffdaa3b0a4ca25cafc4d9015bb6bcbd4e230de1fc68e81cd",
+      "object_id": 63230
+    },
+    {
+      "category": "asian_paintings",
+      "image_path": "data/smoke_fixture/images/74818.jpg",
+      "image_sha256": "f8102fa385ac4ae20b2dfd0a134c8e2da09dc09f13c062237c583f66939b152c",
+      "metadata_path": "data/smoke_fixture/metadata/74818.json",
+      "metadata_sha256": "3fcefa8ae0c41af36693b0c1b94d3798b450dfca0381f40739507e486c83d9c2",
+      "object_id": 74818
+    },
+    {
+      "category": "sculpture",
+      "image_path": "data/smoke_fixture/images/189693.jpg",
+      "image_sha256": "9a9d0efd4177362ebd2c8eaad8f4b7596122b5a7cc1f9553456911ffba0d6e1b",
+      "metadata_path": "data/smoke_fixture/metadata/189693.json",
+      "metadata_sha256": "130da8d8750f598134b90e88d9d3396d0709e98ea294cfb9e626c356886dbba0",
+      "object_id": 189693
+    },
+    {
+      "category": "ceramics",
+      "image_path": "data/smoke_fixture/images/200982.jpg",
+      "image_sha256": "c57c2bff8ee533275509dde3e0aa7839a4de84c5b579a3b18896e3ded098647c",
+      "metadata_path": "data/smoke_fixture/metadata/200982.json",
+      "metadata_sha256": "dcffc84694e38b351ac37c9bd46188eb8c19c803434440ccd7f7955e7fdb2d1d",
+      "object_id": 200982
+    },
+    {
+      "category": "ceramics",
+      "image_path": "data/smoke_fixture/images/203443.jpg",
+      "image_sha256": "3c5bd1282eed24b7da4d93b5d97ac175d08d4c3881bf57ce896890e439c449c3",
+      "metadata_path": "data/smoke_fixture/metadata/203443.json",
+      "metadata_sha256": "681010ee372723551a4e384f42f1140fecedbaeca0f133000b6d925ffce1cf07",
+      "object_id": 203443
+    },
+    {
+      "category": "ceramics",
+      "image_path": "data/smoke_fixture/images/203476.jpg",
+      "image_sha256": "00602bd9953f72ea92275d05a898830bc9127e5ab264ba1b431e247d6bf25476",
+      "metadata_path": "data/smoke_fixture/metadata/203476.json",
+      "metadata_sha256": "903d29b7b0fed645c85757933bdf08403ba1a2bfb3f1052b7e22e9d6df553fac",
+      "object_id": 203476
+    },
+    {
+      "category": "sculpture",
+      "image_path": "data/smoke_fixture/images/207947.jpg",
+      "image_sha256": "73a09c27c37e539ab7da9711892988d29dd3910d8846b5a484ae7dc73449fc23",
+      "metadata_path": "data/smoke_fixture/metadata/207947.json",
+      "metadata_sha256": "194b69817e18d3616ae40e6ea3c6a09fb6fbe3002ccb652331f77f775e379225",
+      "object_id": 207947
+    },
+    {
+      "category": "photographs",
+      "image_path": "data/smoke_fixture/images/267316.jpg",
+      "image_sha256": "eb5a136773f8635f696cf92290772c75ba27987b97fbb81b211a319b526dcead",
+      "metadata_path": "data/smoke_fixture/metadata/267316.json",
+      "metadata_sha256": "d7f7107d889bd885420be1333c61678b5e593e6fccd635b3f45b85d48d9f6849",
+      "object_id": 267316
+    },
+    {
+      "category": "drawings",
+      "image_path": "data/smoke_fixture/images/338000.jpg",
+      "image_sha256": "4fdede4bdf745635cc744d3edd5cc7c34fa6793e08acd1b69029f684d1b9f9b5",
+      "metadata_path": "data/smoke_fixture/metadata/338000.json",
+      "metadata_sha256": "6419c238cc8c41388dd197edcadead9b55a2d3b2641e46dcdbf4b33873f44dad",
+      "object_id": 338000
+    },
+    {
+      "category": "drawings",
+      "image_path": "data/smoke_fixture/images/390478.jpg",
+      "image_sha256": "3e95b0af2ac59b603a0069b12b21647a82d2edb28c4851baf74d5141ccfa2677",
+      "metadata_path": "data/smoke_fixture/metadata/390478.json",
+      "metadata_sha256": "ffbdce3147eada6a076307d688341bbc5c02b0b9cd0e29089837d458f09cc751",
+      "object_id": 390478
+    },
+    {
+      "category": "drawings",
+      "image_path": "data/smoke_fixture/images/390609.jpg",
+      "image_sha256": "c285853600b2997016439c7909093e96ea41598c3ff79d0a8c51f8560adb68ce",
+      "metadata_path": "data/smoke_fixture/metadata/390609.json",
+      "metadata_sha256": "b777053595c87d7626e5915788f16dfee6db5e58689b6fd32ff6372058453efd",
+      "object_id": 390609
+    },
+    {
+      "category": "prints",
+      "image_path": "data/smoke_fixture/images/427323.jpg",
+      "image_sha256": "6d97de1c96e95b281df592bb29fa4fe0135e722da8f8163967574213de555ea4",
+      "metadata_path": "data/smoke_fixture/metadata/427323.json",
+      "metadata_sha256": "c999818aa73f1eb7124db8fd71a00572ab5415385d0f24700e624f4115792d28",
+      "object_id": 427323
+    },
+    {
+      "category": "european_paintings",
+      "image_path": "data/smoke_fixture/images/436140.jpg",
+      "image_sha256": "cbc18f43d213f8c7bf7a07cb16174af4559933751db4040eb59de950e46e3c4e",
+      "metadata_path": "data/smoke_fixture/metadata/436140.json",
+      "metadata_sha256": "a74491859a004b5501985bef8799636009ddcff67d1e3d787b7555ca11460582",
+      "object_id": 436140
+    },
+    {
+      "category": "european_paintings",
+      "image_path": "data/smoke_fixture/images/438947.jpg",
+      "image_sha256": "0ccacfe0e898781e6a51d70b1a709a31824bd9724dea41f2b6826b97ce1b1c5e",
+      "metadata_path": "data/smoke_fixture/metadata/438947.json",
+      "metadata_sha256": "9777721664476056a8678a8ab6383c3473f38a8b1808cb9b2bba86a3d94e1a16",
+      "object_id": 438947
+    },
+    {
+      "category": "textiles",
+      "image_path": "data/smoke_fixture/images/479974.jpg",
+      "image_sha256": "6003b99e8d62603f60657cf5aa3570977e42d8e0e1881d3c9b8b49c4cebbf9d1",
+      "metadata_path": "data/smoke_fixture/metadata/479974.json",
+      "metadata_sha256": "3fdcc426618a227ea9c4d057ebc77a5d7fc0649e62ecaeecbf76dc354dda33fb",
+      "object_id": 479974
+    },
+    {
+      "category": "textiles",
+      "image_path": "data/smoke_fixture/images/480381.jpg",
+      "image_sha256": "08e54d354e1125a8075646c741d7758f0ca6c82ca25e1f9a3d77a5f3beb001f3",
+      "metadata_path": "data/smoke_fixture/metadata/480381.json",
+      "metadata_sha256": "5862ec1cf1edb1e0e77c8a25de77ca77d3b0487c78d2190b2f1e02a32f95873c",
+      "object_id": 480381
+    },
+    {
+      "category": "prints",
+      "image_path": "data/smoke_fixture/images/629624.jpg",
+      "image_sha256": "15e8d6628ecf74d6a14a64fcd0dbfa216480484666034431b845613c011c7546",
+      "metadata_path": "data/smoke_fixture/metadata/629624.json",
+      "metadata_sha256": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+      "object_id": 629624
+    },
+    {
+      "category": "american_paintings",
+      "image_path": "data/smoke_fixture/images/764096.jpg",
+      "image_sha256": "2d03b47af5f2731ae9bdbb973bea0f21bc92357df2c8115f20bc230d4faa960b",
+      "metadata_path": "data/smoke_fixture/metadata/764096.json",
+      "metadata_sha256": "105b9785d684e3d568849a66bfac3a97ebd35dc5f165fe1626dc8047c5f33de6",
+      "object_id": 764096
+    },
+    {
+      "category": "photographs",
+      "image_path": "data/smoke_fixture/images/764794.jpg",
+      "image_sha256": "6e209bfe58c1ba4f03cdcf9fa084b3446099a71169cdd8d6cd2d8a4ddeb28fce",
+      "metadata_path": "data/smoke_fixture/metadata/764794.json",
+      "metadata_sha256": "7008bc7a36ae4e97463060c26dac22901442eeedc13b5855eb2875888f93d7ac",
+      "object_id": 764794
+    },
+    {
+      "category": "american_paintings",
+      "image_path": "data/smoke_fixture/images/813594.jpg",
+      "image_sha256": "9ece9d389e4c1124f66cfd0d87bfcc2968eda71e28544a4e47bcbbc6da56db62",
+      "metadata_path": "data/smoke_fixture/metadata/813594.json",
+      "metadata_sha256": "b3631f536571744ad184569b4aee7d957985164e48d32e1c7a4b580a80414706",
+      "object_id": 813594
+    }
+  ],
+  "required_fields": [
+    "objectID",
+    "title",
+    "artistDisplayName",
+    "objectDate",
+    "department",
+    "medium",
+    "classification|objectName"
+  ],
+  "schema_version": 1,
+  "seed": 42,
+  "source": "The Metropolitan Museum of Art Collection API (Open Access, isPublicDomain=true only)",
+  "subset_of_dataset_hash": "5702978858f86cf269aa16936dba3cb52396d79baf140c93a45eb031910b85cb",
+  "subset_rule": "round-robin over sorted categories of seeded shuffles (seed '42:smoke'), 24 objects; images resized to <=256px JPEG q85"
+}

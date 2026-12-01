@@ -1,0 +1,88 @@
+{
+  "GalleryNumber": "",
+  "accessionNumber": "2024.627.4",
+  "accessionYear": "2024",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/as/original/DP-33919-001.jpg",
+    "https://images.metmuseum.org/CRDImages/as/original/DP-33919-003.jpg"
+  ],
+  "artistAlphaSort": "Liu, Yanchong",
+  "artistBeginDate": "1808",
+  "artistDisplayBio": "Chinese, 1808–1847",
+  "artistDisplayName": "Liu Yanchong",
+  "artistEndDate": "1847",
+  "artistGender": "",
+  "artistNationality": "Chinese",
+  "artistPrefix": "",
+  "artistRole": "Artist",
+  "artistSuffix": "",
+  "artistULAN_URL": "",
+  "artistWikidata_URL": "",
+  "city": "",
+  "classification": "Paintings",
+  "constituents": [
+    {
+      "constituentID": 195296,
+      "constituentULAN_URL": "",
+      "constituentWikidata_URL": "",
+      "gender": "",
+      "name": "Liu Yanchong",
+      "role": "Artist"
+    }
+  ],
+  "country": "",
+  "county": "",
+  "creditLine": "Gift of Matthew J. Edlund, 2024",
+  "culture": "China",
+  "department": "Asian Art",
+  "dimensions": "Image: 10 9/16 × 39 5/8 in. (26.8 × 100.6 cm)\r\nOverall with mounting: 10 7/8 in. × 24 ft. 5 5/8 in. (27.6 × 745.8 cm)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 26.828804,
+        "Width": 100.647705
+      },
+      "elementName": "Image"
+    },
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 27.622555,
+        "Width": 745.809
+      },
+      "elementName": "Overall with mounting"
+    }
+  ],
+  "medium": "Handscroll; ink and color on paper",
+  "metadataDate": "2026-07-24T09:33:00.533Z",
+  "objectBeginDate": 1843,
+  "objectDate": "1843",
+  "objectEndDate": 1843,
+  "objectID": 904034,
+  "objectName": "Handscroll",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/904034",
+  "objectWikidata_URL": "",
+  "period": "Qing dynasty (1644–1911)",
+  "portfolio": "",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/as/original/DP-33919-002.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/DP-33919-002.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": null,
+  "title": "Landscape after Hua Yan"
+}

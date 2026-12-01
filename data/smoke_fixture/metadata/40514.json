@@ -1,0 +1,100 @@
+{
+  "GalleryNumber": "",
+  "accessionNumber": "66.174a",
+  "accessionYear": "1966",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/as/original/DP204597.jpg",
+    "https://images.metmuseum.org/CRDImages/as/original/DP204598.jpg",
+    "https://images.metmuseum.org/CRDImages/as/original/DP204599.jpg",
+    "https://images.metmuseum.org/CRDImages/as/original/DP204600.jpg",
+    "https://images.metmuseum.org/CRDImages/as/original/DP204601.jpg",
+    "https://images.metmuseum.org/CRDImages/as/original/DP204602.jpg",
+    "https://images.metmuseum.org/CRDImages/as/original/DP204603.jpg",
+    "https://images.metmuseum.org/CRDImages/as/original/DP204604.jpg",
+    "https://images.metmuseum.org/CRDImages/as/original/DP204605.jpg",
+    "https://images.metmuseum.org/CRDImages/as/original/DP204606.jpg",
+    "https://images.metmuseum.org/CRDImages/as/original/DP204607.jpg"
+  ],
+  "artistAlphaSort": "WANG ZHENPENG",
+  "artistBeginDate": "1265",
+  "artistDisplayBio": "Chinese, active ca. 1275–1330",
+  "artistDisplayName": "Wang Zhenpeng",
+  "artistEndDate": "1340",
+  "artistGender": "",
+  "artistNationality": "Chinese",
+  "artistPrefix": "After",
+  "artistRole": "Artist",
+  "artistSuffix": "",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500125699",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q3566124",
+  "city": "",
+  "classification": "Paintings",
+  "constituents": [
+    {
+      "constituentID": 11674,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500125699",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q3566124",
+      "gender": "",
+      "name": "After Wang Zhenpeng",
+      "role": "Artist"
+    }
+  ],
+  "country": "",
+  "county": "",
+  "creditLine": "Purchase, Bequest of Dorothy Graham Bennett, 1966",
+  "culture": "China",
+  "department": "Asian Art",
+  "dimensions": "Image: 13 1/2 x 17 ft 6 in. (34.3 cm x 53.8 m)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 34.2901,
+        "Width": 538.4811
+      },
+      "elementName": "Image"
+    }
+  ],
+  "medium": "Handscroll; ink on silk",
+  "metadataDate": "2026-11-21T04:58:34.077Z",
+  "objectBeginDate": 1300,
+  "objectDate": "14th century (?)",
+  "objectEndDate": 1368,
+  "objectID": 40514,
+  "objectName": "Handscroll",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/40514",
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q78855648",
+  "period": "Yuan dynasty (1271–1368)",
+  "portfolio": "",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/as/original/DP204601_CRD.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/DP204601_CRD.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": [
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300008680",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q23397",
+      "term": "Lakes"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300178749",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q35872",
+      "term": "Boats"
+    }
+  ],
+  "title": "Dragon Boat Regatta on Jinming Lake"
+}

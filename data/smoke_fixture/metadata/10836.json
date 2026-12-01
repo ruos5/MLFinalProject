@@ -1,0 +1,96 @@
+{
+  "GalleryNumber": "",
+  "accessionNumber": "66.242.20",
+  "accessionYear": "1966",
+  "additionalImages": [],
+  "artistAlphaSort": "Earl, Ralph E. W.",
+  "artistBeginDate": "1785",
+  "artistDisplayBio": "ca. 1785–1838",
+  "artistDisplayName": "Ralph E. W. Earl",
+  "artistEndDate": "1838",
+  "artistGender": "",
+  "artistNationality": "American",
+  "artistPrefix": "",
+  "artistRole": "Artist",
+  "artistSuffix": "",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500022904",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q7287448",
+  "city": "",
+  "classification": "",
+  "constituents": [
+    {
+      "constituentID": 2491,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500022904",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q7287448",
+      "gender": "",
+      "name": "Ralph E. W. Earl",
+      "role": "Artist"
+    }
+  ],
+  "country": "",
+  "county": "",
+  "creditLine": "Gift of Edgar William and Bernice Chrysler Garbisch, 1966",
+  "culture": "American",
+  "department": "The American Wing",
+  "dimensions": "37 1/2 x 30 1/2 in. (94.5 x 76.7 cm)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 106.4,
+        "Width": 88.7
+      },
+      "elementName": "Framed"
+    },
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 95.3,
+        "Width": 77.5
+      },
+      "elementName": "Overall"
+    }
+  ],
+  "medium": "Oil on canvas",
+  "metadataDate": "2026-03-31T09:41:00.23Z",
+  "objectBeginDate": 1837,
+  "objectDate": "1837",
+  "objectEndDate": 1837,
+  "objectID": 10836,
+  "objectName": "Painting",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/10836",
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q20176337",
+  "period": "",
+  "portfolio": "",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/ad/original/ap66.242.20.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ad/web-large/ap66.242.20.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": [
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300015637",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q134307",
+      "term": "Portraits"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300025943",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q467",
+      "term": "Women"
+    }
+  ],
+  "title": "Mrs. Williams"
+}

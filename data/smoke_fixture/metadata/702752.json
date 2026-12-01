@@ -1,0 +1,88 @@
+{
+  "GalleryNumber": "640",
+  "accessionNumber": "2015.645",
+  "accessionYear": "2015",
+  "additionalImages": [],
+  "artistAlphaSort": "Luti, Benedetto",
+  "artistBeginDate": "1666",
+  "artistDisplayBio": "Italian, Florence 1666–1724 Rome",
+  "artistDisplayName": "Benedetto Luti",
+  "artistEndDate": "1724",
+  "artistGender": "",
+  "artistNationality": "Italian",
+  "artistPrefix": "",
+  "artistRole": "Artist",
+  "artistSuffix": "",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500012192",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q816847",
+  "city": "",
+  "classification": "Paintings",
+  "constituents": [
+    {
+      "constituentID": 164818,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500012192",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q816847",
+      "gender": "",
+      "name": "Benedetto Luti",
+      "role": "Artist"
+    }
+  ],
+  "country": "",
+  "county": "",
+  "creditLine": "Rogers Fund, by exchange, 2015",
+  "culture": "",
+  "department": "European Paintings",
+  "dimensions": "15 × 12 1/8 in. (38.2 × 30.9 cm)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": "Measured by Charlotte Hale",
+      "elementMeasurements": {
+        "Height": 38.1,
+        "Width": 30.797562
+      },
+      "elementName": "Overall"
+    }
+  ],
+  "medium": "Oil on copper",
+  "metadataDate": "2025-01-30T04:54:21.21Z",
+  "objectBeginDate": 1715,
+  "objectDate": "1715–20",
+  "objectEndDate": 1720,
+  "objectID": 702752,
+  "objectName": "Painting",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/702752",
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q78614077",
+  "period": "",
+  "portfolio": "",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/ep/original/DP-20208-001.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-20208-001.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": [
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300025943",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q467",
+      "term": "Women"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/ia/901000087",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q642420",
+      "term": "Christ"
+    }
+  ],
+  "title": "Christ and the Woman of Samaria"
+}

@@ -1,0 +1,88 @@
+{
+  "GalleryNumber": "",
+  "accessionNumber": "66.242.18",
+  "accessionYear": "1966",
+  "additionalImages": [],
+  "artistAlphaSort": "Jennys, William",
+  "artistBeginDate": "1774",
+  "artistDisplayBio": "American, 1774–1859",
+  "artistDisplayName": "William Jennys",
+  "artistEndDate": "1859",
+  "artistGender": "",
+  "artistNationality": "American",
+  "artistPrefix": "",
+  "artistRole": "Artist",
+  "artistSuffix": "",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500029998",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q8013556",
+  "city": "",
+  "classification": "",
+  "constituents": [
+    {
+      "constituentID": 3346,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500029998",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q8013556",
+      "gender": "",
+      "name": "William Jennys",
+      "role": "Artist"
+    }
+  ],
+  "country": "",
+  "county": "",
+  "creditLine": "Gift of Edgar William and Bernice Chrysler Garbisch, 1966",
+  "culture": "American",
+  "department": "The American Wing",
+  "dimensions": "30 x 24 7/8 in. (76.2 x 63.2 cm)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 76.2,
+        "Width": 63.2
+      },
+      "elementName": "Overall"
+    }
+  ],
+  "medium": "Oil on canvas",
+  "metadataDate": "2026-03-31T09:41:00.23Z",
+  "objectBeginDate": 1804,
+  "objectDate": "ca. 1807",
+  "objectEndDate": 1807,
+  "objectID": 14483,
+  "objectName": "Painting",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/14483",
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q19924753",
+  "period": "",
+  "portfolio": "",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/ad/original/186412.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ad/web-large/186412.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": [
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300025928",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q8441",
+      "term": "Men"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300015637",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q134307",
+      "term": "Portraits"
+    }
+  ],
+  "title": "Gentleman of the Hale Family"
+}

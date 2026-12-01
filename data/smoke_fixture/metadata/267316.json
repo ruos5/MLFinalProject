@@ -1,0 +1,88 @@
+{
+  "GalleryNumber": "",
+  "accessionNumber": "1995.96.13",
+  "accessionYear": "1995",
+  "additionalImages": [],
+  "artistAlphaSort": "Bacot, Edmond",
+  "artistBeginDate": "1814",
+  "artistDisplayBio": "French, 1814–1875",
+  "artistDisplayName": "Edmond Bacot",
+  "artistEndDate": "1875",
+  "artistGender": "",
+  "artistNationality": "French",
+  "artistPrefix": "",
+  "artistRole": "Artist",
+  "artistSuffix": "",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500092454",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q16213050",
+  "city": "",
+  "classification": "Photographs",
+  "constituents": [
+    {
+      "constituentID": 55900,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500092454",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q16213050",
+      "gender": "",
+      "name": "Edmond Bacot",
+      "role": "Artist"
+    }
+  ],
+  "country": "",
+  "county": "",
+  "creditLine": "Harris Brisbane Dick Fund, 1995",
+  "culture": "",
+  "department": "Photographs",
+  "dimensions": "34.5 x 26.5 cm (13 9/16 x 10 7/16 in.)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 34.5,
+        "Width": 26.5
+      },
+      "elementName": "Overall"
+    }
+  ],
+  "medium": "Salted paper print from glass negative",
+  "metadataDate": "2025-03-06T04:54:30Z",
+  "objectBeginDate": 1852,
+  "objectDate": "1852–53",
+  "objectEndDate": 1853,
+  "objectID": 267316,
+  "objectName": "Photograph",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/267316",
+  "objectWikidata_URL": "",
+  "period": "",
+  "portfolio": "",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/ph/original/DP139287.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ph/web-large/DP139287.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": [
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300263552",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q12271",
+      "term": "Architecture"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300004789",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q41176",
+      "term": "Buildings"
+    }
+  ],
+  "title": "Cloître Saint-Amand, Rouen"
+}

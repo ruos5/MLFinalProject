@@ -1,0 +1,93 @@
+{
+  "GalleryNumber": "",
+  "accessionNumber": "51.501.3601",
+  "accessionYear": "1951",
+  "additionalImages": [],
+  "artistAlphaSort": "Mitelli, Giuseppe Maria",
+  "artistBeginDate": "1634",
+  "artistDisplayBio": "Italian, Bologna (?) 1634–1718 Bologna",
+  "artistDisplayName": "Giuseppe Maria Mitelli",
+  "artistEndDate": "1718",
+  "artistGender": "",
+  "artistNationality": "Italian",
+  "artistPrefix": "",
+  "artistRole": "Artist",
+  "artistSuffix": "",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500018469",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q3108083",
+  "city": "",
+  "classification": "Prints",
+  "constituents": [
+    {
+      "constituentID": 74977,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500018469",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q3108083",
+      "gender": "",
+      "name": "Giuseppe Maria Mitelli",
+      "role": "Artist"
+    },
+    {
+      "constituentID": 161748,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500115350",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q7824",
+      "gender": "",
+      "name": "After Annibale Carracci",
+      "role": "Artist"
+    }
+  ],
+  "country": "",
+  "county": "",
+  "creditLine": "The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1951",
+  "culture": "",
+  "department": "Drawings and Prints",
+  "dimensions": "Mount: 14 1/4 in. × 10 3/16 in. (36.2 × 25.9 cm)\r\nSheet: 11 1/8 × 7 13/16 in. (28.3 × 19.8 cm)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 28.3,
+        "Width": 19.8
+      },
+      "elementName": "Sheet"
+    },
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 36.2,
+        "Width": 25.9
+      },
+      "elementName": "Mount"
+    }
+  ],
+  "medium": "Etching; first state of three (Bertarelli)",
+  "metadataDate": "2026-03-28T04:49:34.793Z",
+  "objectBeginDate": 1660,
+  "objectDate": "1660",
+  "objectEndDate": 1660,
+  "objectID": 629624,
+  "objectName": "Print",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/629624",
+  "objectWikidata_URL": "",
+  "period": "",
+  "portfolio": "Di Bologna l'Arti per via D'An.ibal' Ca.rac",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP-40138-001.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/dp/web-large/DP-40138-001.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": null,
+  "title": "Vendor of Fans, plate 2 from \"Di Bologna l'Arti per via D'An.ibal' Ca.rac\""
+}

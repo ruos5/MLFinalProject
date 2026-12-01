@@ -1,0 +1,104 @@
+{
+  "GalleryNumber": "",
+  "accessionNumber": "1997.488.9a, b",
+  "accessionYear": "1997",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/ad/original/DP110853.jpg",
+    "https://images.metmuseum.org/CRDImages/ad/original/DP110852.jpg"
+  ],
+  "artistAlphaSort": "Brigden, Zachariah",
+  "artistBeginDate": "1734",
+  "artistDisplayBio": "1734–1787",
+  "artistDisplayName": "Zachariah Brigden",
+  "artistEndDate": "1787",
+  "artistGender": "",
+  "artistNationality": "American",
+  "artistPrefix": "",
+  "artistRole": "Maker",
+  "artistSuffix": "",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500332789",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q26904740",
+  "city": "Boston",
+  "classification": "",
+  "constituents": [
+    {
+      "constituentID": 1870,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500332789",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q26904740",
+      "gender": "",
+      "name": "Zachariah Brigden",
+      "role": "Maker"
+    }
+  ],
+  "country": "United States",
+  "county": "",
+  "creditLine": "Gift of Suzanne dePeyster and Valerie dePeyster, 1997",
+  "culture": "American",
+  "department": "The American Wing",
+  "dimensions": "Overall: 5 11/16 in. (14.4 cm); 4 oz. 6 dwt. (134.3 g)\r\nFoot: Diam. 2 in. (5.1 cm)\r\nBody: H. 3 1/4 in. (8.3 cm); Diam. 1 7/8 in. (4.8 cm); 2 oz. 18 dwt. (90.8 g)\r\nCover: H. 2 3/4 in. (7 cm); 1 oz. 8 dwt. (43.5 g)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "Made in",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 14.4463,
+        "Weight": 0.1343
+      },
+      "elementName": "Overall"
+    },
+    {
+      "elementDescription": "Cover",
+      "elementMeasurements": {
+        "Height": 6.985,
+        "Weight": 0.0435
+      },
+      "elementName": "Other"
+    },
+    {
+      "elementDescription": "Body",
+      "elementMeasurements": {
+        "Diameter": 4.7625,
+        "Height": 8.255,
+        "Weight": 0.0908
+      },
+      "elementName": "Other"
+    },
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Diameter": 5.08
+      },
+      "elementName": "Diam. of foot"
+    }
+  ],
+  "medium": "Silver",
+  "metadataDate": "2026-03-31T09:41:00.23Z",
+  "objectBeginDate": 1760,
+  "objectDate": "1760–75",
+  "objectEndDate": 1775,
+  "objectID": 16311,
+  "objectName": "Caster",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/16311",
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116326470",
+  "period": "",
+  "portfolio": "",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/ad/original/DP110851.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ad/web-large/DP110851.jpg",
+  "region": "New England",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "Massachusetts",
+  "subregion": "",
+  "tags": null,
+  "title": "Caster"
+}

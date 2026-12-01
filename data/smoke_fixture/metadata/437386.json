@@ -1,0 +1,97 @@
+{
+  "GalleryNumber": "",
+  "accessionNumber": "29.100.3",
+  "accessionYear": "1929",
+  "additionalImages": [],
+  "artistAlphaSort": "Rembrandt (Rembrandt van Rijn)",
+  "artistBeginDate": "1606",
+  "artistDisplayBio": "Dutch, Leiden 1606–1669 Amsterdam",
+  "artistDisplayName": "Rembrandt (Rembrandt van Rijn)",
+  "artistEndDate": "1669",
+  "artistGender": "",
+  "artistNationality": "Dutch",
+  "artistPrefix": "",
+  "artistRole": "Artist",
+  "artistSuffix": "",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500011051",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q5598",
+  "city": "",
+  "classification": "Paintings",
+  "constituents": [
+    {
+      "constituentID": 162297,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500011051",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q5598",
+      "gender": "",
+      "name": "Rembrandt (Rembrandt van Rijn)",
+      "role": "Artist"
+    }
+  ],
+  "country": "",
+  "county": "",
+  "creditLine": "H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929",
+  "culture": "",
+  "department": "European Paintings",
+  "dimensions": "44 x 35 in. (111.8 x 88.9 cm)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 111.8,
+        "Width": 88.9
+      },
+      "elementName": "Overall"
+    },
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Depth": 12.7,
+        "Height": 148.5903,
+        "Width": 125.7303
+      },
+      "elementName": "Framed"
+    }
+  ],
+  "medium": "Oil on canvas",
+  "metadataDate": "2026-04-30T04:57:34.577Z",
+  "objectBeginDate": 1632,
+  "objectDate": "1632",
+  "objectEndDate": 1632,
+  "objectID": 437386,
+  "objectName": "Painting",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/437386",
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q20167032",
+  "period": "",
+  "portfolio": "",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/ep/original/DP121326.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ep/web-large/DP121326.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": [
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300025928",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q8441",
+      "term": "Men"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300015637",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q134307",
+      "term": "Portraits"
+    }
+  ],
+  "title": "Portrait of a Man, probably a Member of the Van Beresteyn Family"
+}

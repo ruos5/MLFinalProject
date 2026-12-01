@@ -1,0 +1,102 @@
+{
+  "GalleryNumber": "",
+  "accessionNumber": "1992.366",
+  "accessionYear": "1992",
+  "additionalImages": [],
+  "artistAlphaSort": "Sisley, Alfred",
+  "artistBeginDate": "1839",
+  "artistDisplayBio": "British, Paris 1839–1899 Moret-sur-Loing",
+  "artistDisplayName": "Alfred Sisley",
+  "artistEndDate": "1899",
+  "artistGender": "",
+  "artistNationality": "British",
+  "artistPrefix": "",
+  "artistRole": "Artist",
+  "artistSuffix": "",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500027485",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q175130",
+  "city": "",
+  "classification": "Paintings",
+  "constituents": [
+    {
+      "constituentID": 165111,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500027485",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q175130",
+      "gender": "",
+      "name": "Alfred Sisley",
+      "role": "Artist"
+    }
+  ],
+  "country": "",
+  "county": "",
+  "creditLine": "Bequest of Ralph Friedman, 1992",
+  "culture": "",
+  "department": "European Paintings",
+  "dimensions": "18 3/8 x 22 1/4 in. (46.7 x 56.5 cm)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 46.7,
+        "Width": 56.5
+      },
+      "elementName": "Overall"
+    },
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Depth": 8.255,
+        "Height": 70.4851,
+        "Width": 80.6452
+      },
+      "elementName": "Framed"
+    }
+  ],
+  "medium": "Oil on canvas",
+  "metadataDate": "2026-11-25T04:54:43.983Z",
+  "objectBeginDate": 1891,
+  "objectDate": "1891",
+  "objectEndDate": 1891,
+  "objectID": 437686,
+  "objectName": "Painting",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/437686",
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q19912604",
+  "period": "",
+  "portfolio": "",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/ep/original/DP-33708-001.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-33708-001.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": [
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300008247",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q79007",
+      "term": "Streets"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300133101",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q1311",
+      "term": "Winter"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300055381",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q7561",
+      "term": "Snow"
+    }
+  ],
+  "title": "Rue Eugène Moussoir at Moret: Winter"
+}

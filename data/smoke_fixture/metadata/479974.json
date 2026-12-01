@@ -1,0 +1,91 @@
+{
+  "GalleryNumber": "",
+  "accessionNumber": "08.21.214",
+  "accessionYear": "1908",
+  "additionalImages": [],
+  "artistAlphaSort": "Unknown Designer",
+  "artistBeginDate": "",
+  "artistDisplayBio": "",
+  "artistDisplayName": "Unknown Designer",
+  "artistEndDate": "",
+  "artistGender": "",
+  "artistNationality": "",
+  "artistPrefix": "",
+  "artistRole": "Designer",
+  "artistSuffix": "",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500125274",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q24238356",
+  "city": "",
+  "classification": "Textiles-Woven",
+  "constituents": [
+    {
+      "constituentID": 169986,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500125274",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q24238356",
+      "gender": "",
+      "name": "Unknown Designer",
+      "role": "Designer"
+    },
+    {
+      "constituentID": 165507,
+      "constituentULAN_URL": "",
+      "constituentWikidata_URL": "",
+      "gender": "",
+      "name": "J. Claude Frères &amp; Co.",
+      "role": "Manufacturer"
+    }
+  ],
+  "country": "",
+  "county": "",
+  "creditLine": "Rogers Fund, 1908",
+  "culture": "",
+  "department": "Modern and Contemporary Art",
+  "dimensions": "6 × 7 7/8 in. (15.2 × 20 cm)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 15.24003,
+        "Width": 20.00254
+      },
+      "elementName": "Overall"
+    }
+  ],
+  "medium": "Silk",
+  "metadataDate": "2025-04-10T04:58:40.263Z",
+  "objectBeginDate": 1900,
+  "objectDate": "ca. 1900",
+  "objectEndDate": 1900,
+  "objectID": 479974,
+  "objectName": "Textile sample",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/479974",
+  "objectWikidata_URL": "",
+  "period": "",
+  "portfolio": "",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/ma/original/DP10397.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ma/web-large/DP10397.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": [
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300132399",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q506",
+      "term": "Flowers"
+    }
+  ],
+  "title": "Textile sample"
+}

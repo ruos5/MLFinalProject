@@ -1,0 +1,97 @@
+{
+  "GalleryNumber": "824",
+  "accessionNumber": "61.101.15",
+  "accessionYear": "1961",
+  "additionalImages": [],
+  "artistAlphaSort": "Renoir, Auguste",
+  "artistBeginDate": "1841",
+  "artistDisplayBio": "French, Limoges 1841–1919 Cagnes-sur-Mer",
+  "artistDisplayName": "Auguste Renoir",
+  "artistEndDate": "1919",
+  "artistGender": "",
+  "artistNationality": "French",
+  "artistPrefix": "",
+  "artistRole": "Artist",
+  "artistSuffix": "",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500115467",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q39931",
+  "city": "",
+  "classification": "Paintings",
+  "constituents": [
+    {
+      "constituentID": 162302,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500115467",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q39931",
+      "gender": "",
+      "name": "Auguste Renoir",
+      "role": "Artist"
+    }
+  ],
+  "country": "",
+  "county": "",
+  "creditLine": "Bequest of Stephen C. Clark, 1960",
+  "culture": "",
+  "department": "European Paintings",
+  "dimensions": "16 1/8 x 12 3/4 in. (41 x 32.4 cm)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": true,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 41,
+        "Width": 32.4
+      },
+      "elementName": "Overall"
+    },
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Depth": 8.89,
+        "Height": 62.2301,
+        "Width": 53.3401
+      },
+      "elementName": "Framed"
+    }
+  ],
+  "medium": "Oil on canvas",
+  "metadataDate": "2026-10-06T04:59:37.62Z",
+  "objectBeginDate": 1879,
+  "objectDate": "1879",
+  "objectEndDate": 1879,
+  "objectID": 437425,
+  "objectName": "Painting",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/437425",
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q20167158",
+  "period": "",
+  "portfolio": "",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/ep/original/DT1489.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1489.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": [
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300247581",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q3031",
+      "term": "Girls"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300015637",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q134307",
+      "term": "Portraits"
+    }
+  ],
+  "title": "Marguerite-Thérèse (Margot) Berard (1874–1956)"
+}

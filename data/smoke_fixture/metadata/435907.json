@@ -1,0 +1,107 @@
+{
+  "GalleryNumber": "623",
+  "accessionNumber": "47.12",
+  "accessionYear": "1947",
+  "additionalImages": [],
+  "artistAlphaSort": "Claude Lorrain (Claude Gellée)",
+  "artistBeginDate": "1604",
+  "artistDisplayBio": "French, Chamagne 1604/5?–1682 Rome",
+  "artistDisplayName": "Claude Lorrain (Claude Gellée)",
+  "artistEndDate": "1682",
+  "artistGender": "",
+  "artistNationality": "French",
+  "artistPrefix": "",
+  "artistRole": "Artist",
+  "artistSuffix": "",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500115366",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q214074",
+  "city": "",
+  "classification": "Paintings",
+  "constituents": [
+    {
+      "constituentID": 161774,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500115366",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q214074",
+      "gender": "",
+      "name": "Claude Lorrain (Claude Gellée)",
+      "role": "Artist"
+    }
+  ],
+  "country": "",
+  "county": "",
+  "creditLine": "Fletcher Fund, 1947",
+  "culture": "",
+  "department": "European Paintings",
+  "dimensions": "40 1/2 x 52 3/4 in. (102.9 x 134 cm)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 102.9,
+        "Width": 134
+      },
+      "elementName": "Overall"
+    },
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Depth": 11.430023,
+        "Height": 130.81026,
+        "Width": 162.56032
+      },
+      "elementName": "Framed"
+    }
+  ],
+  "medium": "Oil on canvas",
+  "metadataDate": "2026-09-05T04:58:27.893Z",
+  "objectBeginDate": 1646,
+  "objectDate": "possibly 1646–47",
+  "objectEndDate": 1647,
+  "objectID": 435907,
+  "objectName": "Painting",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/435907",
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q19904837",
+  "period": "",
+  "portfolio": "",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/ep/original/DP-14936-013.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-14936-013.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": [
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300404114",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q5937779",
+      "term": "Human Figures"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300250120",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q830",
+      "term": "Cows"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300132294",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q191163",
+      "term": "Landscapes"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300343621",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q11326182",
+      "term": "Dawn"
+    }
+  ],
+  "title": "Sunrise"
+}

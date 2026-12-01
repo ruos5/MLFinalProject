@@ -1,0 +1,107 @@
+{
+  "GalleryNumber": "719",
+  "accessionNumber": "97.33",
+  "accessionYear": "1897",
+  "additionalImages": [],
+  "artistAlphaSort": "Peale, Charles Willson",
+  "artistBeginDate": "1741",
+  "artistDisplayBio": "American, Chester, Maryland 1741–1827 Philadelphia, Pennsylvania",
+  "artistDisplayName": "Charles Willson Peale",
+  "artistEndDate": "1827",
+  "artistGender": "",
+  "artistNationality": "American",
+  "artistPrefix": "",
+  "artistRole": "Artist",
+  "artistSuffix": "",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500017914",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q454945",
+  "city": "",
+  "classification": "",
+  "constituents": [
+    {
+      "constituentID": 162210,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500017914",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q454945",
+      "gender": "",
+      "name": "Charles Willson Peale",
+      "role": "Artist"
+    }
+  ],
+  "country": "",
+  "county": "",
+  "creditLine": "Gift of Collis P. Huntington, 1897",
+  "culture": "American",
+  "department": "The American Wing",
+  "dimensions": "95 x 61 3/4 in. (241.3 x 156.8 cm)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": true,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 241.3,
+        "Width": 156.8
+      },
+      "elementName": "Overall"
+    },
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Depth": 15.2,
+        "Height": 275.59055,
+        "Width": 191.8
+      },
+      "elementName": "Framed"
+    }
+  ],
+  "medium": "Oil on canvas",
+  "metadataDate": "2025-10-03T04:51:20.327Z",
+  "objectBeginDate": 1776,
+  "objectDate": "ca. 1779–81",
+  "objectEndDate": 1781,
+  "objectID": 11707,
+  "objectName": "Painting",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/11707",
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q19924503",
+  "period": "",
+  "portfolio": "",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/ad/original/DP167126.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ad/web-large/DP167126.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": [
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300036936",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q81103",
+      "term": "Cannons"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/ulan/500126198",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q23",
+      "term": "George Washington"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300025928",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q8441",
+      "term": "Men"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300015637",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q134307",
+      "term": "Portraits"
+    }
+  ],
+  "title": "George Washington"
+}

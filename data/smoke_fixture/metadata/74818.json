@@ -1,0 +1,108 @@
+{
+  "GalleryNumber": "",
+  "accessionNumber": "2008.270",
+  "accessionYear": "2008",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/as/original/DP214830.jpg",
+    "https://images.metmuseum.org/CRDImages/as/original/DP214831.jpg",
+    "https://images.metmuseum.org/CRDImages/as/original/DP214832.jpg",
+    "https://images.metmuseum.org/CRDImages/as/original/DP214833.jpg",
+    "https://images.metmuseum.org/CRDImages/as/original/DP214834.jpg",
+    "https://images.metmuseum.org/CRDImages/as/original/DP214835.jpg",
+    "https://images.metmuseum.org/CRDImages/as/original/DP214836.jpg",
+    "https://images.metmuseum.org/CRDImages/as/original/DP214837.jpg",
+    "https://images.metmuseum.org/CRDImages/as/original/DP214838.jpg",
+    "https://images.metmuseum.org/CRDImages/as/original/DP214839.jpg",
+    "https://images.metmuseum.org/CRDImages/as/original/DP214840.jpg",
+    "https://images.metmuseum.org/CRDImages/as/original/DP214841.jpg",
+    "https://images.metmuseum.org/CRDImages/as/original/DP214842.jpg",
+    "https://images.metmuseum.org/CRDImages/as/original/DP214843.jpg",
+    "https://images.metmuseum.org/CRDImages/as/original/DP214844.jpg",
+    "https://images.metmuseum.org/CRDImages/as/original/DP214845.jpg",
+    "https://images.metmuseum.org/CRDImages/as/original/DP214846.jpg",
+    "https://images.metmuseum.org/CRDImages/as/original/DP214847.jpg",
+    "https://images.metmuseum.org/CRDImages/as/original/DP214848.jpg"
+  ],
+  "artistAlphaSort": "Gao Jian",
+  "artistBeginDate": "1634",
+  "artistDisplayBio": "Chinese, 1634–after 1715",
+  "artistDisplayName": "Gao Jian",
+  "artistEndDate": "1725",
+  "artistGender": "",
+  "artistNationality": "Chinese",
+  "artistPrefix": "",
+  "artistRole": "Artist",
+  "artistSuffix": "",
+  "artistULAN_URL": "(not assigned)",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q45459984",
+  "city": "",
+  "classification": "Paintings",
+  "constituents": [
+    {
+      "constituentID": 18311,
+      "constituentULAN_URL": "(not assigned)",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q45459984",
+      "gender": "",
+      "name": "Gao Jian",
+      "role": "Artist"
+    }
+  ],
+  "country": "",
+  "county": "",
+  "creditLine": "Purchase, The Vincent Astor Foundation Gift and The Dillon Fund Gift, 2008",
+  "culture": "China",
+  "department": "Asian Art",
+  "dimensions": "Image: 13 11/16 x 35 7/16 in. (34.8 x 90 cm)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 34.8,
+        "Width": 90
+      },
+      "elementName": "Image"
+    }
+  ],
+  "medium": "Handscroll; ink on paper",
+  "metadataDate": "2025-03-06T04:54:30Z",
+  "objectBeginDate": 1698,
+  "objectDate": "1698",
+  "objectEndDate": 1698,
+  "objectID": 74818,
+  "objectName": "Handscroll",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/74818",
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q78706666",
+  "period": "Qing dynasty (1644–1911)",
+  "portfolio": "",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/as/original/DP214835_CRD.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/DP214835_CRD.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": [
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300008090",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q1107656",
+      "term": "Gardens"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300132294",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q191163",
+      "term": "Landscapes"
+    }
+  ],
+  "title": "Discourse on Poetry"
+}

@@ -1,0 +1,103 @@
+{
+  "GalleryNumber": "705",
+  "accessionNumber": "33.120.210",
+  "accessionYear": "1933",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/ad/original/DP110818.jpg"
+  ],
+  "artistAlphaSort": "Forbes, William",
+  "artistBeginDate": "1826",
+  "artistDisplayBio": "baptized 1799, active New York, 1826–63",
+  "artistDisplayName": "William Forbes",
+  "artistEndDate": "1863",
+  "artistGender": "",
+  "artistNationality": "American",
+  "artistPrefix": "",
+  "artistRole": "Maker",
+  "artistSuffix": "",
+  "artistULAN_URL": "",
+  "artistWikidata_URL": "",
+  "city": "New York",
+  "classification": "",
+  "constituents": [
+    {
+      "constituentID": 1294,
+      "constituentULAN_URL": "",
+      "constituentWikidata_URL": "",
+      "gender": "",
+      "name": "William Forbes",
+      "role": "Maker"
+    }
+  ],
+  "country": "United States",
+  "county": "",
+  "creditLine": "Bequest of Alphonso T. Clearwater, 1933",
+  "culture": "American",
+  "department": "The American Wing",
+  "dimensions": "Overall: 6 13/16 x 2 3/4 in. (17.3 x 7 cm); 5 oz. 7 dwt. (167.1 g)\r\nBody: H. 4 5/8 in. (11.7 cm); 4 oz. 7 dwt. (135.3 g)\r\nCover: H. 2 1/2 in. (6.4 cm); 1 oz. (31.8 g)\r\nFoot: Diam. 2 1/16 in. (5.2 cm)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "Made in",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Diameter": 5.2388
+      },
+      "elementName": "Diam. of foot"
+    },
+    {
+      "elementDescription": "Cover",
+      "elementMeasurements": {
+        "Height": 6.35,
+        "Weight": 0.0318
+      },
+      "elementName": "Other"
+    },
+    {
+      "elementDescription": "Body",
+      "elementMeasurements": {
+        "Height": 11.7475,
+        "Weight": 0.1353
+      },
+      "elementName": "Other"
+    },
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Diameter": 6.985,
+        "Height": 17.3038,
+        "Weight": 0.1671
+      },
+      "elementName": "Overall"
+    }
+  ],
+  "medium": "Silver",
+  "metadataDate": "2025-01-30T04:54:21.21Z",
+  "objectBeginDate": 1835,
+  "objectDate": "ca. 1840",
+  "objectEndDate": 1845,
+  "objectID": 1466,
+  "objectName": "Caster",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/1466",
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116372193",
+  "period": "",
+  "portfolio": "",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/ad/original/DP110817.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ad/web-large/DP110817.jpg",
+  "region": "Mid-Atlantic",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "New York",
+  "subregion": "",
+  "tags": null,
+  "title": "Caster"
+}

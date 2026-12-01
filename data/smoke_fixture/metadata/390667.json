@@ -1,0 +1,85 @@
+{
+  "GalleryNumber": "",
+  "accessionNumber": "20.40.2(94)",
+  "accessionYear": "1920",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/dp/original/DP-14176-094.jpg"
+  ],
+  "artistAlphaSort": "Chippendale, Thomas",
+  "artistBeginDate": "1718",
+  "artistDisplayBio": "British, baptised Otley, West Yorkshire 1718–1779 London",
+  "artistDisplayName": "Thomas Chippendale",
+  "artistEndDate": "1779",
+  "artistGender": "",
+  "artistNationality": "British",
+  "artistPrefix": "",
+  "artistRole": "Artist",
+  "artistSuffix": "",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500015768",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q314278",
+  "city": "London",
+  "classification": "Drawings",
+  "constituents": [
+    {
+      "constituentID": 161434,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500015768",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q314278",
+      "gender": "",
+      "name": "Thomas Chippendale",
+      "role": "Artist"
+    }
+  ],
+  "country": "",
+  "county": "",
+  "creditLine": "Rogers Fund, 1920",
+  "culture": "",
+  "department": "Drawings and Prints",
+  "dimensions": "sheet: 8 1/8 x 12 1/8 in. (20.7 x 30.9 cm)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "Published in",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 20.716917,
+        "Width": 30.876936
+      },
+      "elementName": "Sheet"
+    }
+  ],
+  "medium": "Black ink, gray wash",
+  "metadataDate": "2025-03-06T04:54:30Z",
+  "objectBeginDate": 1754,
+  "objectDate": "1754",
+  "objectEndDate": 1754,
+  "objectID": 390667,
+  "objectName": "Drawing Ornament and Architecture",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/390667",
+  "objectWikidata_URL": "",
+  "period": "",
+  "portfolio": "",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP118243.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/dp/web-large/DP118243.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": [
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300037680",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q14745",
+      "term": "Furniture"
+    }
+  ],
+  "title": "Hanging Shelves, from Chippendale Drawings, Vol. II"
+}

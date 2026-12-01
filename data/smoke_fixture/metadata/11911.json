@@ -1,0 +1,97 @@
+{
+  "GalleryNumber": "",
+  "accessionNumber": "32.73.2",
+  "accessionYear": "1932",
+  "additionalImages": [],
+  "artistAlphaSort": "Richards, William Trost",
+  "artistBeginDate": "1833",
+  "artistDisplayBio": "American, Philadelphia, Pennsylvania 1833–1905 Newport, Rhode Island",
+  "artistDisplayName": "William Trost Richards",
+  "artistEndDate": "1905",
+  "artistGender": "",
+  "artistNationality": "American",
+  "artistPrefix": "",
+  "artistRole": "Artist",
+  "artistSuffix": "",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500014455",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q1985982",
+  "city": "",
+  "classification": "",
+  "constituents": [
+    {
+      "constituentID": 162306,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500014455",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q1985982",
+      "gender": "",
+      "name": "William Trost Richards",
+      "role": "Artist"
+    }
+  ],
+  "country": "",
+  "county": "",
+  "creditLine": "Gift of Mrs. William T. Brewster, 1932",
+  "culture": "American",
+  "department": "The American Wing",
+  "dimensions": "8 3/4 x 15 7/8 in. (22.2 x 40.3 cm)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Depth": 9,
+        "Height": 44,
+        "Width": 62.5
+      },
+      "elementName": "Framed"
+    },
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 22.2,
+        "Width": 40.3
+      },
+      "elementName": "Overall"
+    }
+  ],
+  "medium": "Oil on board",
+  "metadataDate": "2026-03-31T09:41:00.23Z",
+  "objectBeginDate": 1890,
+  "objectDate": "1890s",
+  "objectEndDate": 1899,
+  "objectID": 11911,
+  "objectName": "Painting",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/11911",
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q19923946",
+  "period": "",
+  "portfolio": "",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/ad/original/ap32.73.2.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ad/web-large/ap32.73.2.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": [
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300117546",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q158607",
+      "term": "Seascapes"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300343616",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q165848",
+      "term": "Waves"
+    }
+  ],
+  "title": "Surf on Rocks"
+}

@@ -1,0 +1,92 @@
+{
+  "GalleryNumber": "",
+  "accessionNumber": "2007.164.1",
+  "accessionYear": "2007",
+  "additionalImages": [],
+  "artistAlphaSort": "Carus, Carl Gustav",
+  "artistBeginDate": "1789",
+  "artistDisplayBio": "German, Leipzig 1789–1869 Dresden",
+  "artistDisplayName": "Carl Gustav Carus",
+  "artistEndDate": "1869",
+  "artistGender": "",
+  "artistNationality": "German",
+  "artistPrefix": "",
+  "artistRole": "Artist",
+  "artistSuffix": "",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500004882",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q61987",
+  "city": "",
+  "classification": "Paintings",
+  "constituents": [
+    {
+      "constituentID": 161755,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500004882",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q61987",
+      "gender": "",
+      "name": "Carl Gustav Carus",
+      "role": "Artist"
+    }
+  ],
+  "country": "",
+  "county": "",
+  "creditLine": "Gift of Eugene V. Thaw, 2007",
+  "culture": "",
+  "department": "European Paintings",
+  "dimensions": "11 1/4 x 8 1/4 in. (28.6 x 21 cm)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 28.5751,
+        "Width": 20.955
+      },
+      "elementName": "Overall"
+    },
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Depth": 4.4450088,
+        "Height": 35.56007,
+        "Width": 28.257557
+      },
+      "elementName": "Framed"
+    }
+  ],
+  "medium": "Oil on paper, laid down on cardboard",
+  "metadataDate": "2026-10-06T04:59:37.62Z",
+  "objectBeginDate": 1819,
+  "objectDate": "ca. 1824",
+  "objectEndDate": 1829,
+  "objectID": 438947,
+  "objectName": "Painting",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/438947",
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q19913034",
+  "period": "",
+  "portfolio": "",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/ep/original/DP-34303-001.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-34303-001.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": [
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300002767",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q21263223",
+      "term": "Doorways"
+    }
+  ],
+  "title": "An Overgrown Mineshaft"
+}

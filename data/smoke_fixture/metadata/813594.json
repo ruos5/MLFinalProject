@@ -1,0 +1,92 @@
+{
+  "GalleryNumber": "760",
+  "accessionNumber": "2018.501.2",
+  "accessionYear": "2018",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/ad/original/AW_LP_2018_501_2.jpg",
+    "https://images.metmuseum.org/CRDImages/ad/original/AW_LP_2018_501_2_framed.jpg",
+    "https://images.metmuseum.org/CRDImages/ad/original/DP-18966-002.jpg"
+  ],
+  "artistAlphaSort": "Inman, Henry",
+  "artistBeginDate": "1801",
+  "artistDisplayBio": "American, Utica, New York 1801–1846 New York",
+  "artistDisplayName": "Henry Inman",
+  "artistEndDate": "1846",
+  "artistGender": "",
+  "artistNationality": "American",
+  "artistPrefix": "",
+  "artistRole": "Artist",
+  "artistSuffix": "",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500021656",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q3132855",
+  "city": "",
+  "classification": "",
+  "constituents": [
+    {
+      "constituentID": 164576,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500021656",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q3132855",
+      "gender": "",
+      "name": "Henry Inman",
+      "role": "Artist"
+    }
+  ],
+  "country": "",
+  "county": "",
+  "creditLine": "Gift of Gerald and Kathleen Peters, in celebration of the Museum's 150th Anniversary, 2018",
+  "culture": "American",
+  "department": "The American Wing",
+  "dimensions": "30 × 25 in. (76.2 × 63.5 cm)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 76.20015,
+        "Width": 63.500126
+      },
+      "elementName": "Overall"
+    }
+  ],
+  "medium": "Oil on canvas",
+  "metadataDate": "2026-01-14T04:51:02.887Z",
+  "objectBeginDate": 1832,
+  "objectDate": "1832–33",
+  "objectEndDate": 1833,
+  "objectID": 813594,
+  "objectName": "Painting",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/813594",
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q78610486",
+  "period": "",
+  "portfolio": "",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/ad/original/DP-18966-001.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-18966-001.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": [
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300025928",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q8441",
+      "term": "Men"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300015637",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q134307",
+      "term": "Portraits"
+    }
+  ],
+  "title": "Pes-Ke-Le-Cha-Co"
+}

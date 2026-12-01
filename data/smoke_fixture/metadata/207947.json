@@ -1,0 +1,90 @@
+{
+  "GalleryNumber": "",
+  "accessionNumber": "1991.21",
+  "accessionYear": "1991",
+  "additionalImages": [],
+  "artistAlphaSort": "Adriano Fiorentino",
+  "artistBeginDate": "1450",
+  "artistDisplayBio": "Italian, Florence (?) born ca. 1450–60, died 1499 Florence",
+  "artistDisplayName": "Adriano Fiorentino (Adriano di Giovanni de' Maestri)",
+  "artistEndDate": "1499",
+  "artistGender": "",
+  "artistNationality": "Italian",
+  "artistPrefix": "",
+  "artistRole": "Artist",
+  "artistSuffix": "",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500047965",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q1119290",
+  "city": "",
+  "classification": "Sculpture",
+  "constituents": [
+    {
+      "constituentID": 161570,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500047965",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q1119290",
+      "gender": "",
+      "name": "Adriano Fiorentino (Adriano di Giovanni de&#39; Maestri)",
+      "role": "Artist"
+    }
+  ],
+  "country": "",
+  "county": "",
+  "creditLine": "Purchase, Gift of J. Pierpont Morgan, by exchange, 1991",
+  "culture": "",
+  "department": "European Sculpture and Decorative Arts",
+  "dimensions": "Overall (wt. confirmed): H. 19 7/8 x W. 13 1/8 x D. 4 1/2 in., Wt. 73lb. (50.5 x 33.3 x 11.4 cm, 33.1126kg)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "",
+  "isHighlight": false,
+  "isPublicDomain": true,
+  "isTimelineWork": false,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": "wt. confirmed",
+      "elementMeasurements": {
+        "Depth": 11.430023,
+        "Height": 50.4826,
+        "Weight": 33.1126,
+        "Width": 33.3376
+      },
+      "elementName": "Overall"
+    }
+  ],
+  "medium": "Marble",
+  "metadataDate": "2025-01-31T04:54:36.6Z",
+  "objectBeginDate": 1485,
+  "objectDate": "ca. 1490",
+  "objectEndDate": 1495,
+  "objectID": 207947,
+  "objectName": "Relief",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/207947",
+  "objectWikidata_URL": "",
+  "period": "",
+  "portfolio": "",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/es/original/DP232161.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/es/web-large/DP232161.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": [
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300025928",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q8441",
+      "term": "Men"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300123319",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q4382010",
+      "term": "Profiles"
+    }
+  ],
+  "title": "Giovanni Gioviano Pontano (1426–1503)"
+}
