@@ -1,0 +1,131 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ruos5/MLFinalProject/utilities/verification/receipt_schema.json",
+  "title": "Artwork-search run receipt",
+  "type": "object",
+  "required": [
+    "schema_version", "run_id", "timestamp", "git_commit", "git_dirty", "config", "config_hash", "device",
+    "num_threads", "python_version", "package_versions", "dataset", "model", "embedding_cache", "thresholds",
+    "labels_status", "n_queries", "n_results", "decision_counts", "obligation_counts", "failure_injections",
+    "n_failure_injections", "unwarranted_claim_count", "unwarranted_claims", "repair", "replay",
+    "runtime_seconds", "peak_memory_mb", "compute", "artifacts", "a1_interface", "a2_interface", "a3_interface"
+  ],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "run_id": {"type": "string", "minLength": 1},
+    "timestamp": {"type": "string", "minLength": 10},
+    "git_commit": {"type": "string", "minLength": 1},
+    "git_dirty": {"type": "boolean"},
+    "config": {"type": "object"},
+    "config_hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "device": {"const": "cpu"},
+    "num_threads": {"type": "integer", "minimum": 1},
+    "python_version": {"type": "string"},
+    "package_versions": {"type": "object", "required": ["torch", "transformers", "numpy"]},
+    "dataset": {
+      "type": "object",
+      "required": ["manifest", "dataset_hash", "object_count"],
+      "properties": {
+        "dataset_hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "object_count": {"type": "integer", "minimum": 1}
+      }
+    },
+    "model": {
+      "type": "object",
+      "required": ["name", "revision", "weight_sha256"],
+      "properties": {"weight_sha256": {"type": "string", "minLength": 1}, "fine_tuned": {"const": false}}
+    },
+    "embedding_cache": {
+      "type": "object",
+      "required": ["dir", "embeds_sha256"],
+      "properties": {"embeds_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+    },
+    "thresholds": {
+      "type": "object",
+      "required": ["mode", "verify_threshold", "suggest_threshold"],
+      "properties": {"verify_threshold": {"type": "number"}, "suggest_threshold": {"type": "number"}}
+    },
+    "labels_status": {"enum": ["draft", "manual", "none"]},
+    "n_queries": {"type": "integer", "minimum": 0},
+    "n_results": {"type": "integer", "minimum": 0},
+    "decision_counts": {
+      "type": "object",
+      "required": ["verified", "unverified", "defer"],
+      "additionalProperties": false,
+      "properties": {
+        "verified": {"type": "integer", "minimum": 0},
+        "unverified": {"type": "integer", "minimum": 0},
+        "defer": {"type": "integer", "minimum": 0}
+      }
+    },
+    "obligation_counts": {
+      "type": "object",
+      "required": ["OBL_META_FIELDS", "OBL_IMAGE_AVAILABLE", "OBL_EMBEDDING_VALID", "OBL_SCORE_AVAILABLE", "OBL_THRESHOLD", "OBL_CRITERIA"],
+      "additionalProperties": {
+        "type": "object",
+        "required": ["pass", "fail", "unknown"],
+        "properties": {
+          "pass": {"type": "integer", "minimum": 0},
+          "fail": {"type": "integer", "minimum": 0},
+          "unknown": {"type": "integer", "minimum": 0}
+        }
+      }
+    },
+    "failure_injections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["failure_id", "target_object_id", "expected_decision", "actual_decision", "detected",
+                     "detected_by", "repair_attempted", "repair_succeeded", "passed"],
+        "properties": {
+          "failure_id": {"type": "string"},
+          "target_object_id": {"type": "integer"},
+          "expected_decision": {"enum": ["verified", "unverified", "defer"]},
+          "actual_decision": {"enum": ["verified", "unverified", "defer"]},
+          "detected": {"type": "boolean"},
+          "detected_by": {"type": "array", "items": {"type": "string"}},
+          "repair_attempted": {"type": "boolean"},
+          "repair_succeeded": {"type": ["boolean", "null"]},
+          "passed": {"type": "boolean"}
+        }
+      }
+    },
+    "n_failure_injections": {"type": "integer", "minimum": 0},
+    "unwarranted_claim_count": {"type": "integer", "minimum": 0},
+    "unwarranted_claims": {"type": "array"},
+    "repair": {
+      "type": "object",
+      "required": ["attempts", "successes"],
+      "properties": {"attempts": {"type": "integer", "minimum": 0}, "successes": {"type": "integer", "minimum": 0}}
+    },
+    "replay": {"type": "object", "required": ["n_records", "n_mismatches"]},
+    "metrics": {"type": ["object", "null"]},
+    "runtime_seconds": {
+      "type": "object",
+      "required": ["stages", "total"],
+      "properties": {"total": {"type": "number"}, "stages": {"type": "object", "additionalProperties": {"type": "number"}}}
+    },
+    "peak_memory_mb": {"type": "number"},
+    "compute": {
+      "type": "object",
+      "required": ["gpu_used", "api_calls", "network_used_in_run"],
+      "properties": {
+        "gpu_used": {"type": "boolean"},
+        "api_calls": {"type": "integer"},
+        "network_used_in_run": {"type": "boolean"}
+      }
+    },
+    "artifacts": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+    },
+    "a1_interface": {"type": "object"},
+    "a2_interface": {"type": "object"},
+    "a3_interface": {
+      "type": "object",
+      "required": ["causal"],
+      "properties": {"causal": {"const": "not_applicable"}}
+    }
+  }
+}
