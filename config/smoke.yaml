@@ -1,34 +1,71 @@
 run_id: artwork-search-smoke
 seed: 42
 device: cpu
+num_threads: 4
+cpu_affinity_cores: 4          # pin the process to 4 CPUs so measured runtime reflects the 4-core budget
 
 data:
   source: met_open_access
   local_only: true
-  max_artworks: 10
-  max_queries: 3
+  manifest: data/smoke_fixture/dataset.json   # committed fixture (24 resized images + metadata)
+  max_artworks: 24
   require_images: true
+  required_fields: [objectID, title, artistDisplayName, objectDate, department, medium, "classification|objectName"]
+
+queries:
+  path: data/queries/queries.jsonl
+  query_ids: [q03, q21, q24, q31, adv01]       # includes one adversarial query
+  max_queries: 5
+
+labels:
+  manual: data/queries/qrels.jsonl              # hand labels (take precedence once present)
+  draft: data/queries/qrels_draft.jsonl         # source=draft_auto pooled labels
 
 model:
   name: openai/clip-vit-base-patch32
+  tag: clip-vit-b32
+  revision: 3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268
+  local_path: models/clip-vit-b32
   pretrained: true
   fine_tune: false
   cache_embeddings: true
+  embedding_cache: artifacts/embeddings/clip-vit-b32/smoke
+  batch_size: 8
 
 search:
   top_k: 5
-  similarity_threshold: 0.25
+  score_decimals: 6
+
+baseline:
+  type: bm25
+  k1: 1.5
+  b: 0.75
 
 policy:
   require_metadata_checks: true
   fail_closed: true
   allow_unverified_results: true
   defer_on_missing_evidence: true
+  thresholds:
+    mode: file                                   # thresholds calibrated on val by config/cpu.yaml
+    file: artifacts/calibration/thresholds.json
+  repair:
+    enabled: true
+    max_attempts: 2
+  embedding_norm_tolerance: 0.001
+  check_timeout_s: 10
+
+failure_injection:
+  enabled: true
+  injections: [corrupt_image, missing_embedding_repairable, missing_artist_date, adversarial_high_similarity]
 
 evaluation:
   enabled: true
-  failure_injection: true
+  split: test
+  k_values: [1, 5]
+  conditions: [missing_metadata]
+  condition_fraction: 0.2
 
 output:
-  receipt_path: experiments/receipt-smoke.json
-  results_path: experiments/results-smoke.json
+  run_dir: experiments/smoke
+  receipt_copy: experiments/receipt.json
