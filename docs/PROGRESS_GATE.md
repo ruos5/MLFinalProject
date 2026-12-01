@@ -6,8 +6,8 @@ Every number below was copied from the committed run outputs; none is an estimat
 ## Working repository
 
 - **Repository:** https://github.com/ruos5/MLFinalProject (branch `main`).
-- **Evidence commit:** the run evidence was produced at commit `4fbbcb2`, with
-  `git_dirty: false` in both receipts. It was committed in `e2b9236`.
+- **Evidence commit:** the run evidence was produced at commit `1917810`, with
+  `git_dirty: false` in both receipts. It was committed in the commit that follows it.
 - **Clean install.** Python 3.11 with a fully pinned [requirements.lock](../requirements.lock):
   torch `2.15.0+cpu` from the PyTorch CPU index, transformers `5.24.1`, numpy `2.4.6`,
   pillow `13.0.0`, rank-bm25 `0.2.2` and jsonschema `4.26.0`. See [README.md](../README.md) §1–3.
@@ -59,10 +59,10 @@ Every number below was copied from the committed run outputs; none is an estimat
 
 ```
 $ pytest -q
-92 passed in 7.78s                                   [exit code: 0]
+92 passed in 7.92s                                   [exit code: 0]
 
 $ python -m src.run --config config/smoke.yaml --device cpu
-[run] decisions {'verified': 0, 'unverified': 4, 'defer': 21}  injections passed 4/4  unwarranted=0  runtime=2.4s  peak_rss=849MB
+[run] decisions {'verified': 0, 'unverified': 4, 'defer': 21}  injections passed 4/4  unwarranted=0  runtime=1.9s  peak_rss=848MB
                                                      [exit code: 0]
 
 $ python -m src.evaluate --config config/cpu.yaml --device cpu
@@ -72,7 +72,7 @@ $ python -m src.evaluate --config config/cpu.yaml --device cpu
                                                      [exit code: 0]
 
 $ python -m utilities.verification.validate --strict experiments/receipt.json
-PASS (strict): experiments/receipt.json  run_id=artwork-search-cpu-dfebb964  results=410  decisions={'defer': 154, 'unverified': 242, 'verified': 14}  injections=8  unwarranted=0  artifacts_verified=25  runtime=21.1008s  peak_mem=906.1MB
+PASS (strict): experiments/receipt.json  run_id=artwork-search-cpu-dfebb964  results=410  decisions={'defer': 154, 'unverified': 242, 'verified': 14}  injections=8  unwarranted=0  artifacts_verified=25  runtime=20.9193s  peak_mem=906.7MB
                                                      [exit code: 0]
 ```
 
@@ -112,7 +112,7 @@ The output is in [experiments/smoke/](../experiments/smoke/):
 
 | Smoke run fact | Value (from `experiments/smoke/receipt.json`) |
 |---|---|
-| run_id | `artwork-search-smoke-c794ba61` (commit `4fbbcb2`, dirty = false) |
+| run_id | `artwork-search-smoke-c794ba61` (commit `1917810`, dirty = false) |
 | Dataset | 24 objects, hash `523071d0796d84a4…` |
 | Results | 25 (5 queries × top-5) |
 | Decisions | verified 0 · unverified 4 · defer 21 |
@@ -121,8 +121,8 @@ The output is in [experiments/smoke/](../experiments/smoke/):
 | Unwarranted claims | 0 |
 | Repair | 2 attempted, 1 succeeded (the unrepairable `corrupt_image` failed as designed) |
 | Replay | 44 records, 0 mismatches |
-| Runtime | **2.36 s** run total (1.99 s of that is loading the model) |
-| Peak RSS | **848.9 MB** |
+| Runtime | **1.87 s** run total (1.52 s of that is loading the model) |
+| Peak RSS | **848.5 MB** |
 | Validator | `PASS (strict)` on `experiments/smoke/receipt.json` (14 artifact hashes verified) |
 
 No smoke result reached the verify threshold (0.3425). The fixture images are downscaled to
@@ -140,7 +140,7 @@ The receipt is [experiments/receipt.json](../experiments/receipt.json), a copy o
 
 | Receipt field | Value |
 |---|---|
-| run_id / commit | `artwork-search-cpu-dfebb964` / `4fbbcb2` (dirty = false) |
+| run_id / commit | `artwork-search-cpu-dfebb964` / `1917810` (dirty = false) |
 | Config hash | `dfebb964…` ([config/cpu.yaml](../config/cpu.yaml)) |
 | Device / threads | cpu / 4 (affinity pinned to CPUs 0–3); `gpu_used: false`, `api_calls: 0`, `network_used_in_run: false` |
 | Dataset | 300 objects, hash `5702978858f86cf2…` |
@@ -242,10 +242,10 @@ and psutil RSS sampled every 20 ms in a background thread. The machine is an AMD
 
 | Run | Wall-clock total | Main stages | Peak RSS |
 |---|---|---|---|
-| Full `config/cpu.yaml` baseline, cold: embedding cache deleted first, all 300 images re-embedded ([cpu_full_run_log.txt](../experiments/cpu_full_run_log.txt)) | **21.10 s** (run 21.04 s + evaluate 0.06 s) | embed 300 images 14.44 s · load model 1.62 s · retrieve + gate 41 queries 1.16 s · 4 conditions 3.16 s · 8 injections 0.23 s | **906.1 MB** |
-| `python -m src.evaluate --config config/cpu.yaml` (reusing the run outputs) | 3.0 s including interpreter start-up | metrics 0.06 s | 316.1 MB |
-| Smoke (`config/smoke.yaml`) | **2.36 s** (5.8 s including interpreter start-up) | load model 1.99 s | **848.9 MB** |
-| `pytest -q` (92 tests) | 7.78 s | – | – |
+| Full `config/cpu.yaml` baseline, cold: embedding cache deleted first, all 300 images re-embedded ([cpu_full_run_log.txt](../experiments/cpu_full_run_log.txt)) | **20.92 s** (run 20.86 s + evaluate 0.06 s) | embed 300 images 14.25 s · load model 2.06 s · retrieve + gate 41 queries 0.96 s · 4 conditions 2.79 s · 8 injections 0.23 s | **906.7 MB** |
+| `python -m src.evaluate --config config/cpu.yaml` (reusing the run outputs) | 2.9 s including interpreter start-up | metrics 0.06 s | 316.1 MB |
+| Smoke (`config/smoke.yaml`) | **1.87 s** (4.8 s including interpreter start-up) | load model 1.52 s | **848.5 MB** |
+| `pytest -q` (92 tests) | 7.92 s | – | – |
 
 Both are far inside the limits of 4 hours and 16 GB for the full baseline and 2 CPU hours for
 the evaluator. Per-stage values are in each run's [compute.json](../experiments/cpu/compute.json).

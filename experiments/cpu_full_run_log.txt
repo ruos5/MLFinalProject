@@ -1,5 +1,5 @@
 # Full config/cpu.yaml baseline, COLD: embedding cache deleted first, so all 300 image embeddings are recomputed
-# 2026-12-01T02:21:07Z  commit 4fbbcb2  python Python 3.11.9
+# 2026-12-01T02:58:53Z  commit 1917810  python Python 3.11.9
 $ rm -rf artifacts/embeddings/clip-vit-b32/met300
 $ python -m src.evaluate --config config/cpu.yaml --device cpu --rerun
 [evaluate] running pipeline first (--rerun)
@@ -19,11 +19,11 @@ $ python -m src.evaluate --config config/cpu.yaml --device cpu --rerun
 [run] injection invalid_embedding_zero         target=203342 expected=verified   actual=verified   detected_by=['OBL_EMBEDDING_VALID', 'OBL_THRESHOLD'] repair=True/True passed=True
 [run] injection adversarial_high_similarity    target=436140 expected=unverified actual=unverified detected_by=['OBL_CRITERIA', 'OBL_THRESHOLD'] repair=False/None passed=True
 [run] injection adversarial_high_similarity    target=196465 expected=unverified actual=unverified detected_by=['OBL_CRITERIA'] repair=False/None passed=True
-[run] decisions {'verified': 14, 'unverified': 242, 'defer': 154}  injections passed 8/8  unwarranted=0  runtime=21.0s  peak_rss=906MB
+[run] decisions {'verified': 14, 'unverified': 242, 'defer': 154}  injections passed 8/8  unwarranted=0  runtime=20.9s  peak_rss=907MB
 [run] wrote experiments/cpu/receipt.json
 [evaluate] clean/test clip: R@1=0.4153  R@5=0.754  R@10=0.9487  MRR=0.9533  (n=25)
 [evaluate] clean/test bm25: R@1=0.3553  R@5=0.71  R@10=0.8673  MRR=0.8867  (n=25)
 [evaluate] policy: decisions={'verified': 4, 'unverified': 151, 'defer': 105} FAR=0.25 FRR=0.9545 unnecessary_deferral=0.1364 coverage=1.0
 [evaluate] injections: detection_rate=1.0 passed=8/8 repair=3/5  unwarranted_total=0
-[evaluate] labels=draft; wrote experiments/cpu/metrics.json, experiments/cpu/summary.md; receipt -> experiments/receipt.json  (evaluate 0.18s, peak 906MB)
+[evaluate] labels=draft; wrote experiments/cpu/metrics.json, experiments/cpu/summary.md; receipt -> experiments/receipt.json  (evaluate 0.19s, peak 907MB)
 [exit code: 0]

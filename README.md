@@ -88,10 +88,10 @@ pinned to 4 CPUs. The source files are `experiments/*/compute.json` and
 
 | Run | Wall-clock | Peak RSS |
 |---|---|---|
-| Full `config/cpu.yaml` baseline, cold: 300 images embedded, 41 queries, 4 conditions, 8 injections, evaluation | **21.1 s** (14.4 s of it image embedding) | **906 MB** |
-| `src.evaluate` on existing run outputs | 0.06 s (3.0 s including interpreter start-up) | 316 MB |
-| Smoke run (`config/smoke.yaml`) | **2.4 s** (5.8 s including interpreter start-up) | **849 MB** |
-| `pytest -q` (92 tests) | 7.8 s | – |
+| Full `config/cpu.yaml` baseline, cold: 300 images embedded, 41 queries, 4 conditions, 8 injections, evaluation | **20.9 s** (14.3 s of it image embedding) | **907 MB** |
+| `src.evaluate` on existing run outputs | 0.06 s (2.9 s including interpreter start-up) | 316 MB |
+| Smoke run (`config/smoke.yaml`) | **1.9 s** (4.8 s including interpreter start-up) | **849 MB** |
+| `pytest -q` (92 tests) | 7.9 s | – |
 
 The limits are 4 h and 16 GB for the baseline and 2 CPU-hours for the evaluator.
 

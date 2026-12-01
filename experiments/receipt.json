@@ -33,14 +33,14 @@
   },
   "artifacts": {
     "artifacts/calibration/thresholds.json": "6f0e48676664de75a1eac06793924e71e2ec7c535e7d03c2595ff8ff7ef2e4da",
-    "artifacts/embeddings/clip-vit-b32/met300/cache_meta.json": "a5a27e72d407c9302770ea173b58b7cc33081b4f255d0d8e1720426355ca83b1",
+    "artifacts/embeddings/clip-vit-b32/met300/cache_meta.json": "175148c5c55d755eedd13d6347ee99ce4fbe75ffb1423786898af520a88019b0",
     "artifacts/embeddings/clip-vit-b32/met300/image_embeds.npy": "b2ba2b0f38c3407dbadad6a9628f8c9cc53ff9f6ce9ae72c5f8da1c8d86e0188",
     "artifacts/embeddings/clip-vit-b32/met300/image_index.json": "a6d26591d8ef0425fba07576d1be9cb16fcf0145ab4807cc4747fc627f2a2578",
     "data/manifest/dataset.json": "0dd84444b179166a3f35ceae5af82fc347fcef94a01d2a421d6df31a9b89c8dc",
     "data/queries/qrels_draft.jsonl": "4ff367e036dbdf5711286ccc0386e2f6d4085051ae2f96ab6be93bef63c7010e",
     "data/queries/queries.jsonl": "c53d7d2def77383112f98fc14b0f0e98943048942968ca9ef6aa950f4eac2bdf",
     "experiments/cpu/bm25_run.jsonl": "6a7bf1f9fa26ef69eebd305c6f21d898637e0f9b6885c5412b2f7ab1737327ff",
-    "experiments/cpu/compute.json": "15cd25a3f8c3d8c6084e9743b1fe27e0e5699c6d97f93cd5ec99c57ef2ac8786",
+    "experiments/cpu/compute.json": "cfd60a18de304aae621ccccd3f9d86b1095bd4b61c44940f57f2b04823ef100c",
     "experiments/cpu/conditions/adversarial/bm25_run.jsonl": "fa6449b4f01a07bd3ff5f2d66d79e1e852eacaf47ccb5b5ac708e3cad422f115",
     "experiments/cpu/conditions/adversarial/info.json": "476e476fac182d81cfec824c906cbecf306e04c8659bb839cce8d838d749ca8e",
     "experiments/cpu/conditions/adversarial/trace.jsonl": "ab4da43b7b7a9553f9d61a635770c807d737dfbea346fbe42abdbe33a051d45c",
@@ -232,7 +232,7 @@
     "reused": false
   },
   "evaluation": {
-    "evaluated_at_git_commit": "4fbbcb258a17851c780a8a831aef717047f4aad8",
+    "evaluated_at_git_commit": "1917810560083a5039d77b1f7300832ec3981e96",
     "metrics_path": "experiments/cpu/metrics.json",
     "ran": true,
     "reused_run_outputs": true,
@@ -439,12 +439,12 @@
     }
   ],
   "git": {
-    "commit": "4fbbcb258a17851c780a8a831aef717047f4aad8",
+    "commit": "1917810560083a5039d77b1f7300832ec3981e96",
     "dirty": false,
     "dirty_files": [],
     "dirty_rule": "uncommitted changes outside ['experiments/', 'artifacts/'] (run outputs) at run start"
   },
-  "git_commit": "4fbbcb258a17851c780a8a831aef717047f4aad8",
+  "git_commit": "1917810560083a5039d77b1f7300832ec3981e96",
   "git_dirty": false,
   "labels_path": "data/queries/qrels_draft.jsonl",
   "labels_status": "draft",
@@ -1976,10 +1976,10 @@
     "torch": "2.15.0+cpu",
     "transformers": "5.24.1"
   },
-  "peak_memory_mb": 906.1,
+  "peak_memory_mb": 906.7,
   "peak_memory_mb_by_process": {
     "evaluate": 316.1,
-    "run": 906.1
+    "run": 906.7
   },
   "project": "Multimodal Agentic Learning for Sensing Systems - text-based artwork search with a fail-closed action gate",
   "python_version": "3.11.9",
@@ -1996,22 +1996,22 @@
   "run_dir": "experiments/cpu",
   "run_id": "artwork-search-cpu-dfebb964",
   "runtime_seconds": {
-    "evaluate_total": 0.0624,
-    "run_total": 21.0384,
+    "evaluate_total": 0.0612,
+    "run_total": 20.8581,
     "stages": {
-      "bm25_index": 0.0249,
-      "calibrate": 0.0178,
-      "conditions": 3.1555,
-      "embed_images": 14.4431,
-      "embed_queries": 0.2588,
-      "evaluate": 0.0622,
-      "failure_injection": 0.2299,
-      "load_data": 0.0146,
-      "load_model": 1.6203,
-      "retrieve_and_gate": 1.1579,
-      "write_and_replay": 0.0393
+      "bm25_index": 0.0583,
+      "calibrate": 0.0179,
+      "conditions": 2.7875,
+      "embed_images": 14.2511,
+      "embed_queries": 0.3584,
+      "evaluate": 0.061,
+      "failure_injection": 0.2306,
+      "load_data": 0.0339,
+      "load_model": 2.0614,
+      "retrieve_and_gate": 0.9614,
+      "write_and_replay": 0.0389
     },
-    "total": 21.1008
+    "total": 20.9193
   },
   "schema_version": "1.0",
   "thresholds": {
@@ -2022,7 +2022,7 @@
     "suggest_threshold": 0.28,
     "verify_threshold": 0.3425
   },
-  "timestamp": "2026-12-01T02:22:26+00:00",
+  "timestamp": "2026-12-01T02:59:35+00:00",
   "unwarranted_claim_count": 0,
   "unwarranted_claims": [],
   "unwarranted_scope": "clean trace + every condition trace + every failure-injection record"
