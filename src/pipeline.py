@@ -1,0 +1,139 @@
+"""Per-result evaluation: checks -> (bounded repair) -> claims -> gate decision -> trace record."""
+from __future__ import annotations
+
+import math
+from dataclasses import dataclass, field
+
+import numpy as np
+
+from src import gate
+from src.checkers.evidence_checker import OBLIGATIONS, EvidenceChecker
+from src.claims import build_claims
+from src.repair import attempt_repair
+from src.retrieve import rank, round_score, score_all
+
+
+@dataclass
+class Context:
+    dataset: object
+    cache: object
+    encoder: object | None
+    identity: dict
+    required_fields: list[str]
+    verify_threshold: float
+    suggest_threshold: float
+    top_k: int = 10
+    decimals: int = 6
+    repair_enabled: bool = True
+    repair_max_attempts: int = 2
+    norm_tol: float = 1e-3
+    check_timeout_s: float = 10.0
+    cache_hash: str | None = None
+    checker: EvidenceChecker = field(init=False)
+
+    def __post_init__(self):
+        self.checker = EvidenceChecker(self.dataset, self.cache, self.identity, self.required_fields,
+                                       self.verify_threshold, self.norm_tol, self.check_timeout_s)
+
+    def derive(self, dataset=None, cache=None) -> "Context":
+        """New context over a derived dataset view and/or cache copy (fresh checker memo)."""
+        return Context(dataset or self.dataset, cache or self.cache, self.encoder, self.identity,
+                       self.required_fields, self.verify_threshold, self.suggest_threshold, self.top_k,
+                       self.decimals, self.repair_enabled, self.repair_max_attempts, self.norm_tol,
+                       self.check_timeout_s, self.cache_hash)
+
+    @property
+    def thresholds(self) -> dict:
+        return {"verify": self.verify_threshold, "suggest": self.suggest_threshold}
+
+
+def _score_one(ctx: Context, text_emb, oid: int) -> float | None:
+    v = ctx.cache.vector(oid)
+    if v is None:
+        return None
+    with np.errstate(invalid="ignore"):
+        return round_score(float(np.dot(v.astype(np.float32), np.asarray(text_emb, np.float32))), ctx.decimals)
+
+
+def evaluate_result(ctx: Context, query: dict, text_emb, oid: int, rank_pos: int | None,
+                    score: float | None, condition: str = "clean") -> dict:
+    oid = int(oid)
+    score_initial = score
+    checks = ctx.checker.check(query, oid, score)
+    repair = {"attempted": False, "succeeded": None, "actions": [], "reason": ""}
+    checks_before = None
+    if ctx.repair_enabled and any(checks[o]["status"] != "pass" for o in gate.CORE_OBLIGATIONS):
+        checks_before = checks
+        repair = attempt_repair(oid, ctx.dataset, ctx.cache, ctx.encoder, checks, ctx.repair_max_attempts, ctx.norm_tol)
+        ctx.checker.invalidate(oid)
+        score = _score_one(ctx, text_emb, oid)
+        checks = ctx.checker.check(query, oid, score)
+        repair["succeeded"] = all(checks[o]["status"] == "pass" for o in gate.CORE_OBLIGATIONS)
+    g = gate.decide(checks, score, ctx.suggest_threshold)
+    meta = ctx.dataset.load_metadata(oid)
+    claims = build_claims(query, oid, score, meta, ctx.dataset.record(oid), checks,
+                          ctx.identity.get("model_tag", ""), ctx.cache_hash)
+    return {
+        "condition": condition,
+        "query_id": query["query_id"],
+        "split": query.get("split"),
+        "adversarial": bool(query.get("adversarial", False)),
+        "object_id": oid,
+        "rank": rank_pos,
+        "score_initial": score_initial,
+        "score": score,
+        "thresholds": ctx.thresholds,
+        "obligations": checks,
+        "obligations_before_repair": checks_before,
+        "repair": repair,
+        "claims": [c.to_dict() for c in claims],
+        "decision": g["decision"],
+        "decision_reasons": g["reasons"],
+    }
+
+
+def retrieve_clip(ctx: Context, text_emb, top_k: int | None = None) -> list[tuple[int, float | None]]:
+    scores = score_all(text_emb, ctx.cache, ctx.dataset.object_ids)
+    return rank(scores, top_k if top_k is not None else ctx.top_k, ctx.decimals)
+
+
+def run_queries(ctx: Context, queries: list[dict], text_embs: dict[str, np.ndarray], bm25=None,
+                condition: str = "clean") -> tuple[list[dict], list[dict]]:
+    """Gate the CLIP top-k for every query; also produce BM25 rankings. Returns (trace, bm25_runs)."""
+    trace, bm25_runs = [], []
+    for q in sorted(queries, key=lambda q: q["query_id"]):
+        ranked = retrieve_clip(ctx, text_embs[q["query_id"]])
+        for i, (oid, s) in enumerate(ranked, start=1):
+            trace.append(evaluate_result(ctx, q, text_embs[q["query_id"]], oid, i, s, condition))
+        if bm25 is not None:
+            br = bm25.rank(q["text"], ctx.top_k, ctx.decimals)
+            bm25_runs.append({"condition": condition, "query_id": q["query_id"], "split": q.get("split"),
+                              "ranking": [[int(o), s] for o, s in br]})
+    return trace, bm25_runs
+
+
+# ---------------------------------------------------------------------------- replay
+def replay_decision(record: dict) -> str:
+    """Recompute the gate decision from a trace record alone (no model, no data files).
+
+    The threshold obligation is re-derived from the recorded score and thresholds; all other
+    obligations are taken from the recorded checker output.
+    """
+    checks = {o: dict(record["obligations"].get(o) or {"status": "unknown"}) for o in OBLIGATIONS}
+    s = record.get("score")
+    vt = record["thresholds"]["verify"]
+    if s is None or not math.isfinite(float(s)):
+        checks["OBL_THRESHOLD"] = {"status": "unknown"}
+    else:
+        checks["OBL_THRESHOLD"] = {"status": "pass" if float(s) >= vt else "fail"}
+    return gate.decide(checks, s, record["thresholds"]["suggest"])["decision"]
+
+
+def replay_trace(records: list[dict]) -> dict:
+    mismatches = []
+    for r in records:
+        d = replay_decision(r)
+        if d != r["decision"]:
+            mismatches.append({"query_id": r["query_id"], "object_id": r["object_id"], "condition": r.get("condition"),
+                               "recorded": r["decision"], "replayed": d})
+    return {"n_records": len(records), "n_mismatches": len(mismatches), "mismatches": mismatches[:50]}
