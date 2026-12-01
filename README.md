@@ -81,7 +81,19 @@ python -m utilities.verification.validate --strict experiments/receipt.json
 
 ### Measured runtime and memory
 
-MEASURED_NUMBERS_PLACEHOLDER
+These were measured with `time.perf_counter` and peak RSS sampled by psutil. The machine is an
+AMD Ryzen 9 9950X3D with 31.1 GB RAM, running Windows 11 and Python 3.11.9. Runs use 4 threads,
+pinned to 4 CPUs. The source files are `experiments/*/compute.json` and
+`experiments/cpu_full_run_log.txt`.
+
+| Run | Wall-clock | Peak RSS |
+|---|---|---|
+| Full `config/cpu.yaml` baseline, cold: 300 images embedded, 41 queries, 4 conditions, 8 injections, evaluation | **21.1 s** (14.4 s of it image embedding) | **906 MB** |
+| `src.evaluate` on existing run outputs | 0.06 s (3.0 s including interpreter start-up) | 316 MB |
+| Smoke run (`config/smoke.yaml`) | **2.4 s** (5.8 s including interpreter start-up) | **849 MB** |
+| `pytest -q` (92 tests) | 7.8 s | – |
+
+The limits are 4 h and 16 GB for the baseline and 2 CPU-hours for the evaluator.
 
 ## 4. Labels
 

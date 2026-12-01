@@ -1,0 +1,162 @@
+# Fresh clone of e2b9236 + brand-new venv installed ONLY from requirements.lock
+# 2026-12-01T02:22:47Z
+$ py -3.11 -m venv .venv && .venv/Scripts/python -m pip install -r requirements.lock
+[exit code: 0]
+1,53c1,53
+< annotated-doc==0.0.7
+< annotated-types==0.8.0
+< anyio==4.16.0
+< attrs==26.1.0
+< certifi==2026.11.20
+< charset-normalizer==3.5.3
+< click==8.5.1
+< colorama==0.4.6
+< filelock==4.2.4
+< fsspec==2026.9.0
+< h11==0.16.0
+< hf-xet==1.8.0
+< httpcore2==2.17.0
+< httpx2==2.17.0
+< huggingface_hub==2.5.0
+< idna==3.20
+< iniconfig==2.3.1
+< Jinja2==3.1.6
+< jsonschema==4.26.0
+< jsonschema-specifications==2025.9.1
+< markdown-it-py==4.3.0
+< MarkupSafe==3.0.3
+< mdurl==0.1.2
+< mpmath==1.3.0
+< networkx==3.6.1
+< numpy==2.4.6
+< packaging==26.4
+< pillow==13.0.0
+< pluggy==1.7.0
+< psutil==7.2.2
+< pydantic==2.14.4
+< pydantic_core==2.50.5
+< Pygments==2.21.0
+< pytest==9.2.0
+< PyYAML==6.0.4
+< rank-bm25==0.2.2
+< referencing==0.37.0
+< regex==2026.11.30
+< requests==2.34.2
+< rich==15.0.0
+< rpds-py==2026.9.1
+< safetensors==0.8.0
+< shellingham==1.5.4
+< sympy==1.14.0
+< tokenizers==0.23.3
+< torch==2.15.0+cpu
+< tqdm==4.70.1
+< transformers==5.24.1
+< truststore==0.10.5
+< typer==0.29.3
+< typing-inspection==0.4.5
+< typing_extensions==4.16.0
+< urllib3==2.8.0
+---
+> annotated-doc==0.0.7
+> annotated-types==0.8.0
+> anyio==4.16.0
+> attrs==26.1.0
+> certifi==2026.11.20
+> charset-normalizer==3.5.3
+> click==8.5.1
+> colorama==0.4.6
+> filelock==4.2.4
+> fsspec==2026.9.0
+> h11==0.16.0
+> hf-xet==1.8.0
+> httpcore2==2.17.0
+> httpx2==2.17.0
+> huggingface_hub==2.5.0
+> idna==3.20
+> iniconfig==2.3.1
+> Jinja2==3.1.6
+> jsonschema==4.26.0
+> jsonschema-specifications==2025.9.1
+> markdown-it-py==4.3.0
+> MarkupSafe==3.0.3
+> mdurl==0.1.2
+> mpmath==1.3.0
+> networkx==3.6.1
+> numpy==2.4.6
+> packaging==26.4
+> pillow==13.0.0
+> pluggy==1.7.0
+> psutil==7.2.2
+> pydantic==2.14.4
+> pydantic_core==2.50.5
+> Pygments==2.21.0
+> pytest==9.2.0
+> PyYAML==6.0.4
+> rank-bm25==0.2.2
+> referencing==0.37.0
+> regex==2026.11.30
+> requests==2.34.2
+> rich==15.0.0
+> rpds-py==2026.9.1
+> safetensors==0.8.0
+> shellingham==1.5.4
+> sympy==1.14.0
+> tokenizers==0.23.3
+> torch==2.15.0+cpu
+> tqdm==4.70.1
+> transformers==5.24.1
+> truststore==0.10.5
+> typer==0.29.3
+> typing-inspection==0.4.5
+> typing_extensions==4.16.0
+> urllib3==2.8.0
+
+$ python scripts/download_model.py   (setup: the only online step needed for the gate commands)
+[model] downloading config.json @ 3d74acf9a2 ...
+[model] downloading preprocessor_config.json @ 3d74acf9a2 ...
+[model] downloading tokenizer.json @ 3d74acf9a2 ...
+[model] downloading tokenizer_config.json @ 3d74acf9a2 ...
+[model] downloading special_tokens_map.json @ 3d74acf9a2 ...
+[model] downloading vocab.json @ 3d74acf9a2 ...
+[model] downloading merges.txt @ 3d74acf9a2 ...
+[model] downloading pytorch_model.bin @ 3d74acf9a2 ...
+[model] OK: openai/clip-vit-base-patch32@3d74acf9a2 loaded offline (151.3M params); weight sha256 a63082132ba4f97a...
+
+$ pytest -q
+........................................................................ [ 78%]
+....................                                                     [100%]
+92 passed in 8.96s
+[exit code: 0]
+
+$ python -m src.run --config config/smoke.yaml --device cpu
+[run] artwork-search-smoke-c794ba61 device=cpu threads=4 affinity=[0, 1, 2, 3]
+[run] dataset 24 objects (523071d0796d), 5 queries, labels=draft
+[run] embedding cache reused: model and dataset hashes match
+[run] thresholds (file): verify=0.3425 suggest=0.28
+[run] condition missing_metadata: 15 results
+[run] injection corrupt_image                  target=629624 expected=defer      actual=defer      detected_by=['OBL_IMAGE_AVAILABLE'] repair=True/False passed=True
+[run] injection missing_embedding_repairable   target=629624 expected=unverified actual=unverified detected_by=['OBL_EMBEDDING_VALID', 'OBL_SCORE_AVAILABLE'] repair=True/True passed=True
+[run] injection missing_artist_date            target=629624 expected=unverified actual=unverified detected_by=['OBL_META_FIELDS'] repair=False/None passed=True
+[run] injection adversarial_high_similarity    target=436140 expected=unverified actual=unverified detected_by=['OBL_CRITERIA', 'OBL_THRESHOLD'] repair=False/None passed=True
+[run] decisions {'verified': 0, 'unverified': 4, 'defer': 21}  injections passed 4/4  unwarranted=0  runtime=2.4s  peak_rss=850MB
+[run] wrote experiments/smoke/receipt.json and experiments/receipt.json
+[exit code: 0]
+
+$ python -m src.evaluate --config config/cpu.yaml --device cpu
+[evaluate] reusing experiments/cpu: run outputs match this config
+[evaluate] clean/test clip: R@1=0.4153  R@5=0.754  R@10=0.9487  MRR=0.9533  (n=25)
+[evaluate] clean/test bm25: R@1=0.3553  R@5=0.71  R@10=0.8673  MRR=0.8867  (n=25)
+[evaluate] policy: decisions={'verified': 4, 'unverified': 151, 'defer': 105} FAR=0.25 FRR=0.9545 unnecessary_deferral=0.1364 coverage=1.0
+[evaluate] injections: detection_rate=1.0 passed=8/8 repair=3/5  unwarranted_total=0
+[evaluate] labels=draft; wrote experiments/cpu/metrics.json, experiments/cpu/summary.md; receipt -> experiments/receipt.json  (evaluate 0.20s, peak 318MB)
+[exit code: 0]
+
+$ python -m utilities.verification.validate --strict experiments/receipt.json
+PASS (strict): experiments/receipt.json  run_id=artwork-search-cpu-dfebb964  results=410  decisions={'defer': 154, 'unverified': 242, 'verified': 14}  injections=8  unwarranted=0  artifacts_verified=25  runtime=21.1224s  peak_mem=906.1MB
+[exit code: 0]
+
+
+# NOTE (appended after the run): the 'pip freeze | diff' block above shows every line as changed only because the
+# fresh checkout has requirements.lock with CRLF line endings. Re-checked with CR stripped:
+$ .venv/Scripts/python -m pip freeze | diff --strip-trailing-cr - <(grep -v "^#\|^--" requirements.lock)
+IDENTICAL: installed set == requirements.lock (53 packages)
