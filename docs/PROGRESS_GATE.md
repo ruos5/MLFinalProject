@@ -83,12 +83,12 @@ byte-identical, and the receipts were identical apart from the timestamp, runtim
 fields. `pytest` checks the same property for the smoke config.
 
 **Clean-install check from a fresh clone.** The log is
-[experiments/fresh_clone_log.txt](../experiments/fresh_clone_log.txt). Commit `e2b9236` was cloned
+[experiments/fresh_clone_log.txt](../experiments/fresh_clone_log.txt). Commit `9e21f0d` was cloned
 into an empty folder, and a new Python 3.11 venv was installed **only** from
 `requirements.lock`. The installed package set is identical to the lockfile (53 packages). Then
 `scripts/download_model.py` ran; it downloaded the pinned revision, and the weights hash matched
 `a63082132ba4f97a…`. After that, all four graded commands passed: `pytest -q` (92 passed in
-8.96 s), the smoke run (4/4 injections, 0 unwarranted), `src.evaluate` on `config/cpu.yaml`
+8.78 s), the smoke run (4/4 injections, 0 unwarranted), `src.evaluate` on `config/cpu.yaml`
 (identical metrics) and `validate --strict` (PASS, 25 artifact hashes verified). Every exit code
 was 0.
 
