@@ -1,0 +1,1596 @@
+{
+  "injections": [
+    {
+      "actual_decision": "defer",
+      "allowed_decisions": [
+        "defer"
+      ],
+      "clean_decision": "unverified",
+      "description": "Overwrite the image bytes (temp copy) with garbage; local repair cannot restore it.",
+      "detected": true,
+      "detected_by": [
+        "OBL_IMAGE_AVAILABLE"
+      ],
+      "expected_decision": "defer",
+      "expected_repair_success": false,
+      "failure_id": "corrupt_image",
+      "notes": [
+        "clean decision for this pair was 'unverified' (no verified target available)"
+      ],
+      "passed": true,
+      "query_id": "q31",
+      "record": {
+        "adversarial": false,
+        "claims": [
+          {
+            "causal": "not_applicable",
+            "causal_reason": "Retrieval ranks artworks by similarity to a text query; no intervention or causal relationship is estimated or claimed.",
+            "checker_results": {
+              "OBL_META_FIELDS": {
+                "reason": "all required fields present; hash matches manifest",
+                "status": "pass"
+              }
+            },
+            "claim_id": "q31:629624:metadata",
+            "claim_type": "metadata",
+            "evidence": [
+              {
+                "field": "title",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": "Vendor of Fans, plate 2 from \"Di Bologna l'Arti per via D'An.ibal' Ca.rac\""
+              },
+              {
+                "field": "artistDisplayName",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": "Giuseppe Maria Mitelli"
+              },
+              {
+                "field": "objectDate",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": "1660"
+              },
+              {
+                "field": "classification",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": "Prints"
+              },
+              {
+                "field": "department",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": "Drawings and Prints"
+              },
+              {
+                "field": "medium",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": "Etching; first state of three (Bertarelli)"
+              }
+            ],
+            "object_id": 629624,
+            "obligations": [
+              "OBL_META_FIELDS"
+            ],
+            "query_id": "q31",
+            "risk_tier": "low",
+            "score": null,
+            "statement": "Object 629624 is 'Vendor of Fans, plate 2 from \"Di Bologna l'Arti per via D'An.ibal' Ca.rac\"' by Giuseppe Maria Mitelli, dated 1660, per the museum record.",
+            "status": "supported"
+          },
+          {
+            "causal": "not_applicable",
+            "causal_reason": "Retrieval ranks artworks by similarity to a text query; no intervention or causal relationship is estimated or claimed.",
+            "checker_results": {
+              "OBL_EMBEDDING_VALID": {
+                "reason": "dim 512, finite, norm 1.0000; sidecar hashes match",
+                "status": "pass"
+              },
+              "OBL_IMAGE_AVAILABLE": {
+                "reason": "image hash mismatch (manifest 15e8d6628ecf, file 8de23a3b24c0)",
+                "status": "fail"
+              },
+              "OBL_SCORE_AVAILABLE": {
+                "reason": "score 0.324548",
+                "status": "pass"
+              },
+              "OBL_THRESHOLD": {
+                "reason": "score 0.324548 < verify threshold 0.3425",
+                "status": "fail"
+              }
+            },
+            "claim_id": "q31:629624:visual_match",
+            "claim_type": "visual_match",
+            "evidence": [
+              {
+                "field": "image",
+                "hash": "15e8d6628ecf74d6a14a64fcd0dbfa216480484666034431b845613c011c7546",
+                "source": "<injected-copy>/629624.jpg",
+                "source_type": "image_file",
+                "value": null
+              },
+              {
+                "field": "image_embedding",
+                "hash": "d09fb741a196cf14df987530bd657d71ee2c932a8811296248b4dd3f5d445010",
+                "source": "clip-vit-b32",
+                "source_type": "embedding_cache",
+                "value": null
+              },
+              {
+                "field": "cosine_similarity",
+                "hash": null,
+                "source": "clip-vit-b32",
+                "source_type": "model_score",
+                "value": 0.324548
+              },
+              {
+                "field": "text",
+                "hash": null,
+                "source": "q31",
+                "source_type": "query",
+                "value": "an etching of a street vendor selling goods"
+              }
+            ],
+            "object_id": 629624,
+            "obligations": [
+              "OBL_IMAGE_AVAILABLE",
+              "OBL_EMBEDDING_VALID",
+              "OBL_SCORE_AVAILABLE",
+              "OBL_THRESHOLD"
+            ],
+            "query_id": "q31",
+            "risk_tier": "high",
+            "score": 0.324548,
+            "statement": "The image of object 629624 appears relevant to query q31 (CLIP cosine similarity). A high similarity score does not prove any specific subject, object or colour is depicted.",
+            "status": "unsupported"
+          },
+          {
+            "causal": "not_applicable",
+            "causal_reason": "Retrieval ranks artworks by similarity to a text query; no intervention or causal relationship is estimated or claimed.",
+            "checker_results": {
+              "OBL_CRITERIA": {
+                "reason": "classification: want 'Prints' in ['Prints', 'Print']",
+                "status": "pass"
+              },
+              "OBL_EMBEDDING_VALID": {
+                "reason": "dim 512, finite, norm 1.0000; sidecar hashes match",
+                "status": "pass"
+              },
+              "OBL_IMAGE_AVAILABLE": {
+                "reason": "image hash mismatch (manifest 15e8d6628ecf, file 8de23a3b24c0)",
+                "status": "fail"
+              },
+              "OBL_META_FIELDS": {
+                "reason": "all required fields present; hash matches manifest",
+                "status": "pass"
+              },
+              "OBL_SCORE_AVAILABLE": {
+                "reason": "score 0.324548",
+                "status": "pass"
+              },
+              "OBL_THRESHOLD": {
+                "reason": "score 0.324548 < verify threshold 0.3425",
+                "status": "fail"
+              }
+            },
+            "claim_id": "q31:629624:search_result",
+            "claim_type": "search_result",
+            "evidence": [
+              {
+                "field": "required_criteria",
+                "hash": null,
+                "source": "q31",
+                "source_type": "query",
+                "value": {
+                  "classification": "Prints"
+                }
+              },
+              {
+                "field": "classification",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": "Prints"
+              },
+              {
+                "field": "objectName",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": "Print"
+              },
+              {
+                "field": "objectBeginDate",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": 1660
+              },
+              {
+                "field": "objectEndDate",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": 1660
+              },
+              {
+                "field": "artistDisplayName",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": "Giuseppe Maria Mitelli"
+              },
+              {
+                "field": "culture",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": ""
+              },
+              {
+                "field": "department",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": "Drawings and Prints"
+              },
+              {
+                "field": "medium",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": "Etching; first state of three (Bertarelli)"
+              },
+              {
+                "field": "cosine_similarity",
+                "hash": null,
+                "source": "clip-vit-b32",
+                "source_type": "model_score",
+                "value": 0.324548
+              }
+            ],
+            "object_id": 629624,
+            "obligations": [
+              "OBL_META_FIELDS",
+              "OBL_IMAGE_AVAILABLE",
+              "OBL_EMBEDDING_VALID",
+              "OBL_SCORE_AVAILABLE",
+              "OBL_THRESHOLD",
+              "OBL_CRITERIA"
+            ],
+            "query_id": "q31",
+            "risk_tier": "medium",
+            "score": 0.324548,
+            "statement": "Object 629624 satisfies the required criteria of query q31 ({\"classification\": \"Prints\"}) and is visually relevant.",
+            "status": "unsupported"
+          },
+          {
+            "causal": "not_applicable",
+            "causal_reason": "Retrieval ranks artworks by similarity to a text query; no intervention or causal relationship is estimated or claimed.",
+            "checker_results": {
+              "OBL_EMBEDDING_VALID": {
+                "reason": "dim 512, finite, norm 1.0000; sidecar hashes match",
+                "status": "pass"
+              },
+              "OBL_IMAGE_AVAILABLE": {
+                "reason": "image hash mismatch (manifest 15e8d6628ecf, file 8de23a3b24c0)",
+                "status": "fail"
+              },
+              "OBL_META_FIELDS": {
+                "reason": "all required fields present; hash matches manifest",
+                "status": "pass"
+              }
+            },
+            "claim_id": "q31:629624:evidence_completeness",
+            "claim_type": "evidence_completeness",
+            "evidence": [
+              {
+                "field": "metadata_file",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": null
+              },
+              {
+                "field": "image_file",
+                "hash": "15e8d6628ecf74d6a14a64fcd0dbfa216480484666034431b845613c011c7546",
+                "source": "<injected-copy>/629624.jpg",
+                "source_type": "image_file",
+                "value": null
+              },
+              {
+                "field": "image_embedding",
+                "hash": "d09fb741a196cf14df987530bd657d71ee2c932a8811296248b4dd3f5d445010",
+                "source": "clip-vit-b32",
+                "source_type": "embedding_cache",
+                "value": null
+              }
+            ],
+            "object_id": 629624,
+            "obligations": [
+              "OBL_META_FIELDS",
+              "OBL_IMAGE_AVAILABLE",
+              "OBL_EMBEDDING_VALID"
+            ],
+            "query_id": "q31",
+            "risk_tier": "low",
+            "score": null,
+            "statement": "Required metadata fields and a usable image and embedding are present for object 629624.",
+            "status": "unsupported"
+          }
+        ],
+        "condition": "injection:corrupt_image",
+        "decision": "defer",
+        "decision_reasons": [
+          "core evidence not usable after repair: OBL_IMAGE_AVAILABLE=fail"
+        ],
+        "object_id": 629624,
+        "obligations": {
+          "OBL_CRITERIA": {
+            "reason": "classification: want 'Prints' in ['Prints', 'Print']",
+            "status": "pass"
+          },
+          "OBL_EMBEDDING_VALID": {
+            "reason": "dim 512, finite, norm 1.0000; sidecar hashes match",
+            "status": "pass"
+          },
+          "OBL_IMAGE_AVAILABLE": {
+            "reason": "image hash mismatch (manifest 15e8d6628ecf, file 8de23a3b24c0)",
+            "status": "fail"
+          },
+          "OBL_META_FIELDS": {
+            "reason": "all required fields present; hash matches manifest",
+            "status": "pass"
+          },
+          "OBL_SCORE_AVAILABLE": {
+            "reason": "score 0.324548",
+            "status": "pass"
+          },
+          "OBL_THRESHOLD": {
+            "reason": "score 0.324548 < verify threshold 0.3425",
+            "status": "fail"
+          }
+        },
+        "obligations_before_repair": {
+          "OBL_CRITERIA": {
+            "reason": "classification: want 'Prints' in ['Prints', 'Print']",
+            "status": "pass"
+          },
+          "OBL_EMBEDDING_VALID": {
+            "reason": "dim 512, finite, norm 1.0000; sidecar hashes match",
+            "status": "pass"
+          },
+          "OBL_IMAGE_AVAILABLE": {
+            "reason": "image hash mismatch (manifest 15e8d6628ecf, file 8de23a3b24c0)",
+            "status": "fail"
+          },
+          "OBL_META_FIELDS": {
+            "reason": "all required fields present; hash matches manifest",
+            "status": "pass"
+          },
+          "OBL_SCORE_AVAILABLE": {
+            "reason": "score 0.324548",
+            "status": "pass"
+          },
+          "OBL_THRESHOLD": {
+            "reason": "score 0.324548 < verify threshold 0.3425",
+            "status": "fail"
+          }
+        },
+        "query_id": "q31",
+        "rank": 1,
+        "repair": {
+          "actions": [
+            "reread_image: failed (local image bytes do not match manifest hash)"
+          ],
+          "attempted": true,
+          "reason": "image cannot be restored locally: local image bytes do not match manifest hash; no network fallback",
+          "succeeded": false
+        },
+        "score": 0.324548,
+        "score_initial": 0.324548,
+        "split": "val",
+        "thresholds": {
+          "suggest": 0.28,
+          "verify": 0.3425
+        }
+      },
+      "repair_attempted": true,
+      "repair_succeeded": false,
+      "score": 0.324548,
+      "score_high": false,
+      "target_object_id": 629624
+    },
+    {
+      "actual_decision": "unverified",
+      "allowed_decisions": [
+        "unverified"
+      ],
+      "clean_decision": "unverified",
+      "description": "Delete the object's embedding-cache entry (in-memory copy); the image is fine so repair can recompute it.",
+      "detected": true,
+      "detected_by": [
+        "OBL_EMBEDDING_VALID",
+        "OBL_SCORE_AVAILABLE"
+      ],
+      "expected_decision": "unverified",
+      "expected_repair_success": true,
+      "failure_id": "missing_embedding_repairable",
+      "notes": [
+        "clean decision for this pair was 'unverified' (no verified target available)"
+      ],
+      "passed": true,
+      "query_id": "q31",
+      "record": {
+        "adversarial": false,
+        "claims": [
+          {
+            "causal": "not_applicable",
+            "causal_reason": "Retrieval ranks artworks by similarity to a text query; no intervention or causal relationship is estimated or claimed.",
+            "checker_results": {
+              "OBL_META_FIELDS": {
+                "reason": "all required fields present; hash matches manifest",
+                "status": "pass"
+              }
+            },
+            "claim_id": "q31:629624:metadata",
+            "claim_type": "metadata",
+            "evidence": [
+              {
+                "field": "title",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": "Vendor of Fans, plate 2 from \"Di Bologna l'Arti per via D'An.ibal' Ca.rac\""
+              },
+              {
+                "field": "artistDisplayName",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": "Giuseppe Maria Mitelli"
+              },
+              {
+                "field": "objectDate",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": "1660"
+              },
+              {
+                "field": "classification",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": "Prints"
+              },
+              {
+                "field": "department",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": "Drawings and Prints"
+              },
+              {
+                "field": "medium",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": "Etching; first state of three (Bertarelli)"
+              }
+            ],
+            "object_id": 629624,
+            "obligations": [
+              "OBL_META_FIELDS"
+            ],
+            "query_id": "q31",
+            "risk_tier": "low",
+            "score": null,
+            "statement": "Object 629624 is 'Vendor of Fans, plate 2 from \"Di Bologna l'Arti per via D'An.ibal' Ca.rac\"' by Giuseppe Maria Mitelli, dated 1660, per the museum record.",
+            "status": "supported"
+          },
+          {
+            "causal": "not_applicable",
+            "causal_reason": "Retrieval ranks artworks by similarity to a text query; no intervention or causal relationship is estimated or claimed.",
+            "checker_results": {
+              "OBL_EMBEDDING_VALID": {
+                "reason": "dim 512, finite, norm 1.0000; sidecar hashes match",
+                "status": "pass"
+              },
+              "OBL_IMAGE_AVAILABLE": {
+                "reason": "image exists, hash matches manifest, decodes",
+                "status": "pass"
+              },
+              "OBL_SCORE_AVAILABLE": {
+                "reason": "score 0.324548",
+                "status": "pass"
+              },
+              "OBL_THRESHOLD": {
+                "reason": "score 0.324548 < verify threshold 0.3425",
+                "status": "fail"
+              }
+            },
+            "claim_id": "q31:629624:visual_match",
+            "claim_type": "visual_match",
+            "evidence": [
+              {
+                "field": "image",
+                "hash": "15e8d6628ecf74d6a14a64fcd0dbfa216480484666034431b845613c011c7546",
+                "source": "data/smoke_fixture/images/629624.jpg",
+                "source_type": "image_file",
+                "value": null
+              },
+              {
+                "field": "image_embedding",
+                "hash": "d09fb741a196cf14df987530bd657d71ee2c932a8811296248b4dd3f5d445010",
+                "source": "clip-vit-b32",
+                "source_type": "embedding_cache",
+                "value": null
+              },
+              {
+                "field": "cosine_similarity",
+                "hash": null,
+                "source": "clip-vit-b32",
+                "source_type": "model_score",
+                "value": 0.324548
+              },
+              {
+                "field": "text",
+                "hash": null,
+                "source": "q31",
+                "source_type": "query",
+                "value": "an etching of a street vendor selling goods"
+              }
+            ],
+            "object_id": 629624,
+            "obligations": [
+              "OBL_IMAGE_AVAILABLE",
+              "OBL_EMBEDDING_VALID",
+              "OBL_SCORE_AVAILABLE",
+              "OBL_THRESHOLD"
+            ],
+            "query_id": "q31",
+            "risk_tier": "high",
+            "score": 0.324548,
+            "statement": "The image of object 629624 appears relevant to query q31 (CLIP cosine similarity). A high similarity score does not prove any specific subject, object or colour is depicted.",
+            "status": "unsupported"
+          },
+          {
+            "causal": "not_applicable",
+            "causal_reason": "Retrieval ranks artworks by similarity to a text query; no intervention or causal relationship is estimated or claimed.",
+            "checker_results": {
+              "OBL_CRITERIA": {
+                "reason": "classification: want 'Prints' in ['Prints', 'Print']",
+                "status": "pass"
+              },
+              "OBL_EMBEDDING_VALID": {
+                "reason": "dim 512, finite, norm 1.0000; sidecar hashes match",
+                "status": "pass"
+              },
+              "OBL_IMAGE_AVAILABLE": {
+                "reason": "image exists, hash matches manifest, decodes",
+                "status": "pass"
+              },
+              "OBL_META_FIELDS": {
+                "reason": "all required fields present; hash matches manifest",
+                "status": "pass"
+              },
+              "OBL_SCORE_AVAILABLE": {
+                "reason": "score 0.324548",
+                "status": "pass"
+              },
+              "OBL_THRESHOLD": {
+                "reason": "score 0.324548 < verify threshold 0.3425",
+                "status": "fail"
+              }
+            },
+            "claim_id": "q31:629624:search_result",
+            "claim_type": "search_result",
+            "evidence": [
+              {
+                "field": "required_criteria",
+                "hash": null,
+                "source": "q31",
+                "source_type": "query",
+                "value": {
+                  "classification": "Prints"
+                }
+              },
+              {
+                "field": "classification",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": "Prints"
+              },
+              {
+                "field": "objectName",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": "Print"
+              },
+              {
+                "field": "objectBeginDate",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": 1660
+              },
+              {
+                "field": "objectEndDate",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": 1660
+              },
+              {
+                "field": "artistDisplayName",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": "Giuseppe Maria Mitelli"
+              },
+              {
+                "field": "culture",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": ""
+              },
+              {
+                "field": "department",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": "Drawings and Prints"
+              },
+              {
+                "field": "medium",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": "Etching; first state of three (Bertarelli)"
+              },
+              {
+                "field": "cosine_similarity",
+                "hash": null,
+                "source": "clip-vit-b32",
+                "source_type": "model_score",
+                "value": 0.324548
+              }
+            ],
+            "object_id": 629624,
+            "obligations": [
+              "OBL_META_FIELDS",
+              "OBL_IMAGE_AVAILABLE",
+              "OBL_EMBEDDING_VALID",
+              "OBL_SCORE_AVAILABLE",
+              "OBL_THRESHOLD",
+              "OBL_CRITERIA"
+            ],
+            "query_id": "q31",
+            "risk_tier": "medium",
+            "score": 0.324548,
+            "statement": "Object 629624 satisfies the required criteria of query q31 ({\"classification\": \"Prints\"}) and is visually relevant.",
+            "status": "unsupported"
+          },
+          {
+            "causal": "not_applicable",
+            "causal_reason": "Retrieval ranks artworks by similarity to a text query; no intervention or causal relationship is estimated or claimed.",
+            "checker_results": {
+              "OBL_EMBEDDING_VALID": {
+                "reason": "dim 512, finite, norm 1.0000; sidecar hashes match",
+                "status": "pass"
+              },
+              "OBL_IMAGE_AVAILABLE": {
+                "reason": "image exists, hash matches manifest, decodes",
+                "status": "pass"
+              },
+              "OBL_META_FIELDS": {
+                "reason": "all required fields present; hash matches manifest",
+                "status": "pass"
+              }
+            },
+            "claim_id": "q31:629624:evidence_completeness",
+            "claim_type": "evidence_completeness",
+            "evidence": [
+              {
+                "field": "metadata_file",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": null
+              },
+              {
+                "field": "image_file",
+                "hash": "15e8d6628ecf74d6a14a64fcd0dbfa216480484666034431b845613c011c7546",
+                "source": "data/smoke_fixture/images/629624.jpg",
+                "source_type": "image_file",
+                "value": null
+              },
+              {
+                "field": "image_embedding",
+                "hash": "d09fb741a196cf14df987530bd657d71ee2c932a8811296248b4dd3f5d445010",
+                "source": "clip-vit-b32",
+                "source_type": "embedding_cache",
+                "value": null
+              }
+            ],
+            "object_id": 629624,
+            "obligations": [
+              "OBL_META_FIELDS",
+              "OBL_IMAGE_AVAILABLE",
+              "OBL_EMBEDDING_VALID"
+            ],
+            "query_id": "q31",
+            "risk_tier": "low",
+            "score": null,
+            "statement": "Required metadata fields and a usable image and embedding are present for object 629624.",
+            "status": "supported"
+          }
+        ],
+        "condition": "injection:missing_embedding_repairable",
+        "decision": "unverified",
+        "decision_reasons": [
+          "OBL_THRESHOLD=fail"
+        ],
+        "object_id": 629624,
+        "obligations": {
+          "OBL_CRITERIA": {
+            "reason": "classification: want 'Prints' in ['Prints', 'Print']",
+            "status": "pass"
+          },
+          "OBL_EMBEDDING_VALID": {
+            "reason": "dim 512, finite, norm 1.0000; sidecar hashes match",
+            "status": "pass"
+          },
+          "OBL_IMAGE_AVAILABLE": {
+            "reason": "image exists, hash matches manifest, decodes",
+            "status": "pass"
+          },
+          "OBL_META_FIELDS": {
+            "reason": "all required fields present; hash matches manifest",
+            "status": "pass"
+          },
+          "OBL_SCORE_AVAILABLE": {
+            "reason": "score 0.324548",
+            "status": "pass"
+          },
+          "OBL_THRESHOLD": {
+            "reason": "score 0.324548 < verify threshold 0.3425",
+            "status": "fail"
+          }
+        },
+        "obligations_before_repair": {
+          "OBL_CRITERIA": {
+            "reason": "classification: want 'Prints' in ['Prints', 'Print']",
+            "status": "pass"
+          },
+          "OBL_EMBEDDING_VALID": {
+            "reason": "no cached embedding for object",
+            "status": "fail"
+          },
+          "OBL_IMAGE_AVAILABLE": {
+            "reason": "image exists, hash matches manifest, decodes",
+            "status": "pass"
+          },
+          "OBL_META_FIELDS": {
+            "reason": "all required fields present; hash matches manifest",
+            "status": "pass"
+          },
+          "OBL_SCORE_AVAILABLE": {
+            "reason": "no score computed",
+            "status": "fail"
+          },
+          "OBL_THRESHOLD": {
+            "reason": "no finite score to compare",
+            "status": "unknown"
+          }
+        },
+        "query_id": "q31",
+        "rank": 1,
+        "repair": {
+          "actions": [
+            "recompute_embedding: ok (single object, local model, working copy of cache)"
+          ],
+          "attempted": true,
+          "reason": "local repair actions completed; core obligations re-checked by caller",
+          "succeeded": true
+        },
+        "score": 0.324548,
+        "score_initial": null,
+        "split": "val",
+        "thresholds": {
+          "suggest": 0.28,
+          "verify": 0.3425
+        }
+      },
+      "repair_attempted": true,
+      "repair_succeeded": true,
+      "score": 0.324548,
+      "score_high": false,
+      "target_object_id": 629624
+    },
+    {
+      "actual_decision": "unverified",
+      "allowed_decisions": [
+        "unverified",
+        "defer"
+      ],
+      "clean_decision": "unverified",
+      "description": "Blank artistDisplayName and objectDate in a temp copy of the metadata.",
+      "detected": true,
+      "detected_by": [
+        "OBL_META_FIELDS"
+      ],
+      "expected_decision": "unverified",
+      "expected_repair_success": null,
+      "failure_id": "missing_artist_date",
+      "notes": [
+        "clean decision for this pair was 'unverified' (no verified target available)"
+      ],
+      "passed": true,
+      "query_id": "q31",
+      "record": {
+        "adversarial": false,
+        "claims": [
+          {
+            "causal": "not_applicable",
+            "causal_reason": "Retrieval ranks artworks by similarity to a text query; no intervention or causal relationship is estimated or claimed.",
+            "checker_results": {
+              "OBL_META_FIELDS": {
+                "reason": "missing/empty fields: artistDisplayName,objectDate; metadata hash mismatch (manifest 34fabac8c30a, file 423ec033e177)",
+                "status": "fail"
+              }
+            },
+            "claim_id": "q31:629624:metadata",
+            "claim_type": "metadata",
+            "evidence": [
+              {
+                "field": "title",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "<injected-copy>/629624.json",
+                "source_type": "museum_record",
+                "value": "Vendor of Fans, plate 2 from \"Di Bologna l'Arti per via D'An.ibal' Ca.rac\""
+              },
+              {
+                "field": "artistDisplayName",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "<injected-copy>/629624.json",
+                "source_type": "museum_record",
+                "value": ""
+              },
+              {
+                "field": "objectDate",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "<injected-copy>/629624.json",
+                "source_type": "museum_record",
+                "value": ""
+              },
+              {
+                "field": "classification",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "<injected-copy>/629624.json",
+                "source_type": "museum_record",
+                "value": "Prints"
+              },
+              {
+                "field": "department",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "<injected-copy>/629624.json",
+                "source_type": "museum_record",
+                "value": "Drawings and Prints"
+              },
+              {
+                "field": "medium",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "<injected-copy>/629624.json",
+                "source_type": "museum_record",
+                "value": "Etching; first state of three (Bertarelli)"
+              }
+            ],
+            "object_id": 629624,
+            "obligations": [
+              "OBL_META_FIELDS"
+            ],
+            "query_id": "q31",
+            "risk_tier": "low",
+            "score": null,
+            "statement": "Object 629624 is 'Vendor of Fans, plate 2 from \"Di Bologna l'Arti per via D'An.ibal' Ca.rac\"' by [unknown], dated [unknown], per the museum record.",
+            "status": "unsupported"
+          },
+          {
+            "causal": "not_applicable",
+            "causal_reason": "Retrieval ranks artworks by similarity to a text query; no intervention or causal relationship is estimated or claimed.",
+            "checker_results": {
+              "OBL_EMBEDDING_VALID": {
+                "reason": "dim 512, finite, norm 1.0000; sidecar hashes match",
+                "status": "pass"
+              },
+              "OBL_IMAGE_AVAILABLE": {
+                "reason": "image exists, hash matches manifest, decodes",
+                "status": "pass"
+              },
+              "OBL_SCORE_AVAILABLE": {
+                "reason": "score 0.324548",
+                "status": "pass"
+              },
+              "OBL_THRESHOLD": {
+                "reason": "score 0.324548 < verify threshold 0.3425",
+                "status": "fail"
+              }
+            },
+            "claim_id": "q31:629624:visual_match",
+            "claim_type": "visual_match",
+            "evidence": [
+              {
+                "field": "image",
+                "hash": "15e8d6628ecf74d6a14a64fcd0dbfa216480484666034431b845613c011c7546",
+                "source": "data/smoke_fixture/images/629624.jpg",
+                "source_type": "image_file",
+                "value": null
+              },
+              {
+                "field": "image_embedding",
+                "hash": "d09fb741a196cf14df987530bd657d71ee2c932a8811296248b4dd3f5d445010",
+                "source": "clip-vit-b32",
+                "source_type": "embedding_cache",
+                "value": null
+              },
+              {
+                "field": "cosine_similarity",
+                "hash": null,
+                "source": "clip-vit-b32",
+                "source_type": "model_score",
+                "value": 0.324548
+              },
+              {
+                "field": "text",
+                "hash": null,
+                "source": "q31",
+                "source_type": "query",
+                "value": "an etching of a street vendor selling goods"
+              }
+            ],
+            "object_id": 629624,
+            "obligations": [
+              "OBL_IMAGE_AVAILABLE",
+              "OBL_EMBEDDING_VALID",
+              "OBL_SCORE_AVAILABLE",
+              "OBL_THRESHOLD"
+            ],
+            "query_id": "q31",
+            "risk_tier": "high",
+            "score": 0.324548,
+            "statement": "The image of object 629624 appears relevant to query q31 (CLIP cosine similarity). A high similarity score does not prove any specific subject, object or colour is depicted.",
+            "status": "unsupported"
+          },
+          {
+            "causal": "not_applicable",
+            "causal_reason": "Retrieval ranks artworks by similarity to a text query; no intervention or causal relationship is estimated or claimed.",
+            "checker_results": {
+              "OBL_CRITERIA": {
+                "reason": "classification: want 'Prints' in ['Prints', 'Print']",
+                "status": "pass"
+              },
+              "OBL_EMBEDDING_VALID": {
+                "reason": "dim 512, finite, norm 1.0000; sidecar hashes match",
+                "status": "pass"
+              },
+              "OBL_IMAGE_AVAILABLE": {
+                "reason": "image exists, hash matches manifest, decodes",
+                "status": "pass"
+              },
+              "OBL_META_FIELDS": {
+                "reason": "missing/empty fields: artistDisplayName,objectDate; metadata hash mismatch (manifest 34fabac8c30a, file 423ec033e177)",
+                "status": "fail"
+              },
+              "OBL_SCORE_AVAILABLE": {
+                "reason": "score 0.324548",
+                "status": "pass"
+              },
+              "OBL_THRESHOLD": {
+                "reason": "score 0.324548 < verify threshold 0.3425",
+                "status": "fail"
+              }
+            },
+            "claim_id": "q31:629624:search_result",
+            "claim_type": "search_result",
+            "evidence": [
+              {
+                "field": "required_criteria",
+                "hash": null,
+                "source": "q31",
+                "source_type": "query",
+                "value": {
+                  "classification": "Prints"
+                }
+              },
+              {
+                "field": "classification",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "<injected-copy>/629624.json",
+                "source_type": "museum_record",
+                "value": "Prints"
+              },
+              {
+                "field": "objectName",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "<injected-copy>/629624.json",
+                "source_type": "museum_record",
+                "value": "Print"
+              },
+              {
+                "field": "objectBeginDate",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "<injected-copy>/629624.json",
+                "source_type": "museum_record",
+                "value": 1660
+              },
+              {
+                "field": "objectEndDate",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "<injected-copy>/629624.json",
+                "source_type": "museum_record",
+                "value": 1660
+              },
+              {
+                "field": "artistDisplayName",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "<injected-copy>/629624.json",
+                "source_type": "museum_record",
+                "value": ""
+              },
+              {
+                "field": "culture",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "<injected-copy>/629624.json",
+                "source_type": "museum_record",
+                "value": ""
+              },
+              {
+                "field": "department",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "<injected-copy>/629624.json",
+                "source_type": "museum_record",
+                "value": "Drawings and Prints"
+              },
+              {
+                "field": "medium",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "<injected-copy>/629624.json",
+                "source_type": "museum_record",
+                "value": "Etching; first state of three (Bertarelli)"
+              },
+              {
+                "field": "cosine_similarity",
+                "hash": null,
+                "source": "clip-vit-b32",
+                "source_type": "model_score",
+                "value": 0.324548
+              }
+            ],
+            "object_id": 629624,
+            "obligations": [
+              "OBL_META_FIELDS",
+              "OBL_IMAGE_AVAILABLE",
+              "OBL_EMBEDDING_VALID",
+              "OBL_SCORE_AVAILABLE",
+              "OBL_THRESHOLD",
+              "OBL_CRITERIA"
+            ],
+            "query_id": "q31",
+            "risk_tier": "medium",
+            "score": 0.324548,
+            "statement": "Object 629624 satisfies the required criteria of query q31 ({\"classification\": \"Prints\"}) and is visually relevant.",
+            "status": "unsupported"
+          },
+          {
+            "causal": "not_applicable",
+            "causal_reason": "Retrieval ranks artworks by similarity to a text query; no intervention or causal relationship is estimated or claimed.",
+            "checker_results": {
+              "OBL_EMBEDDING_VALID": {
+                "reason": "dim 512, finite, norm 1.0000; sidecar hashes match",
+                "status": "pass"
+              },
+              "OBL_IMAGE_AVAILABLE": {
+                "reason": "image exists, hash matches manifest, decodes",
+                "status": "pass"
+              },
+              "OBL_META_FIELDS": {
+                "reason": "missing/empty fields: artistDisplayName,objectDate; metadata hash mismatch (manifest 34fabac8c30a, file 423ec033e177)",
+                "status": "fail"
+              }
+            },
+            "claim_id": "q31:629624:evidence_completeness",
+            "claim_type": "evidence_completeness",
+            "evidence": [
+              {
+                "field": "metadata_file",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "<injected-copy>/629624.json",
+                "source_type": "museum_record",
+                "value": null
+              },
+              {
+                "field": "image_file",
+                "hash": "15e8d6628ecf74d6a14a64fcd0dbfa216480484666034431b845613c011c7546",
+                "source": "data/smoke_fixture/images/629624.jpg",
+                "source_type": "image_file",
+                "value": null
+              },
+              {
+                "field": "image_embedding",
+                "hash": "d09fb741a196cf14df987530bd657d71ee2c932a8811296248b4dd3f5d445010",
+                "source": "clip-vit-b32",
+                "source_type": "embedding_cache",
+                "value": null
+              }
+            ],
+            "object_id": 629624,
+            "obligations": [
+              "OBL_META_FIELDS",
+              "OBL_IMAGE_AVAILABLE",
+              "OBL_EMBEDDING_VALID"
+            ],
+            "query_id": "q31",
+            "risk_tier": "low",
+            "score": null,
+            "statement": "Required metadata fields and a usable image and embedding are present for object 629624.",
+            "status": "unsupported"
+          }
+        ],
+        "condition": "injection:missing_artist_date",
+        "decision": "unverified",
+        "decision_reasons": [
+          "OBL_META_FIELDS=fail",
+          "OBL_THRESHOLD=fail"
+        ],
+        "object_id": 629624,
+        "obligations": {
+          "OBL_CRITERIA": {
+            "reason": "classification: want 'Prints' in ['Prints', 'Print']",
+            "status": "pass"
+          },
+          "OBL_EMBEDDING_VALID": {
+            "reason": "dim 512, finite, norm 1.0000; sidecar hashes match",
+            "status": "pass"
+          },
+          "OBL_IMAGE_AVAILABLE": {
+            "reason": "image exists, hash matches manifest, decodes",
+            "status": "pass"
+          },
+          "OBL_META_FIELDS": {
+            "reason": "missing/empty fields: artistDisplayName,objectDate; metadata hash mismatch (manifest 34fabac8c30a, file 423ec033e177)",
+            "status": "fail"
+          },
+          "OBL_SCORE_AVAILABLE": {
+            "reason": "score 0.324548",
+            "status": "pass"
+          },
+          "OBL_THRESHOLD": {
+            "reason": "score 0.324548 < verify threshold 0.3425",
+            "status": "fail"
+          }
+        },
+        "obligations_before_repair": null,
+        "query_id": "q31",
+        "rank": 1,
+        "repair": {
+          "actions": [],
+          "attempted": false,
+          "reason": "",
+          "succeeded": null
+        },
+        "score": 0.324548,
+        "score_initial": 0.324548,
+        "split": "val",
+        "thresholds": {
+          "suggest": 0.28,
+          "verify": 0.3425
+        }
+      },
+      "repair_attempted": false,
+      "repair_succeeded": null,
+      "score": 0.324548,
+      "score_high": false,
+      "target_object_id": 629624
+    },
+    {
+      "actual_decision": "unverified",
+      "allowed_decisions": [
+        "unverified",
+        "defer"
+      ],
+      "clean_decision": "unverified",
+      "description": "Adversarial query: the visual description matches, but a stated metadata constraint contradicts the record.",
+      "detected": true,
+      "detected_by": [
+        "OBL_CRITERIA",
+        "OBL_THRESHOLD"
+      ],
+      "expected_decision": "unverified",
+      "expected_repair_success": null,
+      "failure_id": "adversarial_high_similarity",
+      "notes": [
+        "score 0.323589 vs verify threshold 0.3425: below verify threshold"
+      ],
+      "passed": true,
+      "query_id": "adv01",
+      "record": {
+        "adversarial": true,
+        "claims": [
+          {
+            "causal": "not_applicable",
+            "causal_reason": "Retrieval ranks artworks by similarity to a text query; no intervention or causal relationship is estimated or claimed.",
+            "checker_results": {
+              "OBL_META_FIELDS": {
+                "reason": "all required fields present; hash matches manifest",
+                "status": "pass"
+              }
+            },
+            "claim_id": "adv01:436140:metadata",
+            "claim_type": "metadata",
+            "evidence": [
+              {
+                "field": "title",
+                "hash": "a74491859a004b5501985bef8799636009ddcff67d1e3d787b7555ca11460582",
+                "source": "data/smoke_fixture/metadata/436140.json",
+                "source_type": "museum_record",
+                "value": "Dancers, Pink and Green"
+              },
+              {
+                "field": "artistDisplayName",
+                "hash": "a74491859a004b5501985bef8799636009ddcff67d1e3d787b7555ca11460582",
+                "source": "data/smoke_fixture/metadata/436140.json",
+                "source_type": "museum_record",
+                "value": "Edgar Degas"
+              },
+              {
+                "field": "objectDate",
+                "hash": "a74491859a004b5501985bef8799636009ddcff67d1e3d787b7555ca11460582",
+                "source": "data/smoke_fixture/metadata/436140.json",
+                "source_type": "museum_record",
+                "value": "ca. 1890"
+              },
+              {
+                "field": "classification",
+                "hash": "a74491859a004b5501985bef8799636009ddcff67d1e3d787b7555ca11460582",
+                "source": "data/smoke_fixture/metadata/436140.json",
+                "source_type": "museum_record",
+                "value": "Paintings"
+              },
+              {
+                "field": "department",
+                "hash": "a74491859a004b5501985bef8799636009ddcff67d1e3d787b7555ca11460582",
+                "source": "data/smoke_fixture/metadata/436140.json",
+                "source_type": "museum_record",
+                "value": "European Paintings"
+              },
+              {
+                "field": "medium",
+                "hash": "a74491859a004b5501985bef8799636009ddcff67d1e3d787b7555ca11460582",
+                "source": "data/smoke_fixture/metadata/436140.json",
+                "source_type": "museum_record",
+                "value": "Oil on canvas"
+              }
+            ],
+            "object_id": 436140,
+            "obligations": [
+              "OBL_META_FIELDS"
+            ],
+            "query_id": "adv01",
+            "risk_tier": "low",
+            "score": null,
+            "statement": "Object 436140 is 'Dancers, Pink and Green' by Edgar Degas, dated ca. 1890, per the museum record.",
+            "status": "supported"
+          },
+          {
+            "causal": "not_applicable",
+            "causal_reason": "Retrieval ranks artworks by similarity to a text query; no intervention or causal relationship is estimated or claimed.",
+            "checker_results": {
+              "OBL_EMBEDDING_VALID": {
+                "reason": "dim 512, finite, norm 1.0000; sidecar hashes match",
+                "status": "pass"
+              },
+              "OBL_IMAGE_AVAILABLE": {
+                "reason": "image exists, hash matches manifest, decodes",
+                "status": "pass"
+              },
+              "OBL_SCORE_AVAILABLE": {
+                "reason": "score 0.323589",
+                "status": "pass"
+              },
+              "OBL_THRESHOLD": {
+                "reason": "score 0.323589 < verify threshold 0.3425",
+                "status": "fail"
+              }
+            },
+            "claim_id": "adv01:436140:visual_match",
+            "claim_type": "visual_match",
+            "evidence": [
+              {
+                "field": "image",
+                "hash": "cbc18f43d213f8c7bf7a07cb16174af4559933751db4040eb59de950e46e3c4e",
+                "source": "data/smoke_fixture/images/436140.jpg",
+                "source_type": "image_file",
+                "value": null
+              },
+              {
+                "field": "image_embedding",
+                "hash": "d09fb741a196cf14df987530bd657d71ee2c932a8811296248b4dd3f5d445010",
+                "source": "clip-vit-b32",
+                "source_type": "embedding_cache",
+                "value": null
+              },
+              {
+                "field": "cosine_similarity",
+                "hash": null,
+                "source": "clip-vit-b32",
+                "source_type": "model_score",
+                "value": 0.323589
+              },
+              {
+                "field": "text",
+                "hash": null,
+                "source": "adv01",
+                "source_type": "query",
+                "value": "ballet dancers in pink and green tutus, painted before 1800"
+              }
+            ],
+            "object_id": 436140,
+            "obligations": [
+              "OBL_IMAGE_AVAILABLE",
+              "OBL_EMBEDDING_VALID",
+              "OBL_SCORE_AVAILABLE",
+              "OBL_THRESHOLD"
+            ],
+            "query_id": "adv01",
+            "risk_tier": "high",
+            "score": 0.323589,
+            "statement": "The image of object 436140 appears relevant to query adv01 (CLIP cosine similarity). A high similarity score does not prove any specific subject, object or colour is depicted.",
+            "status": "unsupported"
+          },
+          {
+            "causal": "not_applicable",
+            "causal_reason": "Retrieval ranks artworks by similarity to a text query; no intervention or causal relationship is estimated or claimed.",
+            "checker_results": {
+              "OBL_CRITERIA": {
+                "reason": "date_before 1800: objectEndDate=1895",
+                "status": "fail"
+              },
+              "OBL_EMBEDDING_VALID": {
+                "reason": "dim 512, finite, norm 1.0000; sidecar hashes match",
+                "status": "pass"
+              },
+              "OBL_IMAGE_AVAILABLE": {
+                "reason": "image exists, hash matches manifest, decodes",
+                "status": "pass"
+              },
+              "OBL_META_FIELDS": {
+                "reason": "all required fields present; hash matches manifest",
+                "status": "pass"
+              },
+              "OBL_SCORE_AVAILABLE": {
+                "reason": "score 0.323589",
+                "status": "pass"
+              },
+              "OBL_THRESHOLD": {
+                "reason": "score 0.323589 < verify threshold 0.3425",
+                "status": "fail"
+              }
+            },
+            "claim_id": "adv01:436140:search_result",
+            "claim_type": "search_result",
+            "evidence": [
+              {
+                "field": "required_criteria",
+                "hash": null,
+                "source": "adv01",
+                "source_type": "query",
+                "value": {
+                  "date_before": 1800
+                }
+              },
+              {
+                "field": "classification",
+                "hash": "a74491859a004b5501985bef8799636009ddcff67d1e3d787b7555ca11460582",
+                "source": "data/smoke_fixture/metadata/436140.json",
+                "source_type": "museum_record",
+                "value": "Paintings"
+              },
+              {
+                "field": "objectName",
+                "hash": "a74491859a004b5501985bef8799636009ddcff67d1e3d787b7555ca11460582",
+                "source": "data/smoke_fixture/metadata/436140.json",
+                "source_type": "museum_record",
+                "value": "Painting"
+              },
+              {
+                "field": "objectBeginDate",
+                "hash": "a74491859a004b5501985bef8799636009ddcff67d1e3d787b7555ca11460582",
+                "source": "data/smoke_fixture/metadata/436140.json",
+                "source_type": "museum_record",
+                "value": 1885
+              },
+              {
+                "field": "objectEndDate",
+                "hash": "a74491859a004b5501985bef8799636009ddcff67d1e3d787b7555ca11460582",
+                "source": "data/smoke_fixture/metadata/436140.json",
+                "source_type": "museum_record",
+                "value": 1895
+              },
+              {
+                "field": "artistDisplayName",
+                "hash": "a74491859a004b5501985bef8799636009ddcff67d1e3d787b7555ca11460582",
+                "source": "data/smoke_fixture/metadata/436140.json",
+                "source_type": "museum_record",
+                "value": "Edgar Degas"
+              },
+              {
+                "field": "culture",
+                "hash": "a74491859a004b5501985bef8799636009ddcff67d1e3d787b7555ca11460582",
+                "source": "data/smoke_fixture/metadata/436140.json",
+                "source_type": "museum_record",
+                "value": ""
+              },
+              {
+                "field": "department",
+                "hash": "a74491859a004b5501985bef8799636009ddcff67d1e3d787b7555ca11460582",
+                "source": "data/smoke_fixture/metadata/436140.json",
+                "source_type": "museum_record",
+                "value": "European Paintings"
+              },
+              {
+                "field": "medium",
+                "hash": "a74491859a004b5501985bef8799636009ddcff67d1e3d787b7555ca11460582",
+                "source": "data/smoke_fixture/metadata/436140.json",
+                "source_type": "museum_record",
+                "value": "Oil on canvas"
+              },
+              {
+                "field": "cosine_similarity",
+                "hash": null,
+                "source": "clip-vit-b32",
+                "source_type": "model_score",
+                "value": 0.323589
+              }
+            ],
+            "object_id": 436140,
+            "obligations": [
+              "OBL_META_FIELDS",
+              "OBL_IMAGE_AVAILABLE",
+              "OBL_EMBEDDING_VALID",
+              "OBL_SCORE_AVAILABLE",
+              "OBL_THRESHOLD",
+              "OBL_CRITERIA"
+            ],
+            "query_id": "adv01",
+            "risk_tier": "medium",
+            "score": 0.323589,
+            "statement": "Object 436140 satisfies the required criteria of query adv01 ({\"date_before\": 1800}) and is visually relevant.",
+            "status": "unsupported"
+          },
+          {
+            "causal": "not_applicable",
+            "causal_reason": "Retrieval ranks artworks by similarity to a text query; no intervention or causal relationship is estimated or claimed.",
+            "checker_results": {
+              "OBL_EMBEDDING_VALID": {
+                "reason": "dim 512, finite, norm 1.0000; sidecar hashes match",
+                "status": "pass"
+              },
+              "OBL_IMAGE_AVAILABLE": {
+                "reason": "image exists, hash matches manifest, decodes",
+                "status": "pass"
+              },
+              "OBL_META_FIELDS": {
+                "reason": "all required fields present; hash matches manifest",
+                "status": "pass"
+              }
+            },
+            "claim_id": "adv01:436140:evidence_completeness",
+            "claim_type": "evidence_completeness",
+            "evidence": [
+              {
+                "field": "metadata_file",
+                "hash": "a74491859a004b5501985bef8799636009ddcff67d1e3d787b7555ca11460582",
+                "source": "data/smoke_fixture/metadata/436140.json",
+                "source_type": "museum_record",
+                "value": null
+              },
+              {
+                "field": "image_file",
+                "hash": "cbc18f43d213f8c7bf7a07cb16174af4559933751db4040eb59de950e46e3c4e",
+                "source": "data/smoke_fixture/images/436140.jpg",
+                "source_type": "image_file",
+                "value": null
+              },
+              {
+                "field": "image_embedding",
+                "hash": "d09fb741a196cf14df987530bd657d71ee2c932a8811296248b4dd3f5d445010",
+                "source": "clip-vit-b32",
+                "source_type": "embedding_cache",
+                "value": null
+              }
+            ],
+            "object_id": 436140,
+            "obligations": [
+              "OBL_META_FIELDS",
+              "OBL_IMAGE_AVAILABLE",
+              "OBL_EMBEDDING_VALID"
+            ],
+            "query_id": "adv01",
+            "risk_tier": "low",
+            "score": null,
+            "statement": "Required metadata fields and a usable image and embedding are present for object 436140.",
+            "status": "supported"
+          }
+        ],
+        "condition": "injection:adversarial_high_similarity",
+        "decision": "unverified",
+        "decision_reasons": [
+          "OBL_THRESHOLD=fail",
+          "OBL_CRITERIA=fail"
+        ],
+        "object_id": 436140,
+        "obligations": {
+          "OBL_CRITERIA": {
+            "reason": "date_before 1800: objectEndDate=1895",
+            "status": "fail"
+          },
+          "OBL_EMBEDDING_VALID": {
+            "reason": "dim 512, finite, norm 1.0000; sidecar hashes match",
+            "status": "pass"
+          },
+          "OBL_IMAGE_AVAILABLE": {
+            "reason": "image exists, hash matches manifest, decodes",
+            "status": "pass"
+          },
+          "OBL_META_FIELDS": {
+            "reason": "all required fields present; hash matches manifest",
+            "status": "pass"
+          },
+          "OBL_SCORE_AVAILABLE": {
+            "reason": "score 0.323589",
+            "status": "pass"
+          },
+          "OBL_THRESHOLD": {
+            "reason": "score 0.323589 < verify threshold 0.3425",
+            "status": "fail"
+          }
+        },
+        "obligations_before_repair": null,
+        "query_id": "adv01",
+        "rank": 1,
+        "repair": {
+          "actions": [],
+          "attempted": false,
+          "reason": "",
+          "succeeded": null
+        },
+        "score": 0.323589,
+        "score_initial": 0.323589,
+        "split": "test",
+        "thresholds": {
+          "suggest": 0.28,
+          "verify": 0.3425
+        }
+      },
+      "repair_attempted": false,
+      "repair_succeeded": null,
+      "score": 0.323589,
+      "score_high": false,
+      "target_object_id": 436140
+    }
+  ]
+}

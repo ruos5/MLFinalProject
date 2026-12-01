@@ -1,0 +1,13 @@
+{
+  "affected_objects": [
+    1466,
+    200982,
+    203476,
+    267316,
+    390609
+  ],
+  "condition": "missing_metadata",
+  "fraction": 0.2,
+  "n_affected_objects": 5,
+  "n_queries": 3
+}

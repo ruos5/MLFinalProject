@@ -1,0 +1,5 @@
+{
+  "condition": "adversarial",
+  "n_adversarial_queries": 2,
+  "n_queries": 2
+}

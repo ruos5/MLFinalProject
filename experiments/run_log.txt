@@ -1,0 +1,46 @@
+# Reproduction gate: the four graded commands, run from the repo root
+# 2026-12-01T02:22:08Z  commit 4fbbcb2  Python 3.11.9  venv: .venv (the environment requirements.lock was frozen from)
+# Output is verbatim except that Hugging Face 'Loading weights' progress-bar lines are filtered out.
+
+$ pytest -q
+........................................................................ [ 78%]
+....................                                                     [100%]
+92 passed in 7.78s
+[exit code: 0] [wall time incl. interpreter start-up: 8.826s]
+
+$ python -m src.run --config config/smoke.yaml --device cpu
+[run] artwork-search-smoke-c794ba61 device=cpu threads=4 affinity=[0, 1, 2, 3]
+[run] dataset 24 objects (523071d0796d), 5 queries, labels=draft
+[run] embedding cache reused: model and dataset hashes match
+[run] thresholds (file): verify=0.3425 suggest=0.28
+[run] condition missing_metadata: 15 results
+[run] injection corrupt_image                  target=629624 expected=defer      actual=defer      detected_by=['OBL_IMAGE_AVAILABLE'] repair=True/False passed=True
+[run] injection missing_embedding_repairable   target=629624 expected=unverified actual=unverified detected_by=['OBL_EMBEDDING_VALID', 'OBL_SCORE_AVAILABLE'] repair=True/True passed=True
+[run] injection missing_artist_date            target=629624 expected=unverified actual=unverified detected_by=['OBL_META_FIELDS'] repair=False/None passed=True
+[run] injection adversarial_high_similarity    target=436140 expected=unverified actual=unverified detected_by=['OBL_CRITERIA', 'OBL_THRESHOLD'] repair=False/None passed=True
+[run] decisions {'verified': 0, 'unverified': 4, 'defer': 21}  injections passed 4/4  unwarranted=0  runtime=2.4s  peak_rss=849MB
+[run] wrote experiments/smoke/receipt.json and experiments/receipt.json
+[exit code: 0] [wall time incl. interpreter start-up: 5.841s]
+
+$ python -m src.evaluate --config config/cpu.yaml --device cpu
+[evaluate] reusing experiments/cpu: run outputs match this config
+[evaluate] clean/test clip: R@1=0.4153  R@5=0.754  R@10=0.9487  MRR=0.9533  (n=25)
+[evaluate] clean/test bm25: R@1=0.3553  R@5=0.71  R@10=0.8673  MRR=0.8867  (n=25)
+[evaluate] policy: decisions={'verified': 4, 'unverified': 151, 'defer': 105} FAR=0.25 FRR=0.9545 unnecessary_deferral=0.1364 coverage=1.0
+[evaluate] injections: detection_rate=1.0 passed=8/8 repair=3/5  unwarranted_total=0
+[evaluate] labels=draft; wrote experiments/cpu/metrics.json, experiments/cpu/summary.md; receipt -> experiments/receipt.json  (evaluate 0.15s, peak 316MB)
+[exit code: 0] [wall time incl. interpreter start-up: 3.025s]
+
+$ python -m utilities.verification.validate --strict experiments/receipt.json
+PASS (strict): experiments/receipt.json  run_id=artwork-search-cpu-dfebb964  results=410  decisions={'defer': 154, 'unverified': 242, 'verified': 14}  injections=8  unwarranted=0  artifacts_verified=25  runtime=21.1008s  peak_mem=906.1MB
+[exit code: 0] [wall time incl. interpreter start-up: 0.233s]
+
+# Extra: trace replay (decisions recomputed from the traces without loading the model)
+$ python -m src.run --config config/smoke.yaml --device cpu --replay
+[replay] 44 records re-gated from experiments/smoke/trace.jsonl (+conditions, injections): 0 mismatches; trace hash problems: none
+[replay] OK: replayed decisions match the original run
+[exit code: 0]
+$ python -m src.run --config config/cpu.yaml --device cpu --replay
+[replay] 1218 records re-gated from experiments/cpu/trace.jsonl (+conditions, injections): 0 mismatches; trace hash problems: none
+[replay] OK: replayed decisions match the original run
+[exit code: 0]

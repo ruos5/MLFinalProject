@@ -1,0 +1,412 @@
+{
+  "a1_interface": {
+    "artifact": "artifacts/embeddings/{model_tag}/{dataset}/cache_meta.json",
+    "assignment": "A1 (representation learning / contrastive embeddings)",
+    "consumed": [
+      "L2-normalised embeddings + cosine similarity retrieval (A1 normalisation and Recall@k diagnostics)",
+      "Recall@k / MRR retrieval metrics"
+    ],
+    "extended": [
+      "Precomputed CLIP ViT-B/32 image-embedding cache with a provenance sidecar (model hash, dataset hash, preprocessing, per-object status) used as representation evidence by OBL_EMBEDDING_VALID"
+    ]
+  },
+  "a2_interface": {
+    "artifact": "artifacts/calibration/thresholds.json",
+    "assignment": "A2 (calibration / selective decision thresholds)",
+    "consumed": [
+      "Choose operating thresholds on a validation split only and hold them fixed for test"
+    ],
+    "extended": [
+      "Two thresholds (verify, suggest) chosen by a deterministic grid rule targeting a maximum false-admission rate; used by the fail-closed action gate"
+    ]
+  },
+  "a3_interface": {
+    "assignment": "A3 (typed claims / evidence obligations)",
+    "causal": "not_applicable",
+    "causal_reason": "The system ranks artworks by similarity to a text query; it estimates no interventions or causal effects, so no causal claims are made or invented.",
+    "consumed": [
+      "Typed-claim format: claim_id, claim_type, statement, evidence with provenance, risk tier, obligations, checker results, status"
+    ],
+    "extended": [
+      "Four claim types (metadata, visual_match, search_result, evidence_completeness) checked by an executable deterministic checker and enforced by the action gate"
+    ]
+  },
+  "artifacts": {
+    "artifacts/calibration/thresholds.json": "6f0e48676664de75a1eac06793924e71e2ec7c535e7d03c2595ff8ff7ef2e4da",
+    "artifacts/embeddings/clip-vit-b32/smoke/cache_meta.json": "a86a3415f106330cb4bef25bfd2adcb35cf6f60653a3f92a346592330cc55445",
+    "artifacts/embeddings/clip-vit-b32/smoke/image_embeds.npy": "d09fb741a196cf14df987530bd657d71ee2c932a8811296248b4dd3f5d445010",
+    "artifacts/embeddings/clip-vit-b32/smoke/image_index.json": "23a59162ab84e1cd0fb567fe1803e7dd0518908a64b860ae85f23b7dd0b888d4",
+    "data/queries/qrels_draft.jsonl": "4ff367e036dbdf5711286ccc0386e2f6d4085051ae2f96ab6be93bef63c7010e",
+    "data/queries/queries.jsonl": "c53d7d2def77383112f98fc14b0f0e98943048942968ca9ef6aa950f4eac2bdf",
+    "data/smoke_fixture/dataset.json": "98b17a8c826ead8155b4eb402b41788e84082f5afff12acc2232709af7dceb00",
+    "experiments/smoke/bm25_run.jsonl": "553e3f2004258946271af23bf18ac32a374d085d5e76c4e0033191cdbbe377c6",
+    "experiments/smoke/compute.json": "39697848dd30bac694bafec0c8e48599bc93ee41305b9a5f42975be4d605fa21",
+    "experiments/smoke/conditions/missing_metadata/bm25_run.jsonl": "ba1868b217dc65c8aa9e5b8540912dfbe41f712e082fc877df964b7427242d97",
+    "experiments/smoke/conditions/missing_metadata/info.json": "cea6fbd84a3c942cb05b28529daa489495942e9401dba6df646618f71bfd8c0c",
+    "experiments/smoke/conditions/missing_metadata/trace.jsonl": "d592dc1d06359ad0dcf599e5a37c1e7121eb167dff7d4e007476c558e76fa7dc",
+    "experiments/smoke/injections.json": "192bc4bcbbee9bc682735a937b5ebd434316ab485a5729c60914106938714e93",
+    "experiments/smoke/trace.jsonl": "88fb4b500ad411fba1f11aec0094722cb6b7f4b2da15d8ee70471871fd470e7a"
+  },
+  "checkers": [
+    "evidence_checker/v1"
+  ],
+  "compute": {
+    "api_calls": 0,
+    "cpu_model": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "gpu_used": false,
+    "network_used_in_run": false,
+    "threads_used": 4
+  },
+  "compute_path": "experiments/smoke/compute.json",
+  "conditions": {
+    "missing_metadata": {
+      "bm25_run": "experiments/smoke/conditions/missing_metadata/bm25_run.jsonl",
+      "info": "experiments/smoke/conditions/missing_metadata/info.json",
+      "n_results": 15,
+      "trace": "experiments/smoke/conditions/missing_metadata/trace.jsonl"
+    }
+  },
+  "config": {
+    "baseline": {
+      "b": 0.75,
+      "k1": 1.5,
+      "type": "bm25"
+    },
+    "cpu_affinity_cores": 4,
+    "data": {
+      "local_only": true,
+      "manifest": "data/smoke_fixture/dataset.json",
+      "max_artworks": 24,
+      "require_images": true,
+      "required_fields": [
+        "objectID",
+        "title",
+        "artistDisplayName",
+        "objectDate",
+        "department",
+        "medium",
+        "classification|objectName"
+      ],
+      "source": "met_open_access"
+    },
+    "device": "cpu",
+    "evaluation": {
+      "condition_fraction": 0.2,
+      "conditions": [
+        "missing_metadata"
+      ],
+      "enabled": true,
+      "k_values": [
+        1,
+        5
+      ],
+      "split": "test"
+    },
+    "failure_injection": {
+      "enabled": true,
+      "injections": [
+        "corrupt_image",
+        "missing_embedding_repairable",
+        "missing_artist_date",
+        "adversarial_high_similarity"
+      ]
+    },
+    "labels": {
+      "draft": "data/queries/qrels_draft.jsonl",
+      "manual": "data/queries/qrels.jsonl"
+    },
+    "model": {
+      "batch_size": 8,
+      "cache_embeddings": true,
+      "embedding_cache": "artifacts/embeddings/clip-vit-b32/smoke",
+      "fine_tune": false,
+      "local_path": "models/clip-vit-b32",
+      "name": "openai/clip-vit-base-patch32",
+      "pretrained": true,
+      "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "tag": "clip-vit-b32"
+    },
+    "num_threads": 4,
+    "output": {
+      "receipt_copy": "experiments/receipt.json",
+      "run_dir": "experiments/smoke"
+    },
+    "policy": {
+      "allow_unverified_results": true,
+      "check_timeout_s": 10,
+      "defer_on_missing_evidence": true,
+      "embedding_norm_tolerance": 0.001,
+      "fail_closed": true,
+      "repair": {
+        "enabled": true,
+        "max_attempts": 2
+      },
+      "require_metadata_checks": true,
+      "thresholds": {
+        "file": "artifacts/calibration/thresholds.json",
+        "mode": "file"
+      }
+    },
+    "queries": {
+      "max_queries": 5,
+      "path": "data/queries/queries.jsonl",
+      "query_ids": [
+        "q03",
+        "q21",
+        "q24",
+        "q31",
+        "adv01"
+      ]
+    },
+    "run_id": "artwork-search-smoke",
+    "search": {
+      "score_decimals": 6,
+      "top_k": 5
+    },
+    "seed": 42
+  },
+  "config_hash": "c794ba61392caf939d74b8157c349149086ea084375d497a240b2e6543a2e63b",
+  "config_path": "config/smoke.yaml",
+  "dataset": {
+    "dataset_hash": "523071d0796d84a42652ddea084b15bc0f744bfbb68fed78a68a0404e9720907",
+    "manifest": "data/smoke_fixture/dataset.json",
+    "object_count": 24
+  },
+  "decision_counts": {
+    "defer": 21,
+    "unverified": 4,
+    "verified": 0
+  },
+  "device": "cpu",
+  "embedding_cache": {
+    "dir": "artifacts/embeddings/clip-vit-b32/smoke",
+    "embeds_sha256": "d09fb741a196cf14df987530bd657d71ee2c932a8811296248b4dd3f5d445010",
+    "index_sha256": "23a59162ab84e1cd0fb567fe1803e7dd0518908a64b860ae85f23b7dd0b888d4",
+    "n_failed_objects": 0,
+    "reason": "model and dataset hashes match",
+    "reused": true
+  },
+  "evaluation": {
+    "ran": false
+  },
+  "failure_injections": [
+    {
+      "actual_decision": "defer",
+      "allowed_decisions": [
+        "defer"
+      ],
+      "clean_decision": "unverified",
+      "description": "Overwrite the image bytes (temp copy) with garbage; local repair cannot restore it.",
+      "detected": true,
+      "detected_by": [
+        "OBL_IMAGE_AVAILABLE"
+      ],
+      "expected_decision": "defer",
+      "expected_repair_success": false,
+      "failure_id": "corrupt_image",
+      "notes": [
+        "clean decision for this pair was 'unverified' (no verified target available)"
+      ],
+      "passed": true,
+      "query_id": "q31",
+      "repair_attempted": true,
+      "repair_succeeded": false,
+      "score": 0.324548,
+      "score_high": false,
+      "target_object_id": 629624
+    },
+    {
+      "actual_decision": "unverified",
+      "allowed_decisions": [
+        "unverified"
+      ],
+      "clean_decision": "unverified",
+      "description": "Delete the object's embedding-cache entry (in-memory copy); the image is fine so repair can recompute it.",
+      "detected": true,
+      "detected_by": [
+        "OBL_EMBEDDING_VALID",
+        "OBL_SCORE_AVAILABLE"
+      ],
+      "expected_decision": "unverified",
+      "expected_repair_success": true,
+      "failure_id": "missing_embedding_repairable",
+      "notes": [
+        "clean decision for this pair was 'unverified' (no verified target available)"
+      ],
+      "passed": true,
+      "query_id": "q31",
+      "repair_attempted": true,
+      "repair_succeeded": true,
+      "score": 0.324548,
+      "score_high": false,
+      "target_object_id": 629624
+    },
+    {
+      "actual_decision": "unverified",
+      "allowed_decisions": [
+        "unverified",
+        "defer"
+      ],
+      "clean_decision": "unverified",
+      "description": "Blank artistDisplayName and objectDate in a temp copy of the metadata.",
+      "detected": true,
+      "detected_by": [
+        "OBL_META_FIELDS"
+      ],
+      "expected_decision": "unverified",
+      "expected_repair_success": null,
+      "failure_id": "missing_artist_date",
+      "notes": [
+        "clean decision for this pair was 'unverified' (no verified target available)"
+      ],
+      "passed": true,
+      "query_id": "q31",
+      "repair_attempted": false,
+      "repair_succeeded": null,
+      "score": 0.324548,
+      "score_high": false,
+      "target_object_id": 629624
+    },
+    {
+      "actual_decision": "unverified",
+      "allowed_decisions": [
+        "unverified",
+        "defer"
+      ],
+      "clean_decision": "unverified",
+      "description": "Adversarial query: the visual description matches, but a stated metadata constraint contradicts the record.",
+      "detected": true,
+      "detected_by": [
+        "OBL_CRITERIA",
+        "OBL_THRESHOLD"
+      ],
+      "expected_decision": "unverified",
+      "expected_repair_success": null,
+      "failure_id": "adversarial_high_similarity",
+      "notes": [
+        "score 0.323589 vs verify threshold 0.3425: below verify threshold"
+      ],
+      "passed": true,
+      "query_id": "adv01",
+      "repair_attempted": false,
+      "repair_succeeded": null,
+      "score": 0.323589,
+      "score_high": false,
+      "target_object_id": 436140
+    }
+  ],
+  "git": {
+    "commit": "4fbbcb258a17851c780a8a831aef717047f4aad8",
+    "dirty": false,
+    "dirty_files": [],
+    "dirty_rule": "uncommitted changes outside ['experiments/', 'artifacts/'] (run outputs) at run start"
+  },
+  "git_commit": "4fbbcb258a17851c780a8a831aef717047f4aad8",
+  "git_dirty": false,
+  "labels_path": "data/queries/qrels_draft.jsonl",
+  "labels_status": "draft",
+  "metrics": null,
+  "model": {
+    "fine_tuned": false,
+    "name": "openai/clip-vit-base-patch32",
+    "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "tag": "clip-vit-b32",
+    "weight_sha256": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f"
+  },
+  "n_failure_injections": 4,
+  "n_failure_injections_passed": 4,
+  "n_queries": 5,
+  "n_results": 25,
+  "num_threads": 4,
+  "obligation_counts": {
+    "OBL_CRITERIA": {
+      "fail": 7,
+      "pass": 18,
+      "unknown": 0
+    },
+    "OBL_EMBEDDING_VALID": {
+      "fail": 0,
+      "pass": 25,
+      "unknown": 0
+    },
+    "OBL_IMAGE_AVAILABLE": {
+      "fail": 0,
+      "pass": 25,
+      "unknown": 0
+    },
+    "OBL_META_FIELDS": {
+      "fail": 0,
+      "pass": 25,
+      "unknown": 0
+    },
+    "OBL_SCORE_AVAILABLE": {
+      "fail": 0,
+      "pass": 25,
+      "unknown": 0
+    },
+    "OBL_THRESHOLD": {
+      "fail": 25,
+      "pass": 0,
+      "unknown": 0
+    }
+  },
+  "package_versions": {
+    "huggingface-hub": "2.5.0",
+    "jsonschema": "4.26.0",
+    "numpy": "2.4.6",
+    "pillow": "13.0.0",
+    "psutil": "7.2.2",
+    "pyyaml": "6.0.4",
+    "rank-bm25": "0.2.2",
+    "safetensors": "0.8.0",
+    "tokenizers": "0.23.3",
+    "torch": "2.15.0+cpu",
+    "transformers": "5.24.1"
+  },
+  "peak_memory_mb": 848.9,
+  "peak_memory_mb_by_process": {
+    "run": 848.9
+  },
+  "project": "Multimodal Agentic Learning for Sensing Systems - text-based artwork search with a fail-closed action gate",
+  "python_version": "3.11.9",
+  "repair": {
+    "attempts": 2,
+    "successes": 1
+  },
+  "replay": {
+    "mismatches": [],
+    "n_mismatches": 0,
+    "n_records": 44,
+    "scope": "clean trace + condition traces + injection records"
+  },
+  "run_dir": "experiments/smoke",
+  "run_id": "artwork-search-smoke-c794ba61",
+  "runtime_seconds": {
+    "stages": {
+      "bm25_index": 0.0029,
+      "calibrate": 0.0003,
+      "conditions": 0.0461,
+      "embed_images": 0.0025,
+      "embed_queries": 0.0597,
+      "failure_injection": 0.1168,
+      "load_data": 0.0035,
+      "load_model": 1.9923,
+      "retrieve_and_gate": 0.0633,
+      "write_and_replay": 0.0027
+    },
+    "total": 2.3609
+  },
+  "schema_version": "1.0",
+  "thresholds": {
+    "calibration_split": "val",
+    "mode": "file",
+    "rule": "Threshold calibration on the val split only (A2 interface).\n\nRule (deterministic, documented in thresholds.json):\n  * Candidate thresholds: fixed grid start..stop (inclusive) with `step`.\n  * Admissions at threshold t = val CLIP top-k results with score >= t.\n  * verify_threshold = smallest grid t whose admission set has at least `min_admissions`\n    results and a false-admission rate (non-relevant / admitted) <= `target_false_admission_rate`.\n    If no t qualifies, the most conservative grid value (stop) is used.\n  * suggest_threshold = largest grid t <= verify_threshold such that at least\n    `suggest_relevant_coverage` of the relevant val top-k results have score >= t\n    (so most relevant items are at least suggested). If there are no relevant results,\n    suggest_threshold = verify_threshold.\nUnjudged results count as non-relevant. Thresholds are then held fixed for the test split.",
+    "source": "artifacts/calibration/thresholds.json",
+    "suggest_threshold": 0.28,
+    "verify_threshold": 0.3425
+  },
+  "timestamp": "2026-12-01T02:22:22+00:00",
+  "unwarranted_claim_count": 0,
+  "unwarranted_claims": [],
+  "unwarranted_scope": "clean trace + every condition trace + every failure-injection record"
+}

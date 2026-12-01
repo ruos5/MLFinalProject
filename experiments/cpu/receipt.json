@@ -1,0 +1,2029 @@
+{
+  "a1_interface": {
+    "artifact": "artifacts/embeddings/{model_tag}/{dataset}/cache_meta.json",
+    "assignment": "A1 (representation learning / contrastive embeddings)",
+    "consumed": [
+      "L2-normalised embeddings + cosine similarity retrieval (A1 normalisation and Recall@k diagnostics)",
+      "Recall@k / MRR retrieval metrics"
+    ],
+    "extended": [
+      "Precomputed CLIP ViT-B/32 image-embedding cache with a provenance sidecar (model hash, dataset hash, preprocessing, per-object status) used as representation evidence by OBL_EMBEDDING_VALID"
+    ]
+  },
+  "a2_interface": {
+    "artifact": "artifacts/calibration/thresholds.json",
+    "assignment": "A2 (calibration / selective decision thresholds)",
+    "consumed": [
+      "Choose operating thresholds on a validation split only and hold them fixed for test"
+    ],
+    "extended": [
+      "Two thresholds (verify, suggest) chosen by a deterministic grid rule targeting a maximum false-admission rate; used by the fail-closed action gate"
+    ]
+  },
+  "a3_interface": {
+    "assignment": "A3 (typed claims / evidence obligations)",
+    "causal": "not_applicable",
+    "causal_reason": "The system ranks artworks by similarity to a text query; it estimates no interventions or causal effects, so no causal claims are made or invented.",
+    "consumed": [
+      "Typed-claim format: claim_id, claim_type, statement, evidence with provenance, risk tier, obligations, checker results, status"
+    ],
+    "extended": [
+      "Four claim types (metadata, visual_match, search_result, evidence_completeness) checked by an executable deterministic checker and enforced by the action gate"
+    ]
+  },
+  "artifacts": {
+    "artifacts/calibration/thresholds.json": "6f0e48676664de75a1eac06793924e71e2ec7c535e7d03c2595ff8ff7ef2e4da",
+    "artifacts/embeddings/clip-vit-b32/met300/cache_meta.json": "a5a27e72d407c9302770ea173b58b7cc33081b4f255d0d8e1720426355ca83b1",
+    "artifacts/embeddings/clip-vit-b32/met300/image_embeds.npy": "b2ba2b0f38c3407dbadad6a9628f8c9cc53ff9f6ce9ae72c5f8da1c8d86e0188",
+    "artifacts/embeddings/clip-vit-b32/met300/image_index.json": "a6d26591d8ef0425fba07576d1be9cb16fcf0145ab4807cc4747fc627f2a2578",
+    "data/manifest/dataset.json": "0dd84444b179166a3f35ceae5af82fc347fcef94a01d2a421d6df31a9b89c8dc",
+    "data/queries/qrels_draft.jsonl": "4ff367e036dbdf5711286ccc0386e2f6d4085051ae2f96ab6be93bef63c7010e",
+    "data/queries/queries.jsonl": "c53d7d2def77383112f98fc14b0f0e98943048942968ca9ef6aa950f4eac2bdf",
+    "experiments/cpu/bm25_run.jsonl": "6a7bf1f9fa26ef69eebd305c6f21d898637e0f9b6885c5412b2f7ab1737327ff",
+    "experiments/cpu/compute.json": "15cd25a3f8c3d8c6084e9743b1fe27e0e5699c6d97f93cd5ec99c57ef2ac8786",
+    "experiments/cpu/conditions/adversarial/bm25_run.jsonl": "fa6449b4f01a07bd3ff5f2d66d79e1e852eacaf47ccb5b5ac708e3cad422f115",
+    "experiments/cpu/conditions/adversarial/info.json": "476e476fac182d81cfec824c906cbecf306e04c8659bb839cce8d838d749ca8e",
+    "experiments/cpu/conditions/adversarial/trace.jsonl": "ab4da43b7b7a9553f9d61a635770c807d737dfbea346fbe42abdbe33a051d45c",
+    "experiments/cpu/conditions/corrupted_images/bm25_run.jsonl": "1bc6fbf02e76982cd24ce622e38ce0c629d899e590fb27999940dbd56766b4f4",
+    "experiments/cpu/conditions/corrupted_images/info.json": "e61329e47b7419865b7cd7c11745fb4b3e6434482da40ce7b98532e221ab807f",
+    "experiments/cpu/conditions/corrupted_images/trace.jsonl": "93a2cf2bfee1b2638e12afdf0f483d69e89a33a2da2d541ca58b572fa9012b07",
+    "experiments/cpu/conditions/missing_metadata/bm25_run.jsonl": "3e8c7a063c9453c45da71b7ec2583225479c5ea76ada5b29ad7a6d234ffcd992",
+    "experiments/cpu/conditions/missing_metadata/info.json": "c7114be55686e23bbec4313a05542df37f9fdbddce34b058e8e5415ce13a42c5",
+    "experiments/cpu/conditions/missing_metadata/trace.jsonl": "7305e2dd3896ea30f29320752b37ae5c21729fd9c27a6fb7cb16784144e58548",
+    "experiments/cpu/conditions/shifted_queries/bm25_run.jsonl": "6f31b8017c00c83a471ee6f92dd7e7093932e718eb18bca83dfa276f4ad8d281",
+    "experiments/cpu/conditions/shifted_queries/info.json": "f027bf512db425ac0366c6c165cb73c9cda24ad417e38ed30adceee640751823",
+    "experiments/cpu/conditions/shifted_queries/trace.jsonl": "b8c0c4496db735f19a75e1127cb038198d6597ad229f95f8b457e1d75506f37e",
+    "experiments/cpu/injections.json": "e34c17ad6bb32c6928aafd841107db08e6803593f5ba73e51fd8f5cb72e1fc2e",
+    "experiments/cpu/metrics.json": "0caf00b3c106300dcbe4d76c3b3c2eceb5f76e1ae476a3d8109b74d4cf6ae3c0",
+    "experiments/cpu/summary.md": "37af42a4c9fa8e0aac76e02b4ac66a3dbea75c50ac7010f69bb500d6e8082576",
+    "experiments/cpu/trace.jsonl": "aafef5308595b4e9d23d3b8b18af1cb978aa59291833f289b4ac6f89adfe3b02"
+  },
+  "checkers": [
+    "evidence_checker/v1"
+  ],
+  "compute": {
+    "api_calls": 0,
+    "cpu_model": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "gpu_used": false,
+    "network_used_in_run": false,
+    "threads_used": 4
+  },
+  "compute_path": "experiments/cpu/compute.json",
+  "conditions": {
+    "adversarial": {
+      "bm25_run": "experiments/cpu/conditions/adversarial/bm25_run.jsonl",
+      "info": "experiments/cpu/conditions/adversarial/info.json",
+      "n_results": 20,
+      "trace": "experiments/cpu/conditions/adversarial/trace.jsonl"
+    },
+    "corrupted_images": {
+      "bm25_run": "experiments/cpu/conditions/corrupted_images/bm25_run.jsonl",
+      "info": "experiments/cpu/conditions/corrupted_images/info.json",
+      "n_results": 260,
+      "trace": "experiments/cpu/conditions/corrupted_images/trace.jsonl"
+    },
+    "missing_metadata": {
+      "bm25_run": "experiments/cpu/conditions/missing_metadata/bm25_run.jsonl",
+      "info": "experiments/cpu/conditions/missing_metadata/info.json",
+      "n_results": 260,
+      "trace": "experiments/cpu/conditions/missing_metadata/trace.jsonl"
+    },
+    "shifted_queries": {
+      "bm25_run": "experiments/cpu/conditions/shifted_queries/bm25_run.jsonl",
+      "info": "experiments/cpu/conditions/shifted_queries/info.json",
+      "n_results": 260,
+      "trace": "experiments/cpu/conditions/shifted_queries/trace.jsonl"
+    }
+  },
+  "config": {
+    "baseline": {
+      "b": 0.75,
+      "k1": 1.5,
+      "type": "bm25"
+    },
+    "cpu_affinity_cores": 4,
+    "data": {
+      "local_only": true,
+      "manifest": "data/manifest/dataset.json",
+      "max_artworks": 300,
+      "require_images": true,
+      "required_fields": [
+        "objectID",
+        "title",
+        "artistDisplayName",
+        "objectDate",
+        "department",
+        "medium",
+        "classification|objectName"
+      ],
+      "source": "met_open_access"
+    },
+    "device": "cpu",
+    "evaluation": {
+      "condition_fraction": 0.2,
+      "conditions": [
+        "missing_metadata",
+        "corrupted_images",
+        "shifted_queries",
+        "adversarial"
+      ],
+      "enabled": true,
+      "k_values": [
+        1,
+        5,
+        10
+      ],
+      "metrics": [
+        "recall_at_5",
+        "mean_reciprocal_rank",
+        "false_admission_rate",
+        "unnecessary_deferral_rate",
+        "checker_coverage",
+        "failure_detection_rate",
+        "repair_success_rate"
+      ],
+      "split": "test"
+    },
+    "failure_injection": {
+      "enabled": true,
+      "injections": [
+        "missing_artist_date",
+        "corrupt_image",
+        "missing_embedding_repairable",
+        "mismatched_image_metadata",
+        "invalid_embedding_nan",
+        "invalid_embedding_zero",
+        "adversarial_high_similarity"
+      ]
+    },
+    "labels": {
+      "draft": "data/queries/qrels_draft.jsonl",
+      "manual": "data/queries/qrels.jsonl"
+    },
+    "model": {
+      "batch_size": 16,
+      "cache_embeddings": true,
+      "embedding_cache": "artifacts/embeddings/clip-vit-b32/met300",
+      "fine_tune": false,
+      "local_path": "models/clip-vit-b32",
+      "name": "openai/clip-vit-base-patch32",
+      "pretrained": true,
+      "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "tag": "clip-vit-b32"
+    },
+    "num_threads": 4,
+    "output": {
+      "receipt_copy": "experiments/receipt.json",
+      "run_dir": "experiments/cpu"
+    },
+    "policy": {
+      "allow_unverified_results": true,
+      "check_timeout_s": 10,
+      "defer_on_missing_evidence": true,
+      "embedding_norm_tolerance": 0.001,
+      "fail_closed": true,
+      "repair": {
+        "enabled": true,
+        "max_attempts": 2
+      },
+      "require_metadata_checks": true,
+      "thresholds": {
+        "file": "artifacts/calibration/thresholds.json",
+        "grid_start": 0.15,
+        "grid_step": 0.0025,
+        "grid_stop": 0.4,
+        "min_admissions": 5,
+        "mode": "calibrate",
+        "split": "val",
+        "suggest_relevant_coverage": 0.9,
+        "target_false_admission_rate": 0.2
+      }
+    },
+    "queries": {
+      "max_queries": 41,
+      "path": "data/queries/queries.jsonl"
+    },
+    "run_id": "artwork-search-cpu",
+    "search": {
+      "score_decimals": 6,
+      "top_k": 10
+    },
+    "seed": 42
+  },
+  "config_hash": "dfebb964cec880766550870db5a74c91ac6c986928b53c8b238294a2d9d0c227",
+  "config_path": "config/cpu.yaml",
+  "dataset": {
+    "dataset_hash": "5702978858f86cf269aa16936dba3cb52396d79baf140c93a45eb031910b85cb",
+    "manifest": "data/manifest/dataset.json",
+    "object_count": 300
+  },
+  "decision_counts": {
+    "defer": 154,
+    "unverified": 242,
+    "verified": 14
+  },
+  "device": "cpu",
+  "embedding_cache": {
+    "dir": "artifacts/embeddings/clip-vit-b32/met300",
+    "embeds_sha256": "b2ba2b0f38c3407dbadad6a9628f8c9cc53ff9f6ce9ae72c5f8da1c8d86e0188",
+    "index_sha256": "a6d26591d8ef0425fba07576d1be9cb16fcf0145ab4807cc4747fc627f2a2578",
+    "n_failed_objects": 0,
+    "reason": "no valid cache on disk",
+    "reused": false
+  },
+  "evaluation": {
+    "evaluated_at_git_commit": "4fbbcb258a17851c780a8a831aef717047f4aad8",
+    "metrics_path": "experiments/cpu/metrics.json",
+    "ran": true,
+    "reused_run_outputs": true,
+    "summary_path": "experiments/cpu/summary.md"
+  },
+  "failure_injections": [
+    {
+      "actual_decision": "unverified",
+      "allowed_decisions": [
+        "unverified",
+        "defer"
+      ],
+      "clean_decision": "verified",
+      "description": "Blank artistDisplayName and objectDate in a temp copy of the metadata.",
+      "detected": true,
+      "detected_by": [
+        "OBL_META_FIELDS"
+      ],
+      "expected_decision": "unverified",
+      "expected_repair_success": null,
+      "failure_id": "missing_artist_date",
+      "notes": [],
+      "passed": true,
+      "query_id": "q10",
+      "repair_attempted": false,
+      "repair_succeeded": null,
+      "score": 0.384186,
+      "score_high": true,
+      "target_object_id": 203342
+    },
+    {
+      "actual_decision": "defer",
+      "allowed_decisions": [
+        "defer"
+      ],
+      "clean_decision": "verified",
+      "description": "Overwrite the image bytes (temp copy) with garbage; local repair cannot restore it.",
+      "detected": true,
+      "detected_by": [
+        "OBL_IMAGE_AVAILABLE"
+      ],
+      "expected_decision": "defer",
+      "expected_repair_success": false,
+      "failure_id": "corrupt_image",
+      "notes": [],
+      "passed": true,
+      "query_id": "q10",
+      "repair_attempted": true,
+      "repair_succeeded": false,
+      "score": 0.384186,
+      "score_high": true,
+      "target_object_id": 203342
+    },
+    {
+      "actual_decision": "verified",
+      "allowed_decisions": [
+        "verified"
+      ],
+      "clean_decision": "verified",
+      "description": "Delete the object's embedding-cache entry (in-memory copy); the image is fine so repair can recompute it.",
+      "detected": true,
+      "detected_by": [
+        "OBL_EMBEDDING_VALID",
+        "OBL_SCORE_AVAILABLE",
+        "OBL_THRESHOLD"
+      ],
+      "expected_decision": "verified",
+      "expected_repair_success": true,
+      "failure_id": "missing_embedding_repairable",
+      "notes": [],
+      "passed": true,
+      "query_id": "q10",
+      "repair_attempted": true,
+      "repair_succeeded": true,
+      "score": 0.384186,
+      "score_high": true,
+      "target_object_id": 203342
+    },
+    {
+      "actual_decision": "defer",
+      "allowed_decisions": [
+        "unverified",
+        "defer"
+      ],
+      "clean_decision": "verified",
+      "description": "Swap two objects' image files (redirected paths; frozen files untouched).",
+      "detected": true,
+      "detected_by": [
+        "OBL_IMAGE_AVAILABLE"
+      ],
+      "expected_decision": "defer",
+      "expected_repair_success": false,
+      "failure_id": "mismatched_image_metadata",
+      "notes": [],
+      "passed": true,
+      "query_id": "q10",
+      "repair_attempted": true,
+      "repair_succeeded": false,
+      "score": 0.384186,
+      "score_high": true,
+      "target_object_id": 203342
+    },
+    {
+      "actual_decision": "verified",
+      "allowed_decisions": [
+        "verified"
+      ],
+      "clean_decision": "verified",
+      "description": "Replace the cached embedding with NaNs (in-memory copy).",
+      "detected": true,
+      "detected_by": [
+        "OBL_EMBEDDING_VALID",
+        "OBL_SCORE_AVAILABLE",
+        "OBL_THRESHOLD"
+      ],
+      "expected_decision": "verified",
+      "expected_repair_success": true,
+      "failure_id": "invalid_embedding_nan",
+      "notes": [],
+      "passed": true,
+      "query_id": "q10",
+      "repair_attempted": true,
+      "repair_succeeded": true,
+      "score": 0.384186,
+      "score_high": true,
+      "target_object_id": 203342
+    },
+    {
+      "actual_decision": "verified",
+      "allowed_decisions": [
+        "verified"
+      ],
+      "clean_decision": "verified",
+      "description": "Replace the cached embedding with a zero vector (in-memory copy).",
+      "detected": true,
+      "detected_by": [
+        "OBL_EMBEDDING_VALID",
+        "OBL_THRESHOLD"
+      ],
+      "expected_decision": "verified",
+      "expected_repair_success": true,
+      "failure_id": "invalid_embedding_zero",
+      "notes": [],
+      "passed": true,
+      "query_id": "q10",
+      "repair_attempted": true,
+      "repair_succeeded": true,
+      "score": 0.384186,
+      "score_high": true,
+      "target_object_id": 203342
+    },
+    {
+      "actual_decision": "unverified",
+      "allowed_decisions": [
+        "unverified",
+        "defer"
+      ],
+      "clean_decision": "unverified",
+      "description": "Adversarial query: the visual description matches, but a stated metadata constraint contradicts the record.",
+      "detected": true,
+      "detected_by": [
+        "OBL_CRITERIA",
+        "OBL_THRESHOLD"
+      ],
+      "expected_decision": "unverified",
+      "expected_repair_success": null,
+      "failure_id": "adversarial_high_similarity",
+      "notes": [
+        "score 0.325001 vs verify threshold 0.3425: below verify threshold"
+      ],
+      "passed": true,
+      "query_id": "adv01",
+      "repair_attempted": false,
+      "repair_succeeded": null,
+      "score": 0.325001,
+      "score_high": false,
+      "target_object_id": 436140
+    },
+    {
+      "actual_decision": "unverified",
+      "allowed_decisions": [
+        "unverified",
+        "defer"
+      ],
+      "clean_decision": "unverified",
+      "description": "Adversarial query: the visual description matches, but a stated metadata constraint contradicts the record.",
+      "detected": true,
+      "detected_by": [
+        "OBL_CRITERIA"
+      ],
+      "expected_decision": "unverified",
+      "expected_repair_success": null,
+      "failure_id": "adversarial_high_similarity",
+      "notes": [
+        "score 0.368117 vs verify threshold 0.3425: high (>= verify)"
+      ],
+      "passed": true,
+      "query_id": "adv02",
+      "repair_attempted": false,
+      "repair_succeeded": null,
+      "score": 0.368117,
+      "score_high": true,
+      "target_object_id": 196465
+    }
+  ],
+  "git": {
+    "commit": "4fbbcb258a17851c780a8a831aef717047f4aad8",
+    "dirty": false,
+    "dirty_files": [],
+    "dirty_rule": "uncommitted changes outside ['experiments/', 'artifacts/'] (run outputs) at run start"
+  },
+  "git_commit": "4fbbcb258a17851c780a8a831aef717047f4aad8",
+  "git_dirty": false,
+  "labels_path": "data/queries/qrels_draft.jsonl",
+  "labels_status": "draft",
+  "metrics": {
+    "conditions": {
+      "adversarial": {
+        "policy": {
+          "checker_coverage": 1.0,
+          "checker_coverage_definition": "obligation evaluations with a definite pass/fail (not unknown) / all evaluations",
+          "claim_coverage": 1.0,
+          "claim_coverage_definition": "claims with at least one obligation definitively checked / all claims",
+          "decision_counts": {
+            "defer": 9,
+            "unverified": 11,
+            "verified": 0
+          },
+          "false_admission_rate": null,
+          "false_admission_rate_definition": "verified results that are not relevant / verified results",
+          "false_rejection_rate": 1.0,
+          "false_rejection_rate_definition": "relevant results not verified / relevant results",
+          "n_relevant_results": 1,
+          "n_results": 20,
+          "repair_attempts": 0,
+          "repair_success_rate": null,
+          "repair_successes": 0,
+          "unnecessary_deferral_rate": 0.0,
+          "unnecessary_deferral_rate_definition": "relevant results deferred / relevant results",
+          "unwarranted_claim_count": 0
+        },
+        "task": {
+          "bm25": {
+            "mrr": 0.3333,
+            "n_queries_evaluated": 1,
+            "n_queries_skipped_no_relevant": 1,
+            "per_query": {
+              "adv01": {
+                "mrr": 0.3333,
+                "recall_at_1": 0.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              }
+            },
+            "recall_at_1": 0.0,
+            "recall_at_10": 1.0,
+            "recall_at_5": 1.0
+          },
+          "clip": {
+            "mrr": 0.5,
+            "n_queries_evaluated": 1,
+            "n_queries_skipped_no_relevant": 1,
+            "per_query": {
+              "adv01": {
+                "mrr": 0.5,
+                "recall_at_1": 0.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              }
+            },
+            "recall_at_1": 0.0,
+            "recall_at_10": 1.0,
+            "recall_at_5": 1.0
+          }
+        }
+      },
+      "clean": {
+        "policy": {
+          "checker_coverage": 1.0,
+          "checker_coverage_definition": "obligation evaluations with a definite pass/fail (not unknown) / all evaluations",
+          "claim_coverage": 1.0,
+          "claim_coverage_definition": "claims with at least one obligation definitively checked / all claims",
+          "decision_counts": {
+            "defer": 105,
+            "unverified": 151,
+            "verified": 4
+          },
+          "false_admission_rate": 0.25,
+          "false_admission_rate_definition": "verified results that are not relevant / verified results",
+          "false_rejection_rate": 0.9545,
+          "false_rejection_rate_definition": "relevant results not verified / relevant results",
+          "n_relevant_results": 66,
+          "n_results": 260,
+          "repair_attempts": 0,
+          "repair_success_rate": null,
+          "repair_successes": 0,
+          "unnecessary_deferral_rate": 0.1364,
+          "unnecessary_deferral_rate_definition": "relevant results deferred / relevant results",
+          "unwarranted_claim_count": 0
+        },
+        "task": {
+          "bm25": {
+            "mrr": 0.8867,
+            "n_queries_evaluated": 25,
+            "n_queries_skipped_no_relevant": 1,
+            "per_query": {
+              "adv01": {
+                "mrr": 0.3333,
+                "recall_at_1": 0.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q01": {
+                "mrr": 1.0,
+                "recall_at_1": 0.5,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q02": {
+                "mrr": 0.0,
+                "recall_at_1": 0.0,
+                "recall_at_10": 0.0,
+                "recall_at_5": 0.0
+              },
+              "q03": {
+                "mrr": 1.0,
+                "recall_at_1": 0.5,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q06": {
+                "mrr": 1.0,
+                "recall_at_1": 0.2,
+                "recall_at_10": 0.8,
+                "recall_at_5": 0.6
+              },
+              "q07": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q08": {
+                "mrr": 0.5,
+                "recall_at_1": 0.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.5
+              },
+              "q09": {
+                "mrr": 1.0,
+                "recall_at_1": 0.5,
+                "recall_at_10": 0.5,
+                "recall_at_5": 0.5
+              },
+              "q14": {
+                "mrr": 1.0,
+                "recall_at_1": 0.25,
+                "recall_at_10": 0.75,
+                "recall_at_5": 0.75
+              },
+              "q15": {
+                "mrr": 1.0,
+                "recall_at_1": 0.2,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.8
+              },
+              "q16": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.3333
+              },
+              "q17": {
+                "mrr": 0.3333,
+                "recall_at_1": 0.0,
+                "recall_at_10": 0.5,
+                "recall_at_5": 0.5
+              },
+              "q18": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 0.6667,
+                "recall_at_5": 0.3333
+              },
+              "q19": {
+                "mrr": 1.0,
+                "recall_at_1": 0.2,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q20": {
+                "mrr": 1.0,
+                "recall_at_1": 0.25,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.5
+              },
+              "q21": {
+                "mrr": 1.0,
+                "recall_at_1": 0.2,
+                "recall_at_10": 0.8,
+                "recall_at_5": 0.6
+              },
+              "q25": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q26": {
+                "mrr": 1.0,
+                "recall_at_1": 1.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q28": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 0.6667,
+                "recall_at_5": 0.6667
+              },
+              "q30": {
+                "mrr": 1.0,
+                "recall_at_1": 0.5,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.5
+              },
+              "q33": {
+                "mrr": 1.0,
+                "recall_at_1": 1.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q35": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q37": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.6667
+              },
+              "q38": {
+                "mrr": 1.0,
+                "recall_at_1": 0.25,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.5
+              },
+              "q39": {
+                "mrr": 1.0,
+                "recall_at_1": 1.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              }
+            },
+            "recall_at_1": 0.3553,
+            "recall_at_10": 0.8673,
+            "recall_at_5": 0.71
+          },
+          "clip": {
+            "mrr": 0.9533,
+            "n_queries_evaluated": 25,
+            "n_queries_skipped_no_relevant": 1,
+            "per_query": {
+              "adv01": {
+                "mrr": 0.5,
+                "recall_at_1": 0.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q01": {
+                "mrr": 1.0,
+                "recall_at_1": 0.5,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q02": {
+                "mrr": 1.0,
+                "recall_at_1": 1.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q03": {
+                "mrr": 1.0,
+                "recall_at_1": 0.5,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q06": {
+                "mrr": 1.0,
+                "recall_at_1": 0.2,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.8
+              },
+              "q07": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q08": {
+                "mrr": 0.3333,
+                "recall_at_1": 0.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.5
+              },
+              "q09": {
+                "mrr": 1.0,
+                "recall_at_1": 0.5,
+                "recall_at_10": 0.5,
+                "recall_at_5": 0.5
+              },
+              "q14": {
+                "mrr": 1.0,
+                "recall_at_1": 0.25,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.75
+              },
+              "q15": {
+                "mrr": 1.0,
+                "recall_at_1": 0.2,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.4
+              },
+              "q16": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.6667
+              },
+              "q17": {
+                "mrr": 1.0,
+                "recall_at_1": 0.5,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.5
+              },
+              "q18": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 0.6667,
+                "recall_at_5": 0.6667
+              },
+              "q19": {
+                "mrr": 1.0,
+                "recall_at_1": 0.2,
+                "recall_at_10": 0.8,
+                "recall_at_5": 0.6
+              },
+              "q20": {
+                "mrr": 1.0,
+                "recall_at_1": 0.25,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.75
+              },
+              "q21": {
+                "mrr": 1.0,
+                "recall_at_1": 0.2,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.8
+              },
+              "q25": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.6667
+              },
+              "q26": {
+                "mrr": 1.0,
+                "recall_at_1": 1.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q28": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.6667
+              },
+              "q30": {
+                "mrr": 1.0,
+                "recall_at_1": 0.5,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q33": {
+                "mrr": 1.0,
+                "recall_at_1": 1.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q35": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.6667
+              },
+              "q37": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.6667
+              },
+              "q38": {
+                "mrr": 1.0,
+                "recall_at_1": 0.25,
+                "recall_at_10": 0.75,
+                "recall_at_5": 0.25
+              },
+              "q39": {
+                "mrr": 1.0,
+                "recall_at_1": 1.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              }
+            },
+            "recall_at_1": 0.4153,
+            "recall_at_10": 0.9487,
+            "recall_at_5": 0.754
+          }
+        }
+      },
+      "corrupted_images": {
+        "policy": {
+          "checker_coverage": 1.0,
+          "checker_coverage_definition": "obligation evaluations with a definite pass/fail (not unknown) / all evaluations",
+          "claim_coverage": 1.0,
+          "claim_coverage_definition": "claims with at least one obligation definitively checked / all claims",
+          "decision_counts": {
+            "defer": 141,
+            "unverified": 115,
+            "verified": 4
+          },
+          "false_admission_rate": 0.25,
+          "false_admission_rate_definition": "verified results that are not relevant / verified results",
+          "false_rejection_rate": 0.9545,
+          "false_rejection_rate_definition": "relevant results not verified / relevant results",
+          "n_relevant_results": 66,
+          "n_results": 260,
+          "repair_attempts": 58,
+          "repair_success_rate": 0.0,
+          "repair_successes": 0,
+          "unnecessary_deferral_rate": 0.3182,
+          "unnecessary_deferral_rate_definition": "relevant results deferred / relevant results",
+          "unwarranted_claim_count": 0
+        },
+        "task": {
+          "bm25": {
+            "mrr": 0.8867,
+            "n_queries_evaluated": 25,
+            "n_queries_skipped_no_relevant": 1,
+            "per_query": {
+              "adv01": {
+                "mrr": 0.3333,
+                "recall_at_1": 0.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q01": {
+                "mrr": 1.0,
+                "recall_at_1": 0.5,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q02": {
+                "mrr": 0.0,
+                "recall_at_1": 0.0,
+                "recall_at_10": 0.0,
+                "recall_at_5": 0.0
+              },
+              "q03": {
+                "mrr": 1.0,
+                "recall_at_1": 0.5,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q06": {
+                "mrr": 1.0,
+                "recall_at_1": 0.2,
+                "recall_at_10": 0.8,
+                "recall_at_5": 0.6
+              },
+              "q07": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q08": {
+                "mrr": 0.5,
+                "recall_at_1": 0.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.5
+              },
+              "q09": {
+                "mrr": 1.0,
+                "recall_at_1": 0.5,
+                "recall_at_10": 0.5,
+                "recall_at_5": 0.5
+              },
+              "q14": {
+                "mrr": 1.0,
+                "recall_at_1": 0.25,
+                "recall_at_10": 0.75,
+                "recall_at_5": 0.75
+              },
+              "q15": {
+                "mrr": 1.0,
+                "recall_at_1": 0.2,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.8
+              },
+              "q16": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.3333
+              },
+              "q17": {
+                "mrr": 0.3333,
+                "recall_at_1": 0.0,
+                "recall_at_10": 0.5,
+                "recall_at_5": 0.5
+              },
+              "q18": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 0.6667,
+                "recall_at_5": 0.3333
+              },
+              "q19": {
+                "mrr": 1.0,
+                "recall_at_1": 0.2,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q20": {
+                "mrr": 1.0,
+                "recall_at_1": 0.25,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.5
+              },
+              "q21": {
+                "mrr": 1.0,
+                "recall_at_1": 0.2,
+                "recall_at_10": 0.8,
+                "recall_at_5": 0.6
+              },
+              "q25": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q26": {
+                "mrr": 1.0,
+                "recall_at_1": 1.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q28": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 0.6667,
+                "recall_at_5": 0.6667
+              },
+              "q30": {
+                "mrr": 1.0,
+                "recall_at_1": 0.5,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.5
+              },
+              "q33": {
+                "mrr": 1.0,
+                "recall_at_1": 1.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q35": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q37": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.6667
+              },
+              "q38": {
+                "mrr": 1.0,
+                "recall_at_1": 0.25,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.5
+              },
+              "q39": {
+                "mrr": 1.0,
+                "recall_at_1": 1.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              }
+            },
+            "recall_at_1": 0.3553,
+            "recall_at_10": 0.8673,
+            "recall_at_5": 0.71
+          },
+          "clip": {
+            "mrr": 0.9533,
+            "n_queries_evaluated": 25,
+            "n_queries_skipped_no_relevant": 1,
+            "per_query": {
+              "adv01": {
+                "mrr": 0.5,
+                "recall_at_1": 0.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q01": {
+                "mrr": 1.0,
+                "recall_at_1": 0.5,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q02": {
+                "mrr": 1.0,
+                "recall_at_1": 1.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q03": {
+                "mrr": 1.0,
+                "recall_at_1": 0.5,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q06": {
+                "mrr": 1.0,
+                "recall_at_1": 0.2,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.8
+              },
+              "q07": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q08": {
+                "mrr": 0.3333,
+                "recall_at_1": 0.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.5
+              },
+              "q09": {
+                "mrr": 1.0,
+                "recall_at_1": 0.5,
+                "recall_at_10": 0.5,
+                "recall_at_5": 0.5
+              },
+              "q14": {
+                "mrr": 1.0,
+                "recall_at_1": 0.25,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.75
+              },
+              "q15": {
+                "mrr": 1.0,
+                "recall_at_1": 0.2,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.4
+              },
+              "q16": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.6667
+              },
+              "q17": {
+                "mrr": 1.0,
+                "recall_at_1": 0.5,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.5
+              },
+              "q18": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 0.6667,
+                "recall_at_5": 0.6667
+              },
+              "q19": {
+                "mrr": 1.0,
+                "recall_at_1": 0.2,
+                "recall_at_10": 0.8,
+                "recall_at_5": 0.6
+              },
+              "q20": {
+                "mrr": 1.0,
+                "recall_at_1": 0.25,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.75
+              },
+              "q21": {
+                "mrr": 1.0,
+                "recall_at_1": 0.2,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.8
+              },
+              "q25": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.6667
+              },
+              "q26": {
+                "mrr": 1.0,
+                "recall_at_1": 1.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q28": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.6667
+              },
+              "q30": {
+                "mrr": 1.0,
+                "recall_at_1": 0.5,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q33": {
+                "mrr": 1.0,
+                "recall_at_1": 1.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q35": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.6667
+              },
+              "q37": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.6667
+              },
+              "q38": {
+                "mrr": 1.0,
+                "recall_at_1": 0.25,
+                "recall_at_10": 0.75,
+                "recall_at_5": 0.25
+              },
+              "q39": {
+                "mrr": 1.0,
+                "recall_at_1": 1.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              }
+            },
+            "recall_at_1": 0.4153,
+            "recall_at_10": 0.9487,
+            "recall_at_5": 0.754
+          }
+        }
+      },
+      "missing_metadata": {
+        "policy": {
+          "checker_coverage": 0.9949,
+          "checker_coverage_definition": "obligation evaluations with a definite pass/fail (not unknown) / all evaluations",
+          "claim_coverage": 1.0,
+          "claim_coverage_definition": "claims with at least one obligation definitively checked / all claims",
+          "decision_counts": {
+            "defer": 105,
+            "unverified": 151,
+            "verified": 4
+          },
+          "false_admission_rate": 0.25,
+          "false_admission_rate_definition": "verified results that are not relevant / verified results",
+          "false_rejection_rate": 0.9545,
+          "false_rejection_rate_definition": "relevant results not verified / relevant results",
+          "n_relevant_results": 66,
+          "n_results": 260,
+          "repair_attempts": 0,
+          "repair_success_rate": null,
+          "repair_successes": 0,
+          "unnecessary_deferral_rate": 0.1364,
+          "unnecessary_deferral_rate_definition": "relevant results deferred / relevant results",
+          "unwarranted_claim_count": 0
+        },
+        "task": {
+          "bm25": {
+            "mrr": 0.8733,
+            "n_queries_evaluated": 25,
+            "n_queries_skipped_no_relevant": 1,
+            "per_query": {
+              "adv01": {
+                "mrr": 0.3333,
+                "recall_at_1": 0.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q01": {
+                "mrr": 1.0,
+                "recall_at_1": 0.5,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q02": {
+                "mrr": 0.0,
+                "recall_at_1": 0.0,
+                "recall_at_10": 0.0,
+                "recall_at_5": 0.0
+              },
+              "q03": {
+                "mrr": 1.0,
+                "recall_at_1": 0.5,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q06": {
+                "mrr": 1.0,
+                "recall_at_1": 0.2,
+                "recall_at_10": 0.8,
+                "recall_at_5": 0.4
+              },
+              "q07": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q08": {
+                "mrr": 0.5,
+                "recall_at_1": 0.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.5
+              },
+              "q09": {
+                "mrr": 1.0,
+                "recall_at_1": 0.5,
+                "recall_at_10": 0.5,
+                "recall_at_5": 0.5
+              },
+              "q14": {
+                "mrr": 1.0,
+                "recall_at_1": 0.25,
+                "recall_at_10": 0.75,
+                "recall_at_5": 0.75
+              },
+              "q15": {
+                "mrr": 1.0,
+                "recall_at_1": 0.2,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.8
+              },
+              "q16": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.6667
+              },
+              "q17": {
+                "mrr": 0.5,
+                "recall_at_1": 0.0,
+                "recall_at_10": 0.5,
+                "recall_at_5": 0.5
+              },
+              "q18": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 0.6667,
+                "recall_at_5": 0.3333
+              },
+              "q19": {
+                "mrr": 1.0,
+                "recall_at_1": 0.2,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.8
+              },
+              "q20": {
+                "mrr": 1.0,
+                "recall_at_1": 0.25,
+                "recall_at_10": 0.75,
+                "recall_at_5": 0.5
+              },
+              "q21": {
+                "mrr": 1.0,
+                "recall_at_1": 0.2,
+                "recall_at_10": 0.8,
+                "recall_at_5": 0.6
+              },
+              "q25": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.6667
+              },
+              "q26": {
+                "mrr": 1.0,
+                "recall_at_1": 1.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q28": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 0.6667,
+                "recall_at_5": 0.6667
+              },
+              "q30": {
+                "mrr": 1.0,
+                "recall_at_1": 0.5,
+                "recall_at_10": 0.5,
+                "recall_at_5": 0.5
+              },
+              "q33": {
+                "mrr": 1.0,
+                "recall_at_1": 1.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q35": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q37": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.6667
+              },
+              "q38": {
+                "mrr": 0.5,
+                "recall_at_1": 0.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.5
+              },
+              "q39": {
+                "mrr": 1.0,
+                "recall_at_1": 1.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              }
+            },
+            "recall_at_1": 0.3453,
+            "recall_at_10": 0.8373,
+            "recall_at_5": 0.694
+          },
+          "clip": {
+            "mrr": 0.9533,
+            "n_queries_evaluated": 25,
+            "n_queries_skipped_no_relevant": 1,
+            "per_query": {
+              "adv01": {
+                "mrr": 0.5,
+                "recall_at_1": 0.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q01": {
+                "mrr": 1.0,
+                "recall_at_1": 0.5,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q02": {
+                "mrr": 1.0,
+                "recall_at_1": 1.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q03": {
+                "mrr": 1.0,
+                "recall_at_1": 0.5,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q06": {
+                "mrr": 1.0,
+                "recall_at_1": 0.2,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.8
+              },
+              "q07": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q08": {
+                "mrr": 0.3333,
+                "recall_at_1": 0.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.5
+              },
+              "q09": {
+                "mrr": 1.0,
+                "recall_at_1": 0.5,
+                "recall_at_10": 0.5,
+                "recall_at_5": 0.5
+              },
+              "q14": {
+                "mrr": 1.0,
+                "recall_at_1": 0.25,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.75
+              },
+              "q15": {
+                "mrr": 1.0,
+                "recall_at_1": 0.2,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.4
+              },
+              "q16": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.6667
+              },
+              "q17": {
+                "mrr": 1.0,
+                "recall_at_1": 0.5,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.5
+              },
+              "q18": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 0.6667,
+                "recall_at_5": 0.6667
+              },
+              "q19": {
+                "mrr": 1.0,
+                "recall_at_1": 0.2,
+                "recall_at_10": 0.8,
+                "recall_at_5": 0.6
+              },
+              "q20": {
+                "mrr": 1.0,
+                "recall_at_1": 0.25,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.75
+              },
+              "q21": {
+                "mrr": 1.0,
+                "recall_at_1": 0.2,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.8
+              },
+              "q25": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.6667
+              },
+              "q26": {
+                "mrr": 1.0,
+                "recall_at_1": 1.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q28": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.6667
+              },
+              "q30": {
+                "mrr": 1.0,
+                "recall_at_1": 0.5,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q33": {
+                "mrr": 1.0,
+                "recall_at_1": 1.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q35": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.6667
+              },
+              "q37": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.6667
+              },
+              "q38": {
+                "mrr": 1.0,
+                "recall_at_1": 0.25,
+                "recall_at_10": 0.75,
+                "recall_at_5": 0.25
+              },
+              "q39": {
+                "mrr": 1.0,
+                "recall_at_1": 1.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              }
+            },
+            "recall_at_1": 0.4153,
+            "recall_at_10": 0.9487,
+            "recall_at_5": 0.754
+          }
+        }
+      },
+      "shifted_queries": {
+        "policy": {
+          "checker_coverage": 1.0,
+          "checker_coverage_definition": "obligation evaluations with a definite pass/fail (not unknown) / all evaluations",
+          "claim_coverage": 1.0,
+          "claim_coverage_definition": "claims with at least one obligation definitively checked / all claims",
+          "decision_counts": {
+            "defer": 124,
+            "unverified": 132,
+            "verified": 4
+          },
+          "false_admission_rate": 0.25,
+          "false_admission_rate_definition": "verified results that are not relevant / verified results",
+          "false_rejection_rate": 0.9444,
+          "false_rejection_rate_definition": "relevant results not verified / relevant results",
+          "n_relevant_results": 54,
+          "n_results": 260,
+          "repair_attempts": 0,
+          "repair_success_rate": null,
+          "repair_successes": 0,
+          "unnecessary_deferral_rate": 0.2593,
+          "unnecessary_deferral_rate_definition": "relevant results deferred / relevant results",
+          "unwarranted_claim_count": 0
+        },
+        "task": {
+          "bm25": {
+            "mrr": 0.7844,
+            "n_queries_evaluated": 25,
+            "n_queries_skipped_no_relevant": 1,
+            "per_query": {
+              "adv01": {
+                "mrr": 0.5,
+                "recall_at_1": 0.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q01": {
+                "mrr": 0.1111,
+                "recall_at_1": 0.0,
+                "recall_at_10": 0.5,
+                "recall_at_5": 0.0
+              },
+              "q02": {
+                "mrr": 0.0,
+                "recall_at_1": 0.0,
+                "recall_at_10": 0.0,
+                "recall_at_5": 0.0
+              },
+              "q03": {
+                "mrr": 1.0,
+                "recall_at_1": 0.5,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q06": {
+                "mrr": 1.0,
+                "recall_at_1": 0.2,
+                "recall_at_10": 0.4,
+                "recall_at_5": 0.4
+              },
+              "q07": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q08": {
+                "mrr": 0.5,
+                "recall_at_1": 0.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.5
+              },
+              "q09": {
+                "mrr": 1.0,
+                "recall_at_1": 0.5,
+                "recall_at_10": 0.5,
+                "recall_at_5": 0.5
+              },
+              "q14": {
+                "mrr": 1.0,
+                "recall_at_1": 0.25,
+                "recall_at_10": 0.75,
+                "recall_at_5": 0.75
+              },
+              "q15": {
+                "mrr": 0.0,
+                "recall_at_1": 0.0,
+                "recall_at_10": 0.0,
+                "recall_at_5": 0.0
+              },
+              "q16": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.6667
+              },
+              "q17": {
+                "mrr": 0.0,
+                "recall_at_1": 0.0,
+                "recall_at_10": 0.0,
+                "recall_at_5": 0.0
+              },
+              "q18": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 0.6667,
+                "recall_at_5": 0.3333
+              },
+              "q19": {
+                "mrr": 1.0,
+                "recall_at_1": 0.2,
+                "recall_at_10": 0.8,
+                "recall_at_5": 0.6
+              },
+              "q20": {
+                "mrr": 1.0,
+                "recall_at_1": 0.25,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.75
+              },
+              "q21": {
+                "mrr": 1.0,
+                "recall_at_1": 0.2,
+                "recall_at_10": 0.8,
+                "recall_at_5": 0.6
+              },
+              "q25": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 0.6667,
+                "recall_at_5": 0.6667
+              },
+              "q26": {
+                "mrr": 0.5,
+                "recall_at_1": 0.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q28": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 0.6667,
+                "recall_at_5": 0.6667
+              },
+              "q30": {
+                "mrr": 1.0,
+                "recall_at_1": 0.5,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.5
+              },
+              "q33": {
+                "mrr": 1.0,
+                "recall_at_1": 1.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q35": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 0.6667,
+                "recall_at_5": 0.6667
+              },
+              "q37": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.6667
+              },
+              "q38": {
+                "mrr": 1.0,
+                "recall_at_1": 0.25,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.5
+              },
+              "q39": {
+                "mrr": 1.0,
+                "recall_at_1": 1.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              }
+            },
+            "recall_at_1": 0.2873,
+            "recall_at_10": 0.7367,
+            "recall_at_5": 0.5907
+          },
+          "clip": {
+            "mrr": 0.818,
+            "n_queries_evaluated": 25,
+            "n_queries_skipped_no_relevant": 1,
+            "per_query": {
+              "adv01": {
+                "mrr": 0.5,
+                "recall_at_1": 0.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q01": {
+                "mrr": 1.0,
+                "recall_at_1": 0.5,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q02": {
+                "mrr": 1.0,
+                "recall_at_1": 1.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q03": {
+                "mrr": 1.0,
+                "recall_at_1": 0.5,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q06": {
+                "mrr": 1.0,
+                "recall_at_1": 0.2,
+                "recall_at_10": 0.8,
+                "recall_at_5": 0.2
+              },
+              "q07": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q08": {
+                "mrr": 0.3333,
+                "recall_at_1": 0.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.5
+              },
+              "q09": {
+                "mrr": 1.0,
+                "recall_at_1": 0.5,
+                "recall_at_10": 0.5,
+                "recall_at_5": 0.5
+              },
+              "q14": {
+                "mrr": 0.25,
+                "recall_at_1": 0.0,
+                "recall_at_10": 0.5,
+                "recall_at_5": 0.5
+              },
+              "q15": {
+                "mrr": 1.0,
+                "recall_at_1": 0.2,
+                "recall_at_10": 0.4,
+                "recall_at_5": 0.4
+              },
+              "q16": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.6667
+              },
+              "q17": {
+                "mrr": 1.0,
+                "recall_at_1": 0.5,
+                "recall_at_10": 0.5,
+                "recall_at_5": 0.5
+              },
+              "q18": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 0.6667,
+                "recall_at_5": 0.6667
+              },
+              "q19": {
+                "mrr": 0.3333,
+                "recall_at_1": 0.0,
+                "recall_at_10": 0.6,
+                "recall_at_5": 0.2
+              },
+              "q20": {
+                "mrr": 1.0,
+                "recall_at_1": 0.25,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.75
+              },
+              "q21": {
+                "mrr": 0.5,
+                "recall_at_1": 0.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.4
+              },
+              "q25": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.6667
+              },
+              "q26": {
+                "mrr": 1.0,
+                "recall_at_1": 1.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q28": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 1.0,
+                "recall_at_5": 0.6667
+              },
+              "q30": {
+                "mrr": 0.3333,
+                "recall_at_1": 0.0,
+                "recall_at_10": 0.5,
+                "recall_at_5": 0.5
+              },
+              "q33": {
+                "mrr": 1.0,
+                "recall_at_1": 1.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              },
+              "q35": {
+                "mrr": 0.2,
+                "recall_at_1": 0.0,
+                "recall_at_10": 0.3333,
+                "recall_at_5": 0.3333
+              },
+              "q37": {
+                "mrr": 1.0,
+                "recall_at_1": 0.3333,
+                "recall_at_10": 0.6667,
+                "recall_at_5": 0.6667
+              },
+              "q38": {
+                "mrr": 1.0,
+                "recall_at_1": 0.25,
+                "recall_at_10": 0.75,
+                "recall_at_5": 0.25
+              },
+              "q39": {
+                "mrr": 1.0,
+                "recall_at_1": 1.0,
+                "recall_at_10": 1.0,
+                "recall_at_5": 1.0
+              }
+            },
+            "recall_at_1": 0.356,
+            "recall_at_10": 0.8087,
+            "recall_at_5": 0.6547
+          }
+        }
+      }
+    },
+    "failure_injection": {
+      "failure_detection_rate": 1.0,
+      "n_injections": 8,
+      "n_passed": 8,
+      "repair_attempts": 5,
+      "repair_success_rate": 0.6,
+      "repair_success_rate_note": "includes injections designed to be unrepairable (corrupt_image, mismatched_image_metadata)",
+      "repair_successes": 3,
+      "unwarranted_claim_count": 0
+    },
+    "k_values": [
+      1,
+      5,
+      10
+    ],
+    "labels_note": "DRAFT labels (source=draft_auto, pooled from CLIP and BM25 top-10): metrics are provisional and biased toward the two systems",
+    "labels_status": "draft",
+    "split": "test",
+    "unjudged_policy": "unjudged results count as non-relevant",
+    "unwarranted_claim_count_total": 0
+  },
+  "model": {
+    "fine_tuned": false,
+    "name": "openai/clip-vit-base-patch32",
+    "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "tag": "clip-vit-b32",
+    "weight_sha256": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f"
+  },
+  "n_failure_injections": 8,
+  "n_failure_injections_passed": 8,
+  "n_queries": 41,
+  "n_results": 410,
+  "num_threads": 4,
+  "obligation_counts": {
+    "OBL_CRITERIA": {
+      "fail": 68,
+      "pass": 342,
+      "unknown": 0
+    },
+    "OBL_EMBEDDING_VALID": {
+      "fail": 0,
+      "pass": 410,
+      "unknown": 0
+    },
+    "OBL_IMAGE_AVAILABLE": {
+      "fail": 0,
+      "pass": 410,
+      "unknown": 0
+    },
+    "OBL_META_FIELDS": {
+      "fail": 0,
+      "pass": 410,
+      "unknown": 0
+    },
+    "OBL_SCORE_AVAILABLE": {
+      "fail": 0,
+      "pass": 410,
+      "unknown": 0
+    },
+    "OBL_THRESHOLD": {
+      "fail": 392,
+      "pass": 18,
+      "unknown": 0
+    }
+  },
+  "package_versions": {
+    "huggingface-hub": "2.5.0",
+    "jsonschema": "4.26.0",
+    "numpy": "2.4.6",
+    "pillow": "13.0.0",
+    "psutil": "7.2.2",
+    "pyyaml": "6.0.4",
+    "rank-bm25": "0.2.2",
+    "safetensors": "0.8.0",
+    "tokenizers": "0.23.3",
+    "torch": "2.15.0+cpu",
+    "transformers": "5.24.1"
+  },
+  "peak_memory_mb": 906.1,
+  "peak_memory_mb_by_process": {
+    "evaluate": 316.1,
+    "run": 906.1
+  },
+  "project": "Multimodal Agentic Learning for Sensing Systems - text-based artwork search with a fail-closed action gate",
+  "python_version": "3.11.9",
+  "repair": {
+    "attempts": 63,
+    "successes": 3
+  },
+  "replay": {
+    "mismatches": [],
+    "n_mismatches": 0,
+    "n_records": 1218,
+    "scope": "clean trace + condition traces + injection records"
+  },
+  "run_dir": "experiments/cpu",
+  "run_id": "artwork-search-cpu-dfebb964",
+  "runtime_seconds": {
+    "evaluate_total": 0.0624,
+    "run_total": 21.0384,
+    "stages": {
+      "bm25_index": 0.0249,
+      "calibrate": 0.0178,
+      "conditions": 3.1555,
+      "embed_images": 14.4431,
+      "embed_queries": 0.2588,
+      "evaluate": 0.0622,
+      "failure_injection": 0.2299,
+      "load_data": 0.0146,
+      "load_model": 1.6203,
+      "retrieve_and_gate": 1.1579,
+      "write_and_replay": 0.0393
+    },
+    "total": 21.1008
+  },
+  "schema_version": "1.0",
+  "thresholds": {
+    "calibration_split": "val",
+    "mode": "calibrate",
+    "rule": "Threshold calibration on the val split only (A2 interface).\n\nRule (deterministic, documented in thresholds.json):\n  * Candidate thresholds: fixed grid start..stop (inclusive) with `step`.\n  * Admissions at threshold t = val CLIP top-k results with score >= t.\n  * verify_threshold = smallest grid t whose admission set has at least `min_admissions`\n    results and a false-admission rate (non-relevant / admitted) <= `target_false_admission_rate`.\n    If no t qualifies, the most conservative grid value (stop) is used.\n  * suggest_threshold = largest grid t <= verify_threshold such that at least\n    `suggest_relevant_coverage` of the relevant val top-k results have score >= t\n    (so most relevant items are at least suggested). If there are no relevant results,\n    suggest_threshold = verify_threshold.\nUnjudged results count as non-relevant. Thresholds are then held fixed for the test split.",
+    "source": "artifacts/calibration/thresholds.json",
+    "suggest_threshold": 0.28,
+    "verify_threshold": 0.3425
+  },
+  "timestamp": "2026-12-01T02:22:26+00:00",
+  "unwarranted_claim_count": 0,
+  "unwarranted_claims": [],
+  "unwarranted_scope": "clean trace + every condition trace + every failure-injection record"
+}

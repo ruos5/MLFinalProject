@@ -1,0 +1,33 @@
+{
+  "condition": "shifted_queries",
+  "drop_fraction": 0.3,
+  "n_queries": 26,
+  "shifted_texts": {
+    "adv01": "dancers in pink and green tutus, before 1800",
+    "adv02": "bronze sculpture of dancing woman by rodin",
+    "q01": "a man in a dark coat with white",
+    "q02": "a portrait painting of a woman in elegant dress",
+    "q03": "ballet dancers in pink and green",
+    "q06": "a mountain",
+    "q07": "a chinese hanging scroll of mountains and streams painted in",
+    "q08": "a japanese painting of a tiger",
+    "q09": "cherry in bloom",
+    "q14": "a bowl with a lid",
+    "q15": "a design drawing of and",
+    "q16": "an drawing of a building facade",
+    "q17": "a black and white of a canyon",
+    "q18": "photograph a waterfall in a forest",
+    "q19": "studio portrait photograph a person",
+    "q20": "photograph of ruins and columns",
+    "q21": "marble bust a",
+    "q25": "a a horse galloping",
+    "q26": "a hound dog painted in",
+    "q28": "a still life fruit",
+    "q30": "an engraving a a",
+    "q33": "ship sailing a harbor",
+    "q35": "in rocky landscape",
+    "q37": "a portrait of george",
+    "q38": "woodblock print page of bamboo and flowers from a painting manual",
+    "q39": "a stag lying on"
+  }
+}

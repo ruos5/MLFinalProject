@@ -1,0 +1,54 @@
+{
+  "api_calls": 0,
+  "core_count": {
+    "logical": 32,
+    "physical": 16
+  },
+  "cpu_affinity": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "cpu_model": "AMD Ryzen 9 9950X3D 16-Core Processor",
+  "device": "cpu",
+  "gpu_used": false,
+  "machine": {
+    "cpu_model": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "logical_cores": 32,
+    "os": "Windows 10 (10.0.26300)",
+    "physical_cores": 16,
+    "python": "3.11.9",
+    "ram_gb": 31.1
+  },
+  "network_guard": "socket.connect/create_connection replaced with a raising stub; HF_HUB_OFFLINE=1, TRANSFORMERS_OFFLINE=1",
+  "network_used_in_run": false,
+  "optional_scale_up": {},
+  "peak_rss_mb": 906.1,
+  "peak_rss_mb_by_process": {
+    "evaluate": 316.1,
+    "run": 906.1
+  },
+  "peak_rss_method": "psutil RSS sampled every 20 ms in a background thread (max with OS peak working set on Windows)",
+  "ram_gb": 31.1,
+  "threads_used": 4,
+  "timing_method": "time.perf_counter per stage",
+  "wall_clock_seconds": {
+    "evaluate_total": 0.0624,
+    "run_total": 21.0384,
+    "stages": {
+      "bm25_index": 0.0249,
+      "calibrate": 0.0178,
+      "conditions": 3.1555,
+      "embed_images": 14.4431,
+      "embed_queries": 0.2588,
+      "evaluate": 0.0622,
+      "failure_injection": 0.2299,
+      "load_data": 0.0146,
+      "load_model": 1.6203,
+      "retrieve_and_gate": 1.1579,
+      "write_and_replay": 0.0393
+    },
+    "total": 21.1008
+  }
+}
