@@ -1,0 +1,66 @@
+{
+  "batch_size": 8,
+  "created_at": "2026-12-01T02:15:49+00:00",
+  "dataset_hash": "523071d0796d84a42652ddea084b15bc0f744bfbb68fed78a68a0404e9720907",
+  "dataset_manifest": "data/smoke_fixture/dataset.json",
+  "dtype": "float32",
+  "embedding_dim": 512,
+  "embeds_sha256": "d09fb741a196cf14df987530bd657d71ee2c932a8811296248b4dd3f5d445010",
+  "index_sha256": "23a59162ab84e1cd0fb567fe1803e7dd0518908a64b860ae85f23b7dd0b888d4",
+  "model_name": "openai/clip-vit-base-patch32",
+  "model_tag": "clip-vit-b32",
+  "n_failed": 0,
+  "normalization": "l2",
+  "object_count": 24,
+  "per_object_status": {
+    "14483": "ok",
+    "1466": "ok",
+    "16311": "ok",
+    "189693": "ok",
+    "200982": "ok",
+    "203443": "ok",
+    "203476": "ok",
+    "207947": "ok",
+    "267316": "ok",
+    "338000": "ok",
+    "36056": "ok",
+    "390478": "ok",
+    "390609": "ok",
+    "427323": "ok",
+    "436140": "ok",
+    "438947": "ok",
+    "479974": "ok",
+    "480381": "ok",
+    "629624": "ok",
+    "63230": "ok",
+    "74818": "ok",
+    "764096": "ok",
+    "764794": "ok",
+    "813594": "ok"
+  },
+  "preprocessing": {
+    "center_crop": [
+      224,
+      224
+    ],
+    "convert_rgb": true,
+    "image_mean": [
+      0.48145466,
+      0.4578275,
+      0.40821073
+    ],
+    "image_std": [
+      0.26862954,
+      0.26130258,
+      0.27577711
+    ],
+    "processor": "CLIPImageProcessorPil",
+    "resample": "bicubic",
+    "rescale_factor": 0.00392156862745098,
+    "resize_shortest_edge": 224,
+    "text_max_length": 77,
+    "text_truncation": true
+  },
+  "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+  "weight_sha256": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f"
+}
