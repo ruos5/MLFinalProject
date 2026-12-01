@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv*/
+
+# Large / downloaded data (re-created by scripts/fetch_data.py and scripts/download_model.py)
+data/raw/
+models/
+
+# Rebuildable caches (re-created offline from local model + data)
+artifacts/embeddings/
+
+# NOTE: experiments/**, data/manifest/**, data/smoke_fixture/**, data/queries/**,
+# artifacts/calibration/** are committed run evidence and must NOT be ignored.

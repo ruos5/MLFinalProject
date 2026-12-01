@@ -1,0 +1,13 @@
+# Top-level dependencies (human-edited). The pinned, resolved set is requirements.lock.
+# torch comes from the PyTorch CPU-only index.
+torch
+transformers
+safetensors
+numpy
+pillow
+pyyaml
+psutil
+jsonschema
+rank_bm25
+requests
+pytest
