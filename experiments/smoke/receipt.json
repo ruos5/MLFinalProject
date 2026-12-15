@@ -28,7 +28,7 @@
       "Typed-claim format: claim_id, claim_type, statement, evidence with provenance, risk tier, obligations, checker results, status"
     ],
     "extended": [
-      "Four claim types (metadata, visual_match, search_result, evidence_completeness) checked by an executable deterministic checker and enforced by the action gate"
+      "Four claim types (metadata, visual_match, search_result, evidence_completeness) checked by two independent executable deterministic checkers and enforced by the action gate"
     ]
   },
   "artifacts": {
@@ -40,15 +40,29 @@
     "data/queries/queries.jsonl": "c53d7d2def77383112f98fc14b0f0e98943048942968ca9ef6aa950f4eac2bdf",
     "data/smoke_fixture/dataset.json": "98b17a8c826ead8155b4eb402b41788e84082f5afff12acc2232709af7dceb00",
     "experiments/smoke/bm25_run.jsonl": "553e3f2004258946271af23bf18ac32a374d085d5e76c4e0033191cdbbe377c6",
-    "experiments/smoke/compute.json": "78b138e893994b20ee6108d5ce86ebd79d6c00f36e827f1ebab2d0428532aa23",
+    "experiments/smoke/compute.json": "a3083b4ff032e9ff613c6f46cd75bfe2665d3bd22f9ab510abc0ab8c891a5b71",
     "experiments/smoke/conditions/missing_metadata/bm25_run.jsonl": "ba1868b217dc65c8aa9e5b8540912dfbe41f712e082fc877df964b7427242d97",
     "experiments/smoke/conditions/missing_metadata/info.json": "cea6fbd84a3c942cb05b28529daa489495942e9401dba6df646618f71bfd8c0c",
-    "experiments/smoke/conditions/missing_metadata/trace.jsonl": "d592dc1d06359ad0dcf599e5a37c1e7121eb167dff7d4e007476c558e76fa7dc",
-    "experiments/smoke/injections.json": "192bc4bcbbee9bc682735a937b5ebd434316ab485a5729c60914106938714e93",
-    "experiments/smoke/trace.jsonl": "88fb4b500ad411fba1f11aec0094722cb6b7f4b2da15d8ee70471871fd470e7a"
+    "experiments/smoke/conditions/missing_metadata/trace.jsonl": "ec53b92f3b0a4b55468be0e19fb237d8dba5dc239f2322980fc8a282d04fcfa2",
+    "experiments/smoke/injections.json": "24133475dff48999729d7bd39844561b28e817ac1f1be259620a9e7838ff90a4",
+    "experiments/smoke/trace.jsonl": "b8c5a26ca4027ac38f6718a0c728a4c937db07c1ad12b8043c3f7d435f724249"
+  },
+  "checker_obligations": {
+    "consistency_checker/v1": [
+      "OBL_PAIRING"
+    ],
+    "evidence_checker/v1": [
+      "OBL_META_FIELDS",
+      "OBL_IMAGE_AVAILABLE",
+      "OBL_EMBEDDING_VALID",
+      "OBL_SCORE_AVAILABLE",
+      "OBL_THRESHOLD",
+      "OBL_CRITERIA"
+    ]
   },
   "checkers": [
-    "evidence_checker/v1"
+    "evidence_checker/v1",
+    "consistency_checker/v1"
   ],
   "compute": {
     "api_calls": 0,
@@ -108,6 +122,7 @@
         "corrupt_image",
         "missing_embedding_repairable",
         "missing_artist_date",
+        "tampered_record_swap",
         "adversarial_high_similarity"
       ]
     },
@@ -165,8 +180,14 @@
     },
     "seed": 42
   },
-  "config_hash": "c794ba61392caf939d74b8157c349149086ea084375d497a240b2e6543a2e63b",
+  "config_hash": "f7ac811a02702ef290fa21fe96587dd6b56864429a365e911ddcb71f85fae6a2",
   "config_path": "config/smoke.yaml",
+  "core_obligations": [
+    "OBL_IMAGE_AVAILABLE",
+    "OBL_EMBEDDING_VALID",
+    "OBL_SCORE_AVAILABLE",
+    "OBL_PAIRING"
+  ],
   "dataset": {
     "dataset_hash": "523071d0796d84a42652ddea084b15bc0f744bfbb68fed78a68a0404e9720907",
     "manifest": "data/smoke_fixture/dataset.json",
@@ -199,7 +220,8 @@
       "description": "Overwrite the image bytes (temp copy) with garbage; local repair cannot restore it.",
       "detected": true,
       "detected_by": [
-        "OBL_IMAGE_AVAILABLE"
+        "OBL_IMAGE_AVAILABLE",
+        "OBL_PAIRING"
       ],
       "expected_decision": "defer",
       "expected_repair_success": false,
@@ -268,6 +290,31 @@
       "target_object_id": 629624
     },
     {
+      "actual_decision": "defer",
+      "allowed_decisions": [
+        "defer"
+      ],
+      "clean_decision": "unverified",
+      "description": "Swap in another object's image and rewrite the claimed record's expected hash to match (derived view; frozen files and manifest untouched).",
+      "detected": true,
+      "detected_by": [
+        "OBL_PAIRING"
+      ],
+      "expected_decision": "defer",
+      "expected_repair_success": false,
+      "failure_id": "tampered_record_swap",
+      "notes": [
+        "clean decision for this pair was 'unverified' (no verified target available)"
+      ],
+      "passed": true,
+      "query_id": "q31",
+      "repair_attempted": true,
+      "repair_succeeded": false,
+      "score": 0.324548,
+      "score_high": false,
+      "target_object_id": 629624
+    },
+    {
       "actual_decision": "unverified",
       "allowed_decisions": [
         "unverified",
@@ -296,13 +343,31 @@
     }
   ],
   "git": {
-    "commit": "1917810560083a5039d77b1f7300832ec3981e96",
+    "commit": "e546a11736cf9b47b11edf494e6ddaddc51ba841",
     "dirty": false,
     "dirty_files": [],
     "dirty_rule": "uncommitted changes outside ['experiments/', 'artifacts/'] (run outputs) at run start"
   },
-  "git_commit": "1917810560083a5039d77b1f7300832ec3981e96",
+  "git_commit": "e546a11736cf9b47b11edf494e6ddaddc51ba841",
   "git_dirty": false,
+  "labels_detail": {
+    "draft_path": "data/queries/qrels_draft.jsonl",
+    "labels_status": "draft",
+    "manual_path": "",
+    "n_draft_pairs_used": 701,
+    "n_manual_pairs": 0,
+    "queries_by_split_and_source": {
+      "test": {
+        "draft": 3,
+        "manual": 0
+      },
+      "val": {
+        "draft": 2,
+        "manual": 0
+      }
+    },
+    "rule": "a query with any manual label uses only its manual labels; other queries use the draft pool"
+  },
   "labels_path": "data/queries/qrels_draft.jsonl",
   "labels_status": "draft",
   "metrics": null,
@@ -313,8 +378,8 @@
     "tag": "clip-vit-b32",
     "weight_sha256": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f"
   },
-  "n_failure_injections": 4,
-  "n_failure_injections_passed": 4,
+  "n_failure_injections": 5,
+  "n_failure_injections_passed": 5,
   "n_queries": 5,
   "n_results": 25,
   "num_threads": 4,
@@ -335,6 +400,11 @@
       "unknown": 0
     },
     "OBL_META_FIELDS": {
+      "fail": 0,
+      "pass": 25,
+      "unknown": 0
+    },
+    "OBL_PAIRING": {
       "fail": 0,
       "pass": 25,
       "unknown": 0
@@ -363,38 +433,38 @@
     "torch": "2.15.0+cpu",
     "transformers": "5.24.1"
   },
-  "peak_memory_mb": 848.5,
+  "peak_memory_mb": 847.2,
   "peak_memory_mb_by_process": {
-    "run": 848.5
+    "run": 847.2
   },
   "project": "Multimodal Agentic Learning for Sensing Systems - text-based artwork search with a fail-closed action gate",
   "python_version": "3.11.9",
   "repair": {
-    "attempts": 2,
+    "attempts": 3,
     "successes": 1
   },
   "replay": {
     "mismatches": [],
     "n_mismatches": 0,
-    "n_records": 44,
+    "n_records": 45,
     "scope": "clean trace + condition traces + injection records"
   },
   "run_dir": "experiments/smoke",
-  "run_id": "artwork-search-smoke-c794ba61",
+  "run_id": "artwork-search-smoke-f7ac811a",
   "runtime_seconds": {
     "stages": {
-      "bm25_index": 0.0033,
+      "bm25_index": 0.0027,
       "calibrate": 0.0003,
-      "conditions": 0.0461,
-      "embed_images": 0.0015,
-      "embed_queries": 0.0542,
-      "failure_injection": 0.1107,
-      "load_data": 0.0034,
-      "load_model": 1.5208,
-      "retrieve_and_gate": 0.0659,
-      "write_and_replay": 0.0027
+      "conditions": 0.059,
+      "embed_images": 0.0014,
+      "embed_queries": 0.0525,
+      "failure_injection": 0.1132,
+      "load_data": 0.0062,
+      "load_model": 1.534,
+      "retrieve_and_gate": 0.0695,
+      "write_and_replay": 0.0028
     },
-    "total": 1.8672
+    "total": 1.8842
   },
   "schema_version": "1.0",
   "thresholds": {
@@ -405,7 +475,7 @@
     "suggest_threshold": 0.28,
     "verify_threshold": 0.3425
   },
-  "timestamp": "2026-12-01T02:59:32+00:00",
+  "timestamp": "2026-12-15T05:25:20+00:00",
   "unwarranted_claim_count": 0,
   "unwarranted_claims": [],
   "unwarranted_scope": "clean trace + every condition trace + every failure-injection record"

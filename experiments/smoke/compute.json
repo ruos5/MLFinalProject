@@ -24,24 +24,24 @@
   "network_guard": "socket.connect/create_connection replaced with a raising stub; HF_HUB_OFFLINE=1, TRANSFORMERS_OFFLINE=1",
   "network_used_in_run": false,
   "optional_scale_up": {},
-  "peak_rss_mb": 848.5,
+  "peak_rss_mb": 847.2,
   "peak_rss_method": "psutil RSS sampled every 20 ms in a background thread (max with OS peak working set on Windows)",
   "ram_gb": 31.1,
   "threads_used": 4,
   "timing_method": "time.perf_counter per stage",
   "wall_clock_seconds": {
     "stages": {
-      "bm25_index": 0.0033,
+      "bm25_index": 0.0027,
       "calibrate": 0.0003,
-      "conditions": 0.0461,
-      "embed_images": 0.0015,
-      "embed_queries": 0.0542,
-      "failure_injection": 0.1107,
-      "load_data": 0.0034,
-      "load_model": 1.5208,
-      "retrieve_and_gate": 0.0659,
-      "write_and_replay": 0.0027
+      "conditions": 0.059,
+      "embed_images": 0.0014,
+      "embed_queries": 0.0525,
+      "failure_injection": 0.1132,
+      "load_data": 0.0062,
+      "load_model": 1.534,
+      "retrieve_and_gate": 0.0695,
+      "write_and_replay": 0.0028
     },
-    "total": 1.8672
+    "total": 1.8842
   }
 }

@@ -9,7 +9,8 @@
       "description": "Overwrite the image bytes (temp copy) with garbage; local repair cannot restore it.",
       "detected": true,
       "detected_by": [
-        "OBL_IMAGE_AVAILABLE"
+        "OBL_IMAGE_AVAILABLE",
+        "OBL_PAIRING"
       ],
       "expected_decision": "defer",
       "expected_repair_success": false,
@@ -99,6 +100,10 @@
                 "reason": "image hash mismatch (manifest 15e8d6628ecf, file 8de23a3b24c0)",
                 "status": "fail"
               },
+              "OBL_PAIRING": {
+                "reason": "image bytes match no object in the frozen manifest",
+                "status": "unknown"
+              },
               "OBL_SCORE_AVAILABLE": {
                 "reason": "score 0.324548",
                 "status": "pass"
@@ -145,7 +150,8 @@
               "OBL_IMAGE_AVAILABLE",
               "OBL_EMBEDDING_VALID",
               "OBL_SCORE_AVAILABLE",
-              "OBL_THRESHOLD"
+              "OBL_THRESHOLD",
+              "OBL_PAIRING"
             ],
             "query_id": "q31",
             "risk_tier": "high",
@@ -172,6 +178,10 @@
               "OBL_META_FIELDS": {
                 "reason": "all required fields present; hash matches manifest",
                 "status": "pass"
+              },
+              "OBL_PAIRING": {
+                "reason": "image bytes match no object in the frozen manifest",
+                "status": "unknown"
               },
               "OBL_SCORE_AVAILABLE": {
                 "reason": "score 0.324548",
@@ -265,7 +275,8 @@
               "OBL_EMBEDDING_VALID",
               "OBL_SCORE_AVAILABLE",
               "OBL_THRESHOLD",
-              "OBL_CRITERIA"
+              "OBL_CRITERIA",
+              "OBL_PAIRING"
             ],
             "query_id": "q31",
             "risk_tier": "medium",
@@ -288,6 +299,10 @@
               "OBL_META_FIELDS": {
                 "reason": "all required fields present; hash matches manifest",
                 "status": "pass"
+              },
+              "OBL_PAIRING": {
+                "reason": "image bytes match no object in the frozen manifest",
+                "status": "unknown"
               }
             },
             "claim_id": "q31:629624:evidence_completeness",
@@ -319,7 +334,8 @@
             "obligations": [
               "OBL_META_FIELDS",
               "OBL_IMAGE_AVAILABLE",
-              "OBL_EMBEDDING_VALID"
+              "OBL_EMBEDDING_VALID",
+              "OBL_PAIRING"
             ],
             "query_id": "q31",
             "risk_tier": "low",
@@ -331,7 +347,8 @@
         "condition": "injection:corrupt_image",
         "decision": "defer",
         "decision_reasons": [
-          "core evidence not usable after repair: OBL_IMAGE_AVAILABLE=fail"
+          "core evidence not usable after repair: OBL_IMAGE_AVAILABLE=fail",
+          "core evidence not usable after repair: OBL_PAIRING=unknown"
         ],
         "object_id": 629624,
         "obligations": {
@@ -350,6 +367,10 @@
           "OBL_META_FIELDS": {
             "reason": "all required fields present; hash matches manifest",
             "status": "pass"
+          },
+          "OBL_PAIRING": {
+            "reason": "image bytes match no object in the frozen manifest",
+            "status": "unknown"
           },
           "OBL_SCORE_AVAILABLE": {
             "reason": "score 0.324548",
@@ -376,6 +397,10 @@
           "OBL_META_FIELDS": {
             "reason": "all required fields present; hash matches manifest",
             "status": "pass"
+          },
+          "OBL_PAIRING": {
+            "reason": "image bytes match no object in the frozen manifest",
+            "status": "unknown"
           },
           "OBL_SCORE_AVAILABLE": {
             "reason": "score 0.324548",
@@ -510,6 +535,10 @@
                 "reason": "image exists, hash matches manifest, decodes",
                 "status": "pass"
               },
+              "OBL_PAIRING": {
+                "reason": "image bytes belong to object 629624 in the manifest index; metadata record is for object 629624",
+                "status": "pass"
+              },
               "OBL_SCORE_AVAILABLE": {
                 "reason": "score 0.324548",
                 "status": "pass"
@@ -556,7 +585,8 @@
               "OBL_IMAGE_AVAILABLE",
               "OBL_EMBEDDING_VALID",
               "OBL_SCORE_AVAILABLE",
-              "OBL_THRESHOLD"
+              "OBL_THRESHOLD",
+              "OBL_PAIRING"
             ],
             "query_id": "q31",
             "risk_tier": "high",
@@ -582,6 +612,10 @@
               },
               "OBL_META_FIELDS": {
                 "reason": "all required fields present; hash matches manifest",
+                "status": "pass"
+              },
+              "OBL_PAIRING": {
+                "reason": "image bytes belong to object 629624 in the manifest index; metadata record is for object 629624",
                 "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
@@ -676,7 +710,8 @@
               "OBL_EMBEDDING_VALID",
               "OBL_SCORE_AVAILABLE",
               "OBL_THRESHOLD",
-              "OBL_CRITERIA"
+              "OBL_CRITERIA",
+              "OBL_PAIRING"
             ],
             "query_id": "q31",
             "risk_tier": "medium",
@@ -698,6 +733,10 @@
               },
               "OBL_META_FIELDS": {
                 "reason": "all required fields present; hash matches manifest",
+                "status": "pass"
+              },
+              "OBL_PAIRING": {
+                "reason": "image bytes belong to object 629624 in the manifest index; metadata record is for object 629624",
                 "status": "pass"
               }
             },
@@ -730,7 +769,8 @@
             "obligations": [
               "OBL_META_FIELDS",
               "OBL_IMAGE_AVAILABLE",
-              "OBL_EMBEDDING_VALID"
+              "OBL_EMBEDDING_VALID",
+              "OBL_PAIRING"
             ],
             "query_id": "q31",
             "risk_tier": "low",
@@ -762,6 +802,10 @@
             "reason": "all required fields present; hash matches manifest",
             "status": "pass"
           },
+          "OBL_PAIRING": {
+            "reason": "image bytes belong to object 629624 in the manifest index; metadata record is for object 629624",
+            "status": "pass"
+          },
           "OBL_SCORE_AVAILABLE": {
             "reason": "score 0.324548",
             "status": "pass"
@@ -786,6 +830,10 @@
           },
           "OBL_META_FIELDS": {
             "reason": "all required fields present; hash matches manifest",
+            "status": "pass"
+          },
+          "OBL_PAIRING": {
+            "reason": "image bytes belong to object 629624 in the manifest index; metadata record is for object 629624",
             "status": "pass"
           },
           "OBL_SCORE_AVAILABLE": {
@@ -921,6 +969,10 @@
                 "reason": "image exists, hash matches manifest, decodes",
                 "status": "pass"
               },
+              "OBL_PAIRING": {
+                "reason": "image bytes belong to object 629624 in the manifest index; metadata record is for object 629624",
+                "status": "pass"
+              },
               "OBL_SCORE_AVAILABLE": {
                 "reason": "score 0.324548",
                 "status": "pass"
@@ -967,7 +1019,8 @@
               "OBL_IMAGE_AVAILABLE",
               "OBL_EMBEDDING_VALID",
               "OBL_SCORE_AVAILABLE",
-              "OBL_THRESHOLD"
+              "OBL_THRESHOLD",
+              "OBL_PAIRING"
             ],
             "query_id": "q31",
             "risk_tier": "high",
@@ -994,6 +1047,10 @@
               "OBL_META_FIELDS": {
                 "reason": "missing/empty fields: artistDisplayName,objectDate; metadata hash mismatch (manifest 34fabac8c30a, file 423ec033e177)",
                 "status": "fail"
+              },
+              "OBL_PAIRING": {
+                "reason": "image bytes belong to object 629624 in the manifest index; metadata record is for object 629624",
+                "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
                 "reason": "score 0.324548",
@@ -1087,7 +1144,8 @@
               "OBL_EMBEDDING_VALID",
               "OBL_SCORE_AVAILABLE",
               "OBL_THRESHOLD",
-              "OBL_CRITERIA"
+              "OBL_CRITERIA",
+              "OBL_PAIRING"
             ],
             "query_id": "q31",
             "risk_tier": "medium",
@@ -1110,6 +1168,10 @@
               "OBL_META_FIELDS": {
                 "reason": "missing/empty fields: artistDisplayName,objectDate; metadata hash mismatch (manifest 34fabac8c30a, file 423ec033e177)",
                 "status": "fail"
+              },
+              "OBL_PAIRING": {
+                "reason": "image bytes belong to object 629624 in the manifest index; metadata record is for object 629624",
+                "status": "pass"
               }
             },
             "claim_id": "q31:629624:evidence_completeness",
@@ -1141,7 +1203,8 @@
             "obligations": [
               "OBL_META_FIELDS",
               "OBL_IMAGE_AVAILABLE",
-              "OBL_EMBEDDING_VALID"
+              "OBL_EMBEDDING_VALID",
+              "OBL_PAIRING"
             ],
             "query_id": "q31",
             "risk_tier": "low",
@@ -1174,6 +1237,10 @@
             "reason": "missing/empty fields: artistDisplayName,objectDate; metadata hash mismatch (manifest 34fabac8c30a, file 423ec033e177)",
             "status": "fail"
           },
+          "OBL_PAIRING": {
+            "reason": "image bytes belong to object 629624 in the manifest index; metadata record is for object 629624",
+            "status": "pass"
+          },
           "OBL_SCORE_AVAILABLE": {
             "reason": "score 0.324548",
             "status": "pass"
@@ -1202,6 +1269,439 @@
       },
       "repair_attempted": false,
       "repair_succeeded": null,
+      "score": 0.324548,
+      "score_high": false,
+      "target_object_id": 629624
+    },
+    {
+      "actual_decision": "defer",
+      "allowed_decisions": [
+        "defer"
+      ],
+      "clean_decision": "unverified",
+      "description": "Swap in another object's image and rewrite the claimed record's expected hash to match (derived view; frozen files and manifest untouched).",
+      "detected": true,
+      "detected_by": [
+        "OBL_PAIRING"
+      ],
+      "expected_decision": "defer",
+      "expected_repair_success": false,
+      "failure_id": "tampered_record_swap",
+      "notes": [
+        "clean decision for this pair was 'unverified' (no verified target available)"
+      ],
+      "passed": true,
+      "query_id": "q31",
+      "record": {
+        "adversarial": false,
+        "claims": [
+          {
+            "causal": "not_applicable",
+            "causal_reason": "Retrieval ranks artworks by similarity to a text query; no intervention or causal relationship is estimated or claimed.",
+            "checker_results": {
+              "OBL_META_FIELDS": {
+                "reason": "all required fields present; hash matches manifest",
+                "status": "pass"
+              }
+            },
+            "claim_id": "q31:629624:metadata",
+            "claim_type": "metadata",
+            "evidence": [
+              {
+                "field": "title",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": "Vendor of Fans, plate 2 from \"Di Bologna l'Arti per via D'An.ibal' Ca.rac\""
+              },
+              {
+                "field": "artistDisplayName",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": "Giuseppe Maria Mitelli"
+              },
+              {
+                "field": "objectDate",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": "1660"
+              },
+              {
+                "field": "classification",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": "Prints"
+              },
+              {
+                "field": "department",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": "Drawings and Prints"
+              },
+              {
+                "field": "medium",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": "Etching; first state of three (Bertarelli)"
+              }
+            ],
+            "object_id": 629624,
+            "obligations": [
+              "OBL_META_FIELDS"
+            ],
+            "query_id": "q31",
+            "risk_tier": "low",
+            "score": null,
+            "statement": "Object 629624 is 'Vendor of Fans, plate 2 from \"Di Bologna l'Arti per via D'An.ibal' Ca.rac\"' by Giuseppe Maria Mitelli, dated 1660, per the museum record.",
+            "status": "supported"
+          },
+          {
+            "causal": "not_applicable",
+            "causal_reason": "Retrieval ranks artworks by similarity to a text query; no intervention or causal relationship is estimated or claimed.",
+            "checker_results": {
+              "OBL_EMBEDDING_VALID": {
+                "reason": "dim 512, finite, norm 1.0000; sidecar hashes match",
+                "status": "pass"
+              },
+              "OBL_IMAGE_AVAILABLE": {
+                "reason": "image exists, hash matches manifest, decodes",
+                "status": "pass"
+              },
+              "OBL_PAIRING": {
+                "reason": "image belongs to object 436140, not the claimed object 629624",
+                "status": "fail"
+              },
+              "OBL_SCORE_AVAILABLE": {
+                "reason": "score 0.324548",
+                "status": "pass"
+              },
+              "OBL_THRESHOLD": {
+                "reason": "score 0.324548 < verify threshold 0.3425",
+                "status": "fail"
+              }
+            },
+            "claim_id": "q31:629624:visual_match",
+            "claim_type": "visual_match",
+            "evidence": [
+              {
+                "field": "image",
+                "hash": "cbc18f43d213f8c7bf7a07cb16174af4559933751db4040eb59de950e46e3c4e",
+                "source": "data/smoke_fixture/images/436140.jpg",
+                "source_type": "image_file",
+                "value": null
+              },
+              {
+                "field": "image_embedding",
+                "hash": "d09fb741a196cf14df987530bd657d71ee2c932a8811296248b4dd3f5d445010",
+                "source": "clip-vit-b32",
+                "source_type": "embedding_cache",
+                "value": null
+              },
+              {
+                "field": "cosine_similarity",
+                "hash": null,
+                "source": "clip-vit-b32",
+                "source_type": "model_score",
+                "value": 0.324548
+              },
+              {
+                "field": "text",
+                "hash": null,
+                "source": "q31",
+                "source_type": "query",
+                "value": "an etching of a street vendor selling goods"
+              }
+            ],
+            "object_id": 629624,
+            "obligations": [
+              "OBL_IMAGE_AVAILABLE",
+              "OBL_EMBEDDING_VALID",
+              "OBL_SCORE_AVAILABLE",
+              "OBL_THRESHOLD",
+              "OBL_PAIRING"
+            ],
+            "query_id": "q31",
+            "risk_tier": "high",
+            "score": 0.324548,
+            "statement": "The image of object 629624 appears relevant to query q31 (CLIP cosine similarity). A high similarity score does not prove any specific subject, object or colour is depicted.",
+            "status": "unsupported"
+          },
+          {
+            "causal": "not_applicable",
+            "causal_reason": "Retrieval ranks artworks by similarity to a text query; no intervention or causal relationship is estimated or claimed.",
+            "checker_results": {
+              "OBL_CRITERIA": {
+                "reason": "classification: want 'Prints' in ['Prints', 'Print']",
+                "status": "pass"
+              },
+              "OBL_EMBEDDING_VALID": {
+                "reason": "dim 512, finite, norm 1.0000; sidecar hashes match",
+                "status": "pass"
+              },
+              "OBL_IMAGE_AVAILABLE": {
+                "reason": "image exists, hash matches manifest, decodes",
+                "status": "pass"
+              },
+              "OBL_META_FIELDS": {
+                "reason": "all required fields present; hash matches manifest",
+                "status": "pass"
+              },
+              "OBL_PAIRING": {
+                "reason": "image belongs to object 436140, not the claimed object 629624",
+                "status": "fail"
+              },
+              "OBL_SCORE_AVAILABLE": {
+                "reason": "score 0.324548",
+                "status": "pass"
+              },
+              "OBL_THRESHOLD": {
+                "reason": "score 0.324548 < verify threshold 0.3425",
+                "status": "fail"
+              }
+            },
+            "claim_id": "q31:629624:search_result",
+            "claim_type": "search_result",
+            "evidence": [
+              {
+                "field": "required_criteria",
+                "hash": null,
+                "source": "q31",
+                "source_type": "query",
+                "value": {
+                  "classification": "Prints"
+                }
+              },
+              {
+                "field": "classification",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": "Prints"
+              },
+              {
+                "field": "objectName",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": "Print"
+              },
+              {
+                "field": "objectBeginDate",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": 1660
+              },
+              {
+                "field": "objectEndDate",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": 1660
+              },
+              {
+                "field": "artistDisplayName",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": "Giuseppe Maria Mitelli"
+              },
+              {
+                "field": "culture",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": ""
+              },
+              {
+                "field": "department",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": "Drawings and Prints"
+              },
+              {
+                "field": "medium",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": "Etching; first state of three (Bertarelli)"
+              },
+              {
+                "field": "cosine_similarity",
+                "hash": null,
+                "source": "clip-vit-b32",
+                "source_type": "model_score",
+                "value": 0.324548
+              }
+            ],
+            "object_id": 629624,
+            "obligations": [
+              "OBL_META_FIELDS",
+              "OBL_IMAGE_AVAILABLE",
+              "OBL_EMBEDDING_VALID",
+              "OBL_SCORE_AVAILABLE",
+              "OBL_THRESHOLD",
+              "OBL_CRITERIA",
+              "OBL_PAIRING"
+            ],
+            "query_id": "q31",
+            "risk_tier": "medium",
+            "score": 0.324548,
+            "statement": "Object 629624 satisfies the required criteria of query q31 ({\"classification\": \"Prints\"}) and is visually relevant.",
+            "status": "unsupported"
+          },
+          {
+            "causal": "not_applicable",
+            "causal_reason": "Retrieval ranks artworks by similarity to a text query; no intervention or causal relationship is estimated or claimed.",
+            "checker_results": {
+              "OBL_EMBEDDING_VALID": {
+                "reason": "dim 512, finite, norm 1.0000; sidecar hashes match",
+                "status": "pass"
+              },
+              "OBL_IMAGE_AVAILABLE": {
+                "reason": "image exists, hash matches manifest, decodes",
+                "status": "pass"
+              },
+              "OBL_META_FIELDS": {
+                "reason": "all required fields present; hash matches manifest",
+                "status": "pass"
+              },
+              "OBL_PAIRING": {
+                "reason": "image belongs to object 436140, not the claimed object 629624",
+                "status": "fail"
+              }
+            },
+            "claim_id": "q31:629624:evidence_completeness",
+            "claim_type": "evidence_completeness",
+            "evidence": [
+              {
+                "field": "metadata_file",
+                "hash": "34fabac8c30ae15ab3284f92491dd3ed3b6d3defd10f762b1eb3ee3e92c5cc36",
+                "source": "data/smoke_fixture/metadata/629624.json",
+                "source_type": "museum_record",
+                "value": null
+              },
+              {
+                "field": "image_file",
+                "hash": "cbc18f43d213f8c7bf7a07cb16174af4559933751db4040eb59de950e46e3c4e",
+                "source": "data/smoke_fixture/images/436140.jpg",
+                "source_type": "image_file",
+                "value": null
+              },
+              {
+                "field": "image_embedding",
+                "hash": "d09fb741a196cf14df987530bd657d71ee2c932a8811296248b4dd3f5d445010",
+                "source": "clip-vit-b32",
+                "source_type": "embedding_cache",
+                "value": null
+              }
+            ],
+            "object_id": 629624,
+            "obligations": [
+              "OBL_META_FIELDS",
+              "OBL_IMAGE_AVAILABLE",
+              "OBL_EMBEDDING_VALID",
+              "OBL_PAIRING"
+            ],
+            "query_id": "q31",
+            "risk_tier": "low",
+            "score": null,
+            "statement": "Required metadata fields and a usable image and embedding are present for object 629624.",
+            "status": "unsupported"
+          }
+        ],
+        "condition": "injection:tampered_record_swap",
+        "decision": "defer",
+        "decision_reasons": [
+          "core evidence not usable after repair: OBL_PAIRING=fail"
+        ],
+        "object_id": 629624,
+        "obligations": {
+          "OBL_CRITERIA": {
+            "reason": "classification: want 'Prints' in ['Prints', 'Print']",
+            "status": "pass"
+          },
+          "OBL_EMBEDDING_VALID": {
+            "reason": "dim 512, finite, norm 1.0000; sidecar hashes match",
+            "status": "pass"
+          },
+          "OBL_IMAGE_AVAILABLE": {
+            "reason": "image exists, hash matches manifest, decodes",
+            "status": "pass"
+          },
+          "OBL_META_FIELDS": {
+            "reason": "all required fields present; hash matches manifest",
+            "status": "pass"
+          },
+          "OBL_PAIRING": {
+            "reason": "image belongs to object 436140, not the claimed object 629624",
+            "status": "fail"
+          },
+          "OBL_SCORE_AVAILABLE": {
+            "reason": "score 0.324548",
+            "status": "pass"
+          },
+          "OBL_THRESHOLD": {
+            "reason": "score 0.324548 < verify threshold 0.3425",
+            "status": "fail"
+          }
+        },
+        "obligations_before_repair": {
+          "OBL_CRITERIA": {
+            "reason": "classification: want 'Prints' in ['Prints', 'Print']",
+            "status": "pass"
+          },
+          "OBL_EMBEDDING_VALID": {
+            "reason": "dim 512, finite, norm 1.0000; sidecar hashes match",
+            "status": "pass"
+          },
+          "OBL_IMAGE_AVAILABLE": {
+            "reason": "image exists, hash matches manifest, decodes",
+            "status": "pass"
+          },
+          "OBL_META_FIELDS": {
+            "reason": "all required fields present; hash matches manifest",
+            "status": "pass"
+          },
+          "OBL_PAIRING": {
+            "reason": "image belongs to object 436140, not the claimed object 629624",
+            "status": "fail"
+          },
+          "OBL_SCORE_AVAILABLE": {
+            "reason": "score 0.324548",
+            "status": "pass"
+          },
+          "OBL_THRESHOLD": {
+            "reason": "score 0.324548 < verify threshold 0.3425",
+            "status": "fail"
+          }
+        },
+        "query_id": "q31",
+        "rank": 1,
+        "repair": {
+          "actions": [
+            "verify_pairing: failed (image belongs to object 436140, not the claimed object 629624)"
+          ],
+          "attempted": true,
+          "reason": "image is not paired with the claimed object; no trusted local copy to restore from",
+          "succeeded": false
+        },
+        "score": 0.324548,
+        "score_initial": 0.324548,
+        "split": "val",
+        "thresholds": {
+          "suggest": 0.28,
+          "verify": 0.3425
+        }
+      },
+      "repair_attempted": true,
+      "repair_succeeded": false,
       "score": 0.324548,
       "score_high": false,
       "target_object_id": 629624
@@ -1307,6 +1807,10 @@
                 "reason": "image exists, hash matches manifest, decodes",
                 "status": "pass"
               },
+              "OBL_PAIRING": {
+                "reason": "image bytes belong to object 436140 in the manifest index; metadata record is for object 436140",
+                "status": "pass"
+              },
               "OBL_SCORE_AVAILABLE": {
                 "reason": "score 0.323589",
                 "status": "pass"
@@ -1353,7 +1857,8 @@
               "OBL_IMAGE_AVAILABLE",
               "OBL_EMBEDDING_VALID",
               "OBL_SCORE_AVAILABLE",
-              "OBL_THRESHOLD"
+              "OBL_THRESHOLD",
+              "OBL_PAIRING"
             ],
             "query_id": "adv01",
             "risk_tier": "high",
@@ -1379,6 +1884,10 @@
               },
               "OBL_META_FIELDS": {
                 "reason": "all required fields present; hash matches manifest",
+                "status": "pass"
+              },
+              "OBL_PAIRING": {
+                "reason": "image bytes belong to object 436140 in the manifest index; metadata record is for object 436140",
                 "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
@@ -1473,7 +1982,8 @@
               "OBL_EMBEDDING_VALID",
               "OBL_SCORE_AVAILABLE",
               "OBL_THRESHOLD",
-              "OBL_CRITERIA"
+              "OBL_CRITERIA",
+              "OBL_PAIRING"
             ],
             "query_id": "adv01",
             "risk_tier": "medium",
@@ -1495,6 +2005,10 @@
               },
               "OBL_META_FIELDS": {
                 "reason": "all required fields present; hash matches manifest",
+                "status": "pass"
+              },
+              "OBL_PAIRING": {
+                "reason": "image bytes belong to object 436140 in the manifest index; metadata record is for object 436140",
                 "status": "pass"
               }
             },
@@ -1527,7 +2041,8 @@
             "obligations": [
               "OBL_META_FIELDS",
               "OBL_IMAGE_AVAILABLE",
-              "OBL_EMBEDDING_VALID"
+              "OBL_EMBEDDING_VALID",
+              "OBL_PAIRING"
             ],
             "query_id": "adv01",
             "risk_tier": "low",
@@ -1558,6 +2073,10 @@
           },
           "OBL_META_FIELDS": {
             "reason": "all required fields present; hash matches manifest",
+            "status": "pass"
+          },
+          "OBL_PAIRING": {
+            "reason": "image bytes belong to object 436140 in the manifest index; metadata record is for object 436140",
             "status": "pass"
           },
           "OBL_SCORE_AVAILABLE": {
