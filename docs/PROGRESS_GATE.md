@@ -3,6 +3,12 @@
 ECE 532/432 final project. Sole author (see [CONTRIBUTIONS.md](../CONTRIBUTIONS.md)).
 Every number below was copied from the committed run outputs; none is an estimate.
 
+> **This document records the state at the December 1 progress gate (commit `c8b20b7`).** The
+> linked run outputs have since been regenerated with the second checker, so their current
+> contents differ from the numbers below. `git show c8b20b7:<path>` shows any file as it was at
+> the gate. The current state is described in [README.md](../README.md) and
+> [REPRODUCIBILITY.md](REPRODUCIBILITY.md).
+
 ## Working repository
 
 - **Repository:** https://github.com/ruos5/MLFinalProject (branch `main`).

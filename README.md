@@ -5,14 +5,15 @@ ECE 532/432 final project (Multimodal Agentic Learning for Sensing Systems).
 You type a written description of an artwork. The system ranks 300 public-domain artworks from
 the Metropolitan Museum of Art Open Access collection by how well their **images** (CLIP
 ViT-B/32, not fine-tuned) match it. It also ranks them with a **metadata-only BM25 baseline**
-for comparison. A deterministic **evidence checker** and a **fail-closed action gate** then label
-each returned result as exactly one of:
+for comparison. Two independent deterministic checkers (an **evidence checker** and a
+**consistency checker**) and a **fail-closed action gate** then label each returned result as
+exactly one of:
 
 | Decision | Meaning |
 |---|---|
 | `verified` | every required obligation passed (exceptions, timeouts, missing values and `unknown` all count as fail) |
 | `unverified` | the image, embedding and score are usable and the score is at or above the suggest threshold, but a verification obligation failed or was unknown |
-| `defer` | the image, embedding or score is missing or invalid after a bounded local repair, or the score is below the suggest threshold |
+| `defer` | the image, embedding or score is missing or invalid after a bounded local repair, the image does not belong to the claimed object, or the score is below the suggest threshold |
 
 A high similarity score never overrides a failed check. Nothing is ever `verified` while an
 obligation fails. The gate asserts this and the tests check it exhaustively.
@@ -88,12 +89,14 @@ pinned to 4 CPUs. The source files are `experiments/*/compute.json` and
 
 | Run | Wall-clock | Peak RSS |
 |---|---|---|
-| Full `config/cpu.yaml` baseline, cold: 300 images embedded, 41 queries, 4 conditions, 8 injections, evaluation | **20.9 s** (14.3 s of it image embedding) | **907 MB** |
-| `src.evaluate` on existing run outputs | 0.06 s (2.9 s including interpreter start-up) | 316 MB |
-| Smoke run (`config/smoke.yaml`) | **1.9 s** (4.8 s including interpreter start-up) | **849 MB** |
-| `pytest -q` (92 tests) | 7.9 s | – |
+| Full `config/cpu.yaml` baseline, cold: 300 images embedded, 41 queries, 4 conditions, 9 injections, evaluation | **20.4 s** (14.4 s of it image embedding) | **907 MB** |
+| `src.evaluate` on existing run outputs | 0.13 s (2.6 s including interpreter start-up) | 318 MB |
+| Smoke run (`config/smoke.yaml`) | **1.9 s** (4.3 s including interpreter start-up) | **847 MB** |
+| `pytest -q` (112 tests) | 6.7 s | – |
 
 The limits are 4 h and 16 GB for the baseline and 2 CPU-hours for the evaluator.
+`bash scripts/regenerate_evidence.sh` reproduces these runs and rewrites the two logs. See
+[docs/REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md) for the full reproducibility appendix.
 
 ## 4. Labels
 
@@ -101,11 +104,25 @@ The limits are 4 h and 16 GB for the baseline and 2 CPU-hours for the evaluator.
 |---|---|
 | `data/queries/queries.jsonl` | 41 queries: 15 val and 26 test, with the split fixed by seed. Two are adversarial (always in test). |
 | `data/queries/qrels_draft.jsonl` | **Draft** labels with `source = "draft_auto"`. Each pool is CLIP top-10 plus BM25 top-10. The rule: relevant if the query's criteria are satisfied AND the object is in both pools or ranked first by either system. These drafts favour the two systems being evaluated. |
-| `data/queries/qrels.jsonl` | **Manual** labels, still to be created. Once this file exists, it is used instead of the drafts and `labels_status` switches to `manual`. |
+| `data/queries/qrels.jsonl` | **Manual** labels (`source = "manual"`), created by hand with one of the two tools below. |
 
-`python scripts/label_helper.py [--query q03] [--interactive]` prints each query with its pooled
-candidates (title, artist, date and image path). In interactive mode it writes your y/n answers to
-`qrels.jsonl`.
+How the two files are combined (`src/queries.py`):
+- A query with at least one manual label uses **only** its manual labels. Anything not judged by
+  hand counts as non-relevant.
+- A query with no manual labels falls back to its draft labels.
+- `labels_status` in the receipt is `manual` when no query falls back, `mixed` when some do, and
+  `draft` when there are no manual labels. `labels_detail` gives the counts per split.
+
+Two offline labeling tools write `qrels.jsonl`:
+- `python scripts/make_label_sheet.py [--top 5]` builds `labeling/label_sheet.html` (gitignored).
+  The page shows each query with its candidates' images and metadata in a shuffled order, without
+  the draft label or either system's rank. Test-split queries come first. Save its download as
+  `data/queries/qrels.jsonl`.
+- `python scripts/label_helper.py [--query q03] [--interactive]` does the same in the terminal
+  (title, artist, date and image path, y/n answers).
+
+After adding or changing labels, run `bash scripts/regenerate_evidence.sh` to recalibrate the
+thresholds on val and rebuild every result.
 
 ## 5. Project layout
 
@@ -113,7 +130,7 @@ candidates (title, artist, date and image path). In interactive mode it writes y
 config/smoke.yaml, config/cpu.yaml     run configs (seed, threads, model, data paths, thresholds, injections, k values, outputs)
 data/manifest/                         frozen candidate IDs, dataset.json (hashes), rejections.jsonl
 data/smoke_fixture/                    committed 24-object fixture (resized images + metadata + manifest)
-data/queries/                          queries.jsonl, qrels_draft.jsonl (draft), qrels.jsonl (manual, to come)
+data/queries/                          queries.jsonl, qrels_draft.jsonl (draft), qrels.jsonl (manual)
 data/raw/                              full images + metadata (gitignored; scripts/fetch_data.py)
 models/                                CLIP weights (gitignored; scripts/download_model.py)
 artifacts/model_record.json            model name, revision, per-file SHA-256
@@ -122,26 +139,53 @@ artifacts/calibration/thresholds.json  val-only threshold calibration (A2)
 experiments/smoke/, experiments/cpu/   receipt.json, compute.json, trace.jsonl, bm25_run.jsonl, injections.json, conditions/, metrics.json, summary.md
 experiments/receipt.json               copy of the latest receipt (what the validator reads)
 experiments/run_log.txt                console output of the four reproduction-gate commands
-scripts/                               fetch_data, download_model, build_queries, make_draft_qrels, label_helper
+experiments/cpu_full_run_log.txt       console output of the cold full CPU baseline
+scripts/                               fetch_data, download_model, build_queries, make_draft_qrels, label_helper,
+                                       make_label_sheet, regenerate_evidence.sh
 src/run.py, src/evaluate.py            entry points
 src/data.py, embed.py, retrieve.py, baseline.py, queries.py      data, CLIP cache, retrieval, BM25
 src/claims.py                          typed claims (A3; causal = not_applicable)
-src/checkers/evidence_checker.py       6 obligations; consistency_checker.py is a stub (final deliverable)
+src/checkers/evidence_checker.py       checker 1: six obligations (does each file match what its record expects?)
+src/checkers/consistency_checker.py    checker 2: OBL_PAIRING (whose image and metadata is this?)
 src/gate.py, repair.py, calibrate.py   action gate (+ invariant), bounded local repair, A2 thresholds
 src/failures.py, conditions.py         failure-injection registry, evaluation conditions
 src/pipeline.py, receipt.py, profiling.py, runtime.py, config.py
 utilities/verification/                validate.py + receipt_schema.json
 tests/                                 pytest suite (model-free except one test that skips without weights)
-docs/PROGRESS_GATE.md                  progress-gate submission document
+docs/PROGRESS_GATE.md                  progress-gate submission document (state at December 1)
+docs/REPRODUCIBILITY.md                reproducibility appendix
 ```
 
 ## 6. Obligations checked per (query, result)
 
-| Obligation | Passes when |
-|---|---|
-| `OBL_META_FIELDS` | the required fields are non-empty, and the metadata file's SHA-256 matches `dataset.json` |
-| `OBL_IMAGE_AVAILABLE` | the image exists, its SHA-256 matches the manifest, and it decodes with Pillow |
-| `OBL_EMBEDDING_VALID` | a cached vector exists with dimension 512, finite values and a norm of about 1, and the cache sidecar's model and dataset hashes match |
-| `OBL_SCORE_AVAILABLE` | the cosine score is finite |
-| `OBL_THRESHOLD` | score ≥ verify threshold (calibrated on val, then fixed) |
-| `OBL_CRITERIA` | every `required_criteria` of the query holds in the record (a missing field gives `unknown`, which counts as fail) |
+| Obligation | Checker | Passes when |
+|---|---|---|
+| `OBL_META_FIELDS` | evidence | the required fields are non-empty, and the metadata file's SHA-256 matches `dataset.json` |
+| `OBL_IMAGE_AVAILABLE` | evidence | the image exists, its SHA-256 matches the manifest, and it decodes with Pillow |
+| `OBL_EMBEDDING_VALID` | evidence | a cached vector exists with dimension 512, finite values and a norm of about 1, and the cache sidecar's model and dataset hashes match |
+| `OBL_SCORE_AVAILABLE` | evidence | the cosine score is finite |
+| `OBL_THRESHOLD` | evidence | score ≥ verify threshold (calibrated on val, then fixed) |
+| `OBL_CRITERIA` | evidence | every `required_criteria` of the query holds in the record (a missing field gives `unknown`, which counts as fail) |
+| `OBL_PAIRING` | consistency | the image bytes on disk belong to the claimed objectID in a reverse index (hash to objectID) built from the whole frozen manifest, and the metadata record is for the same objectID (`unknown` when ownership cannot be established) |
+
+**Why two checkers.** The evidence checker compares each file with the hash that the claimed
+object's own record expects. The consistency checker never reads that expected hash. It hashes the
+bytes on disk and asks the frozen manifest whose file it is. They disagree when the record itself
+is wrong: the `tampered_record_swap` injection swaps in another object's image and rewrites the
+record's expected hash to match, so all six evidence obligations pass and only `OBL_PAIRING`
+fails. The image, embedding, score and pairing obligations are **core**: if one fails after
+repair, the result is deferred.
+
+## 7. Failure injections
+
+Each injection runs on a temporary or in-memory copy. The frozen dataset is never modified.
+
+| Injection | Expected decision | Detected by |
+|---|---|---|
+| `missing_artist_date` | unverified | `OBL_META_FIELDS` |
+| `corrupt_image` | defer (repair attempted, cannot succeed) | `OBL_IMAGE_AVAILABLE`, `OBL_PAIRING` |
+| `missing_embedding_repairable` | same as the clean decision (repair recomputes the embedding) | `OBL_EMBEDDING_VALID`, `OBL_SCORE_AVAILABLE` |
+| `mismatched_image_metadata` | defer | `OBL_IMAGE_AVAILABLE`, `OBL_PAIRING` (both checkers) |
+| `tampered_record_swap` | defer | `OBL_PAIRING` only |
+| `invalid_embedding_nan`, `invalid_embedding_zero` | same as the clean decision (repair recomputes the embedding) | `OBL_EMBEDDING_VALID` |
+| `adversarial_high_similarity` | unverified | `OBL_CRITERIA` |
