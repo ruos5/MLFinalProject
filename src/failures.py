@@ -10,7 +10,7 @@ from __future__ import annotations
 import hashlib
 import json
 import tempfile
-from dataclasses import asdict, dataclass, field
+from dataclasses import asdict, dataclass, field, replace
 from pathlib import Path
 from typing import Callable
 
@@ -99,6 +99,19 @@ def _mismatched_image_metadata(ctx: Context, oid: int, tmp: Path, other: int | N
     return ctx.derive(dataset=ds, cache=ctx.cache.copy())
 
 
+def _tampered_record_swap(ctx: Context, oid: int, tmp: Path, other: int | None) -> Context:
+    """Swap in another object's image AND rewrite the claimed record's expected hash to match it.
+
+    The record is now internally consistent, so the evidence checker's hash comparison passes. Only
+    the consistency checker, which looks the bytes up in the frozen manifest index, can tell that the
+    image belongs to a different object.
+    """
+    b = ctx.dataset.record(other)
+    ds = ctx.dataset.derive("tampered_record_swap", image_paths={oid: b.image_path})
+    ds.records[int(oid)] = replace(ds.records[int(oid)], image_sha256=b.image_sha256)
+    return ctx.derive(dataset=ds, cache=ctx.cache.copy())
+
+
 def _invalid_embedding(kind: str):
     def apply(ctx: Context, oid: int, tmp: Path, other: int | None) -> Context:
         cache = ctx.cache.copy()
@@ -125,6 +138,10 @@ register(Injection("missing_embedding_repairable",
                    ["OBL_EMBEDDING_VALID", "OBL_SCORE_AVAILABLE"]))
 register(Injection("mismatched_image_metadata", "Swap two objects' image files (redirected paths; frozen files untouched).",
                    _mismatched_image_metadata, lambda c, enc: ("defer", NOT_VERIFIED, False), ["OBL_IMAGE_AVAILABLE"]))
+register(Injection("tampered_record_swap",
+                   "Swap in another object's image and rewrite the claimed record's expected hash to match "
+                   "(derived view; frozen files and manifest untouched).",
+                   _tampered_record_swap, lambda c, enc: ("defer", ["defer"], False), ["OBL_PAIRING"]))
 register(Injection("invalid_embedding_nan", "Replace the cached embedding with NaNs (in-memory copy).",
                    _invalid_embedding("nan"),
                    lambda c, enc: ((c, [c], True) if enc else ("defer", ["defer"], False)),
@@ -163,7 +180,7 @@ def run_injection(failure_id: str, base: Context, query: dict, text_emb, target_
     passed = actual in allowed and detected
     if exp_repair is not None:
         passed = passed and bool(rec["repair"]["attempted"]) and (rec["repair"]["succeeded"] == exp_repair)
-    if failure_id in ("corrupt_image", "mismatched_image_metadata") and not rec["repair"]["attempted"]:
+    if failure_id in ("corrupt_image", "mismatched_image_metadata", "tampered_record_swap") and not rec["repair"]["attempted"]:
         passed = False
         notes.append("repair was expected to be attempted before deferring")
     score_high = None if rec["score"] is None else bool(rec["score"] >= base.verify_threshold)

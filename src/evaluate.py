@@ -10,6 +10,9 @@ Task metrics (test split): Recall@k and MRR for CLIP and the BM25 baseline.
 Policy metrics: false admission rate, false rejection rate, unnecessary deferral rate, checker
 coverage, failure-detection rate, repair success rate, unwarranted-claim count.
 Unjudged results (outside the label pool) count as non-relevant.
+Threshold sensitivity: how admissions, false admission and false rejection on the evaluation split
+change with the verify threshold. It is reported for analysis only. The operating thresholds are
+chosen on the validation split and are never tuned on this table.
 """
 from __future__ import annotations
 
@@ -45,7 +48,7 @@ def task_metrics(rankings: dict[str, list[int]], qrels: dict[str, dict[int, int]
 
 
 def policy_metrics(trace: list[dict], qrels: dict[str, dict[int, int]]) -> dict:
-    from src.checkers.evidence_checker import OBLIGATIONS
+    from src.gate import REQUIRED_OBLIGATIONS as OBLIGATIONS
     from src.gate import is_unwarranted
 
     n = len(trace)
@@ -79,6 +82,39 @@ def policy_metrics(trace: list[dict], qrels: dict[str, dict[int, int]]) -> dict:
     }
 
 
+def threshold_sensitivity(trace: list[dict], qrels: dict[str, dict[int, int]], grid: list[float], verify: float,
+                          suggest: float) -> dict:
+    """Re-gate the recorded results at every grid value of the verify threshold (counts, not just rates).
+
+    A result is admitted at threshold t when every obligation other than OBL_THRESHOLD passed and
+    its score is >= t. Values of t below the suggest threshold are skipped, because the gate defers
+    any result that scores below the suggest threshold.
+    """
+    def is_rel(r):
+        return qrels.get(r["query_id"], {}).get(r["object_id"], 0) > 0
+
+    def others_pass(r):
+        return all((v or {}).get("status") == "pass" for o, v in r["obligations"].items() if o != "OBL_THRESHOLD")
+
+    n_rel = sum(1 for r in trace if is_rel(r))
+    rows = []
+    for t in grid:
+        if t < suggest:
+            continue
+        adm = [r for r in trace if r["score"] is not None and r["score"] >= t and others_pass(r)]
+        rel_adm = sum(1 for r in adm if is_rel(r))
+        rows.append({"verify_threshold": t, "admitted": len(adm), "relevant_admitted": rel_adm,
+                     "false_admissions": len(adm) - rel_adm,
+                     "false_admission_rate": _ratio(len(adm) - rel_adm, len(adm)),
+                     "relevant_not_admitted": n_rel - rel_adm,
+                     "false_rejection_rate": _ratio(n_rel - rel_adm, n_rel),
+                     "is_operating_point": abs(t - verify) < 1e-9})
+    return {"n_results": len(trace), "n_relevant_results": n_rel, "operating_verify_threshold": verify,
+            "suggest_threshold": suggest,
+            "note": "analysis only: the operating thresholds are chosen on the validation split, never on this table",
+            "rows": rows}
+
+
 def clip_rankings(trace: list[dict]) -> dict[str, list[int]]:
     out: dict[str, list[tuple[int, int]]] = {}
     for r in trace:
@@ -90,7 +126,8 @@ def bm25_rankings(runs: list[dict]) -> dict[str, list[int]]:
     return {r["query_id"]: [int(o) for o, _ in r["ranking"]] for r in runs}
 
 
-def compute_metrics(run_dir, receipt: dict, qrels: dict, labels_status: str, k_values: list[int], split: str) -> dict:
+def compute_metrics(run_dir, receipt: dict, qrels: dict, labels_status: str, k_values: list[int], split: str,
+                    grid: list[float] | None = None) -> dict:
     trace = read_jsonl(run_dir / "trace.jsonl")
     bm25 = read_jsonl(run_dir / "bm25_run.jsonl")
     cond_data = {"clean": ([r for r in trace if r.get("split") == split], [r for r in bm25 if r.get("split") == split])}
@@ -114,7 +151,7 @@ def compute_metrics(run_dir, receipt: dict, qrels: dict, labels_status: str, k_v
         "repair_attempts": len(rep),
         "repair_successes": sum(1 for i in rep if i["repair_succeeded"]),
         "repair_success_rate": _ratio(sum(1 for i in rep if i["repair_succeeded"]), len(rep)),
-        "repair_success_rate_note": "includes injections designed to be unrepairable (corrupt_image, mismatched_image_metadata)",
+        "repair_success_rate_note": "includes injections designed to be unrepairable (corrupt_image, mismatched_image_metadata, tampered_record_swap)",
         "unwarranted_claim_count": sum(1 for i in inj if i["actual_decision"] == "verified" and
                                        any(s != "pass" for s in [v["status"] for v in (i.get("record") or {}).get("obligations", {}).values()])),
     }
@@ -128,6 +165,9 @@ def compute_metrics(run_dir, receipt: dict, qrels: dict, labels_status: str, k_v
         "conditions": conditions,
         "failure_injection": injection_summary,
         "unwarranted_claim_count_total": receipt.get("unwarranted_claim_count"),
+        "threshold_sensitivity": threshold_sensitivity(
+            cond_data["clean"][0], qrels, grid or [], float(receipt["thresholds"]["verify_threshold"]),
+            float(receipt["thresholds"]["suggest_threshold"])),
     }
 
 
@@ -168,6 +208,21 @@ def summary_markdown(metrics: dict, receipt: dict) -> str:
                  f"{', '.join(i['detected_by']) or '-'} | {i['repair_attempted']} / {i['repair_succeeded']} | {i['score']} | {i['passed']} |")
     L += ["", f"Unwarranted claims (verified while any obligation failed), all traces + injections: "
               f"**{receipt.get('unwarranted_claim_count')}**.", ""]
+    ts = metrics.get("threshold_sensitivity") or {}
+    if ts.get("rows"):
+        L += [f"## Threshold sensitivity ({metrics['split']} split, clean)", "",
+              f"{ts['n_relevant_results']} of {ts['n_results']} results are relevant. Each row re-gates the recorded "
+              "results at one verify threshold. This table is for analysis only: the operating point (marked) was chosen "
+              "on the validation split.", "",
+              "| Verify threshold | Admitted | Relevant admitted | False admissions | False admission rate | Relevant not admitted | False rejection rate |",
+              "|---|---|---|---|---|---|---|"]
+        f = lambda v: "n/a" if v is None else f"{v:.3f}"
+        shown = [r for i, r in enumerate(ts["rows"]) if r["is_operating_point"] or i % 4 == 0]
+        for r in shown:
+            mark = " (operating point)" if r["is_operating_point"] else ""
+            L.append(f"| {r['verify_threshold']:.4f}{mark} | {r['admitted']} | {r['relevant_admitted']} | {r['false_admissions']} | "
+                     f"{f(r['false_admission_rate'])} | {r['relevant_not_admitted']} | {f(r['false_rejection_rate'])} |")
+        L.append("")
     return "\n".join(L)
 
 
@@ -221,8 +276,12 @@ def main(argv=None) -> int:
         ecfg = cfg.get("evaluation", {})
         inj_full = json.loads((run_dir / "injections.json").read_text(encoding="utf-8"))["injections"]
         receipt_for_metrics = dict(receipt, failure_injections=inj_full)
+        from src.calibrate import _grid
+
+        tcfg = cfg.get("policy", {}).get("thresholds", {})
+        grid = _grid(float(tcfg.get("grid_start", 0.15)), float(tcfg.get("grid_stop", 0.40)), float(tcfg.get("grid_step", 0.0025)))
         metrics = compute_metrics(run_dir, receipt_for_metrics, qrels, labels_status,
-                                  [int(k) for k in ecfg.get("k_values", [1, 5, 10])], ecfg.get("split", "test"))
+                                  [int(k) for k in ecfg.get("k_values", [1, 5, 10])], ecfg.get("split", "test"), grid)
         write_json(run_dir / "metrics.json", metrics)
         (run_dir / "summary.md").write_bytes(summary_markdown(metrics, receipt).encode("utf-8"))
     peak = sampler.stop()

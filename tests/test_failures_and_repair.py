@@ -20,6 +20,7 @@ EXPECTED = {
     "corrupt_image": ("defer", "OBL_IMAGE_AVAILABLE", False),
     "missing_embedding_repairable": ("verified", "OBL_EMBEDDING_VALID", True),
     "mismatched_image_metadata": ("defer", "OBL_IMAGE_AVAILABLE", False),
+    "tampered_record_swap": ("defer", "OBL_PAIRING", False),
     "invalid_embedding_nan": ("verified", "OBL_EMBEDDING_VALID", True),
     "invalid_embedding_zero": ("verified", "OBL_EMBEDDING_VALID", True),
 }
@@ -99,3 +100,23 @@ def test_repair_reports_image_restore_failure(make_ctx, dataset, target, tmp_pat
     checks = ctx.checker.check({"query_id": "x"}, target, 0.9)
     out = attempt_repair(target, ctx.dataset, ctx.cache, ctx.encoder, checks)
     assert out["attempted"] and not out["succeeded"] and "no network" in out["reason"]
+
+
+def test_plain_swap_is_caught_by_both_checkers(make_ctx, dataset, query, target):
+    ctx = make_ctx(verify=0.5, suggest=0.1)
+    emb = text_emb_for(ctx.cache, target)
+    res = run_injection("mismatched_image_metadata", ctx, query, emb, target, _clean(ctx, query, target, emb),
+                        other_oid=dataset.object_ids[1])
+    assert {"OBL_IMAGE_AVAILABLE", "OBL_PAIRING"} <= set(res.detected_by)
+
+
+def test_tampered_record_swap_is_caught_only_by_the_consistency_checker(make_ctx, dataset, query, target):
+    ctx = make_ctx(verify=0.5, suggest=0.1)
+    emb = text_emb_for(ctx.cache, target)
+    res = run_injection("tampered_record_swap", ctx, query, emb, target, _clean(ctx, query, target, emb),
+                        other_oid=dataset.object_ids[1])
+    obls = res.record["obligations"]
+    assert res.detected_by == ["OBL_PAIRING"]
+    assert all(v["status"] == "pass" for o, v in obls.items() if o != "OBL_PAIRING")  # evidence checker sees nothing
+    assert res.actual_decision == "defer" and res.passed
+    assert any("verify_pairing: failed" in a for a in res.record["repair"]["actions"])

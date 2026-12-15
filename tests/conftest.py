@@ -75,7 +75,8 @@ def model_free_cfg(tmp_path: Path, injections=None, conditions=None) -> dict:
         "policy": {"thresholds": {"mode": "fixed", "verify": 0.25, "suggest": 0.0}, "repair": {"enabled": True}},
         "failure_injection": {"enabled": True, "injections": injections if injections is not None else
                               ["missing_artist_date", "corrupt_image", "missing_embedding_repairable",
-                               "mismatched_image_metadata", "invalid_embedding_nan", "invalid_embedding_zero"]},
+                               "mismatched_image_metadata", "tampered_record_swap", "invalid_embedding_nan",
+                               "invalid_embedding_zero"]},
         "evaluation": {"split": "test", "k_values": [1, 5], "conditions": conditions if conditions is not None else
                        ["missing_metadata", "corrupted_images"], "condition_fraction": 0.2},
         "output": {"run_dir": str(tmp_path / "run"), "receipt_copy": None},

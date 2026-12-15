@@ -57,7 +57,8 @@ policy:
 
 failure_injection:
   enabled: true
-  injections: [corrupt_image, missing_embedding_repairable, missing_artist_date, adversarial_high_similarity]
+  injections: [corrupt_image, missing_embedding_repairable, missing_artist_date, tampered_record_swap,
+               adversarial_high_similarity]
 
 evaluation:
   enabled: true
