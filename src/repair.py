@@ -5,7 +5,9 @@ Allowed actions (never the network):
      manifest hash and decoding;
   2. if the image is good but the cached embedding is missing/invalid, recompute that single
      embedding with the local model and write it into the *working copy* of the cache.
-The caller re-runs the checker afterwards; repair 'succeeded' means the core obligations pass.
+A pairing failure (the image belongs to a different object) has no local repair: there is no
+trusted local copy to restore from, so the result is deferred.
+The caller re-runs the checkers afterwards; repair 'succeeded' means the core obligations pass.
 """
 from __future__ import annotations
 
@@ -46,6 +48,7 @@ def attempt_repair(oid: int, dataset, cache, encoder, checks: dict[str, dict], m
     img_status = (checks.get("OBL_IMAGE_AVAILABLE") or {}).get("status")
     emb_status = (checks.get("OBL_EMBEDDING_VALID") or {}).get("status")
     score_status = (checks.get("OBL_SCORE_AVAILABLE") or {}).get("status")
+    pairing = checks.get("OBL_PAIRING") or {"status": "pass"}
 
     if img_status != "pass":
         ok, msg, _ = _reread_image(record, max_attempts)
@@ -53,6 +56,11 @@ def attempt_repair(oid: int, dataset, cache, encoder, checks: dict[str, dict], m
         if not ok:
             out["reason"] = f"image cannot be restored locally: {msg}; no network fallback"
             return out
+
+    if img_status == "pass" and pairing.get("status") != "pass":
+        out["actions"].append(f"verify_pairing: failed ({pairing.get('reason', '')})")
+        out["reason"] = "image is not paired with the claimed object; no trusted local copy to restore from"
+        return out
 
     if emb_status != "pass" or score_status != "pass":
         if encoder is None:

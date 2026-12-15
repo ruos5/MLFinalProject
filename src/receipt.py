@@ -9,8 +9,8 @@ from datetime import datetime, timezone
 from importlib import metadata as importlib_metadata
 from pathlib import Path
 
-from src.checkers.evidence_checker import CHECKER_ID, OBLIGATIONS
-from src.gate import DECISIONS, is_unwarranted
+from src.gate import CHECKER_OBLIGATIONS, CORE_OBLIGATIONS, DECISIONS, is_unwarranted
+from src.gate import REQUIRED_OBLIGATIONS as OBLIGATIONS
 from src.runtime import REPO_ROOT, rel, resolve, sha256_file, write_json
 
 PACKAGES = ["torch", "transformers", "numpy", "pillow", "pyyaml", "psutil", "jsonschema", "rank-bm25", "safetensors",
@@ -40,8 +40,8 @@ A3_INTERFACE = {
     "assignment": "A3 (typed claims / evidence obligations)",
     "consumed": ["Typed-claim format: claim_id, claim_type, statement, evidence with provenance, risk tier, "
                  "obligations, checker results, status"],
-    "extended": ["Four claim types (metadata, visual_match, search_result, evidence_completeness) checked by an "
-                 "executable deterministic checker and enforced by the action gate"],
+    "extended": ["Four claim types (metadata, visual_match, search_result, evidence_completeness) checked by two "
+                 "independent executable deterministic checkers and enforced by the action gate"],
     "causal": "not_applicable",
     "causal_reason": "The system ranks artworks by similarity to a text query; it estimates no interventions or "
                      "causal effects, so no causal claims are made or invented.",
@@ -169,7 +169,9 @@ def build_receipt(*, cfg_public: dict, cfg_hash: str, cfg_path: str, run_id: str
         "n_results": len(clean_trace),
         "decision_counts": decision_counts(clean_trace),
         "obligation_counts": obligation_counts(clean_trace),
-        "checkers": [CHECKER_ID],
+        "checkers": list(CHECKER_OBLIGATIONS),
+        "checker_obligations": CHECKER_OBLIGATIONS,
+        "core_obligations": list(CORE_OBLIGATIONS),
         "conditions": conditions,
         "failure_injections": injections,
         "n_failure_injections": len(injections),

@@ -6,6 +6,10 @@
               threshold, but some verification obligation failed or was unknown.
   defer       core evidence is missing/invalid (after repair), or score < suggest threshold.
 
+The required obligations come from two independent checkers: the evidence checker (six
+obligations) and the consistency checker (OBL_PAIRING). An image that does not belong to the
+claimed object is unusable evidence, so OBL_PAIRING is a core obligation.
+
 A high similarity score never overrides a failed check.
 INVARIANT (asserted here and tested): no result is ever 'verified' while any obligation is not 'pass'.
 """
@@ -13,11 +17,13 @@ from __future__ import annotations
 
 import math
 
-from src.checkers.evidence_checker import OBLIGATIONS
+from src.checkers import consistency_checker, evidence_checker
 
 DECISIONS = ("verified", "unverified", "defer")
-REQUIRED_OBLIGATIONS = list(OBLIGATIONS)
-CORE_OBLIGATIONS = ["OBL_IMAGE_AVAILABLE", "OBL_EMBEDDING_VALID", "OBL_SCORE_AVAILABLE"]
+CHECKER_OBLIGATIONS = {evidence_checker.CHECKER_ID: list(evidence_checker.OBLIGATIONS),
+                       consistency_checker.CHECKER_ID: list(consistency_checker.OBLIGATIONS)}
+REQUIRED_OBLIGATIONS = [o for obls in CHECKER_OBLIGATIONS.values() for o in obls]
+CORE_OBLIGATIONS = ["OBL_IMAGE_AVAILABLE", "OBL_EMBEDDING_VALID", "OBL_SCORE_AVAILABLE", "OBL_PAIRING"]
 
 
 class GateInvariantError(AssertionError):

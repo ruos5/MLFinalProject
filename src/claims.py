@@ -16,10 +16,11 @@ CAUSAL_REASON = ("Retrieval ranks artworks by similarity to a text query; no int
 # claim_type -> (risk tier, obligations that must pass for the claim to be 'supported')
 CLAIM_TYPES: dict[str, tuple[str, list[str]]] = {
     "metadata": ("low", ["OBL_META_FIELDS"]),
-    "visual_match": ("high", ["OBL_IMAGE_AVAILABLE", "OBL_EMBEDDING_VALID", "OBL_SCORE_AVAILABLE", "OBL_THRESHOLD"]),
+    "visual_match": ("high", ["OBL_IMAGE_AVAILABLE", "OBL_EMBEDDING_VALID", "OBL_SCORE_AVAILABLE", "OBL_THRESHOLD",
+                              "OBL_PAIRING"]),
     "search_result": ("medium", ["OBL_META_FIELDS", "OBL_IMAGE_AVAILABLE", "OBL_EMBEDDING_VALID",
-                                 "OBL_SCORE_AVAILABLE", "OBL_THRESHOLD", "OBL_CRITERIA"]),
-    "evidence_completeness": ("low", ["OBL_META_FIELDS", "OBL_IMAGE_AVAILABLE", "OBL_EMBEDDING_VALID"]),
+                                 "OBL_SCORE_AVAILABLE", "OBL_THRESHOLD", "OBL_CRITERIA", "OBL_PAIRING"]),
+    "evidence_completeness": ("low", ["OBL_META_FIELDS", "OBL_IMAGE_AVAILABLE", "OBL_EMBEDDING_VALID", "OBL_PAIRING"]),
 }
 RISK_TIERS = ("low", "medium", "high")
 STATUSES = ("supported", "unsupported", "unknown")

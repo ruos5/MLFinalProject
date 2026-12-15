@@ -7,7 +7,8 @@ from dataclasses import dataclass, field
 import numpy as np
 
 from src import gate
-from src.checkers.evidence_checker import OBLIGATIONS, EvidenceChecker
+from src.checkers.consistency_checker import ConsistencyChecker
+from src.checkers.evidence_checker import EvidenceChecker
 from src.claims import build_claims
 from src.repair import attempt_repair
 from src.retrieve import rank, round_score, score_all
@@ -30,10 +31,22 @@ class Context:
     check_timeout_s: float = 10.0
     cache_hash: str | None = None
     checker: EvidenceChecker = field(init=False)
+    consistency: ConsistencyChecker = field(init=False)
 
     def __post_init__(self):
         self.checker = EvidenceChecker(self.dataset, self.cache, self.identity, self.required_fields,
                                        self.verify_threshold, self.norm_tol, self.check_timeout_s)
+        self.consistency = ConsistencyChecker(self.dataset, self.check_timeout_s)
+
+    def check(self, query: dict, oid: int, score: float | None) -> dict[str, dict]:
+        """Run both independent checkers and return every required obligation, in gate order."""
+        out = dict(self.checker.check(query, oid, score))
+        out.update(self.consistency.check(query, oid, score))
+        return {o: out[o] for o in gate.REQUIRED_OBLIGATIONS}
+
+    def invalidate(self, oid: int) -> None:
+        self.checker.invalidate(oid)
+        self.consistency.invalidate(oid)
 
     def derive(self, dataset=None, cache=None) -> "Context":
         """New context over a derived dataset view and/or cache copy (fresh checker memo)."""
@@ -59,15 +72,15 @@ def evaluate_result(ctx: Context, query: dict, text_emb, oid: int, rank_pos: int
                     score: float | None, condition: str = "clean") -> dict:
     oid = int(oid)
     score_initial = score
-    checks = ctx.checker.check(query, oid, score)
+    checks = ctx.check(query, oid, score)
     repair = {"attempted": False, "succeeded": None, "actions": [], "reason": ""}
     checks_before = None
     if ctx.repair_enabled and any(checks[o]["status"] != "pass" for o in gate.CORE_OBLIGATIONS):
         checks_before = checks
         repair = attempt_repair(oid, ctx.dataset, ctx.cache, ctx.encoder, checks, ctx.repair_max_attempts, ctx.norm_tol)
-        ctx.checker.invalidate(oid)
+        ctx.invalidate(oid)
         score = _score_one(ctx, text_emb, oid)
-        checks = ctx.checker.check(query, oid, score)
+        checks = ctx.check(query, oid, score)
         repair["succeeded"] = all(checks[o]["status"] == "pass" for o in gate.CORE_OBLIGATIONS)
     g = gate.decide(checks, score, ctx.suggest_threshold)
     meta = ctx.dataset.load_metadata(oid)
@@ -119,7 +132,7 @@ def replay_decision(record: dict) -> str:
     The threshold obligation is re-derived from the recorded score and thresholds; all other
     obligations are taken from the recorded checker output.
     """
-    checks = {o: dict(record["obligations"].get(o) or {"status": "unknown"}) for o in OBLIGATIONS}
+    checks = {o: dict(record["obligations"].get(o) or {"status": "unknown"}) for o in gate.REQUIRED_OBLIGATIONS}
     s = record.get("score")
     vt = record["thresholds"]["verify"]
     if s is None or not math.isfinite(float(s)):

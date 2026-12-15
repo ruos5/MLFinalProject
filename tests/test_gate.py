@@ -6,7 +6,8 @@ import itertools
 import pytest
 
 from src import gate
-from src.checkers.evidence_checker import OBLIGATIONS
+
+OBLIGATIONS = gate.REQUIRED_OBLIGATIONS  # six from the evidence checker + OBL_PAIRING from the consistency checker
 
 
 def _all_pass():
