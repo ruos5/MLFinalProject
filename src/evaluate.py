@@ -158,8 +158,13 @@ def compute_metrics(run_dir, receipt: dict, qrels: dict, labels_status: str, k_v
     return {
         "split": split,
         "labels_status": labels_status,
-        "labels_note": ("DRAFT labels (source=draft_auto, pooled from CLIP and BM25 top-10): metrics are provisional "
-                        "and biased toward the two systems" if labels_status == "draft" else "manual labels"),
+        "labels_note": {
+            "draft": "DRAFT labels (source=draft_auto, pooled from CLIP and BM25 top-10): metrics are provisional "
+                     "and biased toward the two systems",
+            "mixed": "MIXED labels: queries with manual labels use only those; the remaining queries use DRAFT "
+                     "labels (source=draft_auto). See labels_detail in the receipt for the per-split counts",
+            "manual": "manual labels",
+        }.get(labels_status, "no labels"),
         "unjudged_policy": "unjudged results count as non-relevant",
         "k_values": k_values,
         "conditions": conditions,

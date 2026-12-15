@@ -30,6 +30,21 @@ def _set_affinity(n: int | None) -> list[int] | None:
         return None
 
 
+def _labels_detail(src: dict, queries: list[dict]) -> dict:
+    """Label source per split, for the receipt (paths made repo-relative)."""
+    by_split: dict[str, dict[str, int]] = {}
+    manual_q = set(src["manual_queries"])
+    for q in queries:
+        d = by_split.setdefault(q.get("split") or "none", {"manual": 0, "draft": 0})
+        d["manual" if q["query_id"] in manual_q else "draft"] += 1
+    return {"labels_status": src["labels_status"],
+            "rule": "a query with any manual label uses only its manual labels; other queries use the draft pool",
+            "manual_path": rel(src["manual_path"]) if src["manual_path"] else "",
+            "draft_path": rel(src["draft_path"]) if src["draft_path"] else "",
+            "n_manual_pairs": src["n_manual_pairs"], "n_draft_pairs_used": src["n_draft_pairs_used"],
+            "queries_by_split_and_source": dict(sorted(by_split.items()))}
+
+
 def _qmap(queries):
     return {q["query_id"]: q for q in queries}
 
@@ -46,7 +61,7 @@ def run_pipeline(cfg: dict, device: str = "cpu", encoder=None, copy_receipt: boo
     from src.failures import run_injections
     from src.pipeline import Context, replay_trace, retrieve_clip, run_queries
     from src.profiling import PeakRSSSampler, StageTimer, machine_info
-    from src.queries import load_qrels, load_queries
+    from src.queries import label_sources, load_qrels, load_queries
     from src.receipt import artifact_hashes, build_compute, build_receipt, git_info, write_receipt
 
     device = resolve_device(device)
@@ -70,6 +85,7 @@ def run_pipeline(cfg: dict, device: str = "cpu", encoder=None, copy_receipt: boo
                 "the full set must be fetched once with: python scripts/fetch_data.py")
         queries = load_queries(cfg["queries"]["path"], cfg["queries"].get("query_ids"), cfg["queries"].get("splits"))
         qrels, labels_status, labels_path = load_qrels(cfg.get("labels", {}))
+        labels_detail = label_sources(cfg.get("labels", {}))
     log(f"[run] dataset {len(dataset)} objects ({dataset.dataset_hash[:12]}), {len(queries)} queries, labels={labels_status}")
 
     with timer.stage("load_model"):
@@ -177,8 +193,7 @@ def run_pipeline(cfg: dict, device: str = "cpu", encoder=None, copy_receipt: boo
     art = [cfg["data"]["manifest"], cfg["queries"]["path"], run_dir / "trace.jsonl", run_dir / "bm25_run.jsonl",
            run_dir / "injections.json", run_dir / "compute.json", cache.dir / "image_embeds.npy",
            cache.dir / "image_index.json", cache.dir / "cache_meta.json"]
-    if labels_path:
-        art.append(labels_path)
+    art += [p for p in (labels_detail["manual_path"], labels_detail["draft_path"]) if p]
     if mode in ("calibrate", "file"):
         art.append(tcfg["file"])
     for c in cond_out.values():
@@ -194,6 +209,7 @@ def run_pipeline(cfg: dict, device: str = "cpu", encoder=None, copy_receipt: boo
         stages=timer.stages, total_s=total, peak_mb=peak, artifacts=artifact_hashes(art), git=git, replay=replay,
         compute=compute)
     receipt["run_dir"] = rel(run_dir)
+    receipt["labels_detail"] = _labels_detail(labels_detail, queries)
     receipt["peak_memory_mb_by_process"] = {"run": peak}
     receipt["evaluation"] = {"ran": False}
     receipt["compute_path"] = rel(run_dir / "compute.json")
