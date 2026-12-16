@@ -89,10 +89,10 @@ pinned to 4 CPUs. The source files are `experiments/*/compute.json` and
 
 | Run | Wall-clock | Peak RSS |
 |---|---|---|
-| Full `config/cpu.yaml` baseline, cold: 300 images embedded, 41 queries, 4 conditions, 9 injections, evaluation | **20.4 s** (14.4 s of it image embedding) | **907 MB** |
-| `src.evaluate` on existing run outputs | 0.13 s (2.6 s including interpreter start-up) | 318 MB |
-| Smoke run (`config/smoke.yaml`) | **1.9 s** (4.3 s including interpreter start-up) | **847 MB** |
-| `pytest -q` (112 tests) | 6.7 s | – |
+| Full `config/cpu.yaml` baseline, cold: 300 images embedded, 41 queries, 4 conditions, 9 injections, evaluation | **20.5 s** (14.6 s of it image embedding) | **907 MB** |
+| `src.evaluate` on existing run outputs | 0.12 s (2.3 s including interpreter start-up) | 318 MB |
+| Smoke run (`config/smoke.yaml`) | **1.7 s** (4.0 s including interpreter start-up) | **848 MB** |
+| `pytest -q` (117 tests) | 6.0 s | – |
 
 The limits are 4 h and 16 GB for the baseline and 2 CPU-hours for the evaluator.
 `bash scripts/regenerate_evidence.sh` reproduces these runs and rewrites the two logs. See
@@ -163,10 +163,29 @@ docs/REPRODUCIBILITY.md                reproducibility appendix
 | `OBL_META_FIELDS` | evidence | the required fields are non-empty, and the metadata file's SHA-256 matches `dataset.json` |
 | `OBL_IMAGE_AVAILABLE` | evidence | the image exists, its SHA-256 matches the manifest, and it decodes with Pillow |
 | `OBL_EMBEDDING_VALID` | evidence | a cached vector exists with dimension 512, finite values and a norm of about 1, and the cache sidecar's model and dataset hashes match |
-| `OBL_SCORE_AVAILABLE` | evidence | the cosine score is finite |
-| `OBL_THRESHOLD` | evidence | score ≥ verify threshold (calibrated on val, then fixed) |
+| `OBL_SCORE_AVAILABLE` | evidence | the score is finite |
+| `OBL_THRESHOLD` | evidence | centered score ≥ verify threshold (calibrated on val, then fixed) |
 | `OBL_CRITERIA` | evidence | every `required_criteria` of the query holds in the record (a missing field gives `unknown`, which counts as fail) |
 | `OBL_PAIRING` | consistency | the image bytes on disk belong to the claimed objectID in a reverse index (hash to objectID) built from the whole frozen manifest, and the metadata record is for the same objectID (`unknown` when ownership cannot be established) |
+
+**What the thresholded score is.** Raw CLIP cosine scores sit on a different level for every query,
+so one threshold does not transfer between queries. With `policy.thresholds.score_centering: true`
+the score is `cosine(image, text) - dot(center, text)`, where `center` is the mean image embedding
+of the 300-object calibration collection. It measures how far an image stands above that query's
+average image. The offset is constant per query, so rankings and retrieval metrics are unchanged.
+The center vector is saved in `artifacts/calibration/thresholds.json` next to the thresholds that
+were calibrated for it, and the smoke config reads both from that file. This choice was made on the
+validation queries only (leave-one-query-out), then run once on test.
+
+| Test split, draft labels | Raw cosine (verify 0.3425) | Centered score (verify 0.14) |
+|---|---|---|
+| Results labeled verified | 4 of 260 | 26 of 260 |
+| Relevant results verified | 3 of 66 | 19 of 66 |
+| False admission rate | 0.25 (1 of 4) | 0.27 (7 of 26) |
+| False rejection rate | 0.955 | 0.712 |
+| Queries with at least one verified result | 1 of 26 | 11 of 26 |
+
+The false admission rate on test is above the 0.20 target that the threshold met on val (0.18).
 
 **Why two checkers.** The evidence checker compares each file with the hash that the claimed
 object's own record expects. The consistency checker never reads that expected hash. It hashes the

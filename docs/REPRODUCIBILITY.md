@@ -101,6 +101,7 @@ any of these differs.
 | Ranking ties | Scores are rounded to 6 decimals and ties break by objectID |
 | Data splits | The val/test split of the queries is fixed by seed in `queries.jsonl` |
 | Thresholds | Chosen by a fixed grid rule on val only, then held fixed for test |
+| Score centering | The center vector is the mean of the 300 cached image embeddings. It is stored with the thresholds in `artifacts/calibration/thresholds.json` (SHA-256 recorded in the receipt) |
 | Failure injections and conditions | Targets and affected objects are chosen by seeded, sorted rules |
 
 Two runs of the same config produce byte-identical traces, BM25 runs, injection records,
@@ -139,10 +140,10 @@ thread. Sources: `experiments/*/compute.json` and the two logs.
 
 | Run | Wall-clock | Peak RSS |
 |---|---|---|
-| Full `config/cpu.yaml` baseline, cold (300 images embedded, 41 queries, 4 conditions, 9 injections, evaluation) | 20.4 s, of which 14.4 s is image embedding | 907 MB |
-| `src.evaluate` on existing run outputs | 0.13 s (2.6 s with interpreter start-up) | 318 MB |
-| Smoke run | 1.9 s (4.3 s with interpreter start-up) | 847 MB |
-| `pytest -q` (112 tests) | 6.7 s | not measured |
+| Full `config/cpu.yaml` baseline, cold (300 images embedded, 41 queries, 4 conditions, 9 injections, evaluation) | 20.5 s, of which 14.6 s is image embedding | 907 MB |
+| `src.evaluate` on existing run outputs | 0.12 s (2.3 s with interpreter start-up) | 318 MB |
+| Smoke run | 1.7 s (4.0 s with interpreter start-up) | 848 MB |
+| `pytest -q` (117 tests) | 6.0 s | not measured |
 
 The limits are 4 hours on 4 CPU cores with 16 GB RAM for the baseline and 2 CPU hours for the
 evaluator.
