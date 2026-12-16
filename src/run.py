@@ -11,8 +11,10 @@ import json
 import sys
 from pathlib import Path
 
-from src.runtime import (enforce_offline, read_jsonl, rel, resolve, resolve_device, set_determinism, sha256_file,
-                         write_json, write_jsonl)
+import numpy as np
+
+from src.runtime import (enforce_offline, read_jsonl, rel, resolve, resolve_device, set_determinism, sha256_bytes,
+                         sha256_file, write_json, write_jsonl)
 
 
 def _set_affinity(n: int | None) -> list[int] | None:
@@ -45,6 +47,18 @@ def _labels_detail(src: dict, queries: list[dict]) -> dict:
             "queries_by_split_and_source": dict(sorted(by_split.items()))}
 
 
+def _score_spec(center, n_objects: int) -> dict:
+    """What the thresholded score is. The center vector is stored with the thresholds it belongs to."""
+    if center is None:
+        return {"mode": "cosine", "definition": "cosine(image embedding, text embedding)"}
+    vals = [float(x) for x in center]
+    return {"mode": "centered",
+            "definition": "cosine(image, text) - dot(center, text); center = mean image embedding of the "
+                          "calibration collection, so the score is the margin over that query's average image",
+            "center_n_objects": int(n_objects), "center_dim": len(vals),
+            "center_sha256": sha256_bytes(np.asarray(center, dtype="<f4").tobytes()), "center": vals}
+
+
 def _qmap(queries):
     return {q["query_id"]: q for q in queries}
 
@@ -60,6 +74,7 @@ def run_pipeline(cfg: dict, device: str = "cpu", encoder=None, copy_receipt: boo
     from src.embed import ClipEncoder, build_or_load_cache
     from src.failures import run_injections
     from src.pipeline import Context, replay_trace, retrieve_clip, run_queries
+    from src.retrieve import collection_center
     from src.profiling import PeakRSSSampler, StageTimer, machine_info
     from src.queries import label_sources, load_qrels, load_queries
     from src.receipt import artifact_hashes, build_compute, build_receipt, git_info, write_receipt
@@ -119,19 +134,26 @@ def run_pipeline(cfg: dict, device: str = "cpu", encoder=None, copy_receipt: boo
 
     with timer.stage("calibrate"):
         mode = tcfg["mode"]
+        center = None
         if mode == "calibrate":
-            probe = Context(dataset, cache, encoder, identity, verify_threshold=1.0, suggest_threshold=1.0, **common)
+            if tcfg.get("score_centering", False):
+                center = collection_center(cache, dataset.object_ids)
+            probe = Context(dataset, cache, encoder, identity, verify_threshold=1.0, suggest_threshold=1.0,
+                            score_center=center, **common)
             val = [q for q in queries if q.get("split") == tcfg.get("split", "val")]
             val_results = [(q["query_id"], oid, s) for q in val for oid, s in retrieve_clip(probe, text_embs[q["query_id"]])]
             th = calibrate(val_results, qrels, tcfg, labels_status)
             th["dataset_hash"] = dataset.dataset_hash
             th["model_weight_sha256"] = identity["weight_sha256"]
+            th["score"] = _score_spec(center, len(dataset))
             write_json(tcfg["file"], th)
         elif mode == "file":
             p = resolve(tcfg["file"])
             if not p.exists():
                 raise FileNotFoundError(f"threshold file {tcfg['file']} not found (produced by the cpu.yaml calibration run)")
             th = json.loads(p.read_text(encoding="utf-8"))
+            if (th.get("score") or {}).get("mode") == "centered":   # thresholds only hold for the scores they were set on
+                center = np.asarray(th["score"]["center"], dtype=np.float32)
         elif mode == "fixed":
             th = {"verify_threshold": float(tcfg["verify"]), "suggest_threshold": float(tcfg["suggest"]),
                   "rule": {"description": "fixed in config"}}
@@ -141,7 +163,8 @@ def run_pipeline(cfg: dict, device: str = "cpu", encoder=None, copy_receipt: boo
         if suggest_t > verify_t:
             raise ValueError("suggest_threshold must be <= verify_threshold")
     log(f"[run] thresholds ({mode}): verify={verify_t} suggest={suggest_t}")
-    ctx = Context(dataset, cache, encoder, identity, verify_threshold=verify_t, suggest_threshold=suggest_t, **common)
+    ctx = Context(dataset, cache, encoder, identity, verify_threshold=verify_t, suggest_threshold=suggest_t,
+                  score_center=center, **common)
 
     with timer.stage("retrieve_and_gate"):
         trace, bm25_runs = run_queries(ctx, queries, text_embs, bm25, condition="clean")
@@ -200,7 +223,8 @@ def run_pipeline(cfg: dict, device: str = "cpu", encoder=None, copy_receipt: boo
         art += [c["trace"], c["bm25_run"], c["info"]]
     thresholds = {"mode": mode, "verify_threshold": verify_t, "suggest_threshold": suggest_t,
                   "source": tcfg.get("file") if mode != "fixed" else "config",
-                  "calibration_split": th.get("split"), "rule": (th.get("rule") or {}).get("description")}
+                  "calibration_split": th.get("split"), "rule": (th.get("rule") or {}).get("description"),
+                  "score": {k: v for k, v in (th.get("score") or {"mode": "cosine"}).items() if k != "center"}}
     receipt = build_receipt(
         cfg_public=public_config(cfg), cfg_hash=cfg_hash, cfg_path=cfg.get("_config_path", ""), run_id=run_id,
         device=device, num_threads=threads, dataset=dataset, model_identity=identity, cache=cache, cache_info=cache_info,

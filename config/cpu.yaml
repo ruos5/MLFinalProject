@@ -49,8 +49,9 @@ policy:
     mode: calibrate                              # A2: chosen on val only, then held fixed for test
     split: val
     file: artifacts/calibration/thresholds.json
-    grid_start: 0.15
-    grid_stop: 0.40
+    score_centering: true                        # threshold the margin over the query's average image, not raw cosine
+    grid_start: 0.0                              # grid is in centered-score units
+    grid_stop: 0.25
     grid_step: 0.0025
     target_false_admission_rate: 0.2
     min_admissions: 5

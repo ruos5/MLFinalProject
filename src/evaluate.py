@@ -182,7 +182,9 @@ def summary_markdown(metrics: dict, receipt: dict) -> str:
          f"Split: **{metrics['split']}**. Labels: **{metrics['labels_status']}**. {metrics['labels_note']}. "
          f"{metrics['unjudged_policy'].capitalize()}.",
          f"Thresholds (calibrated on val, fixed for test): verify = {receipt['thresholds']['verify_threshold']}, "
-         f"suggest = {receipt['thresholds']['suggest_threshold']}.", "",
+         f"suggest = {receipt['thresholds']['suggest_threshold']}.",
+         f"Thresholded score ({(receipt['thresholds'].get('score') or {}).get('mode', 'cosine')}): "
+         f"{(receipt['thresholds'].get('score') or {}).get('definition', 'cosine(image embedding, text embedding)')}.", "",
          "## Task performance (retrieval)", "",
          "| Condition | System | " + " | ".join(f"Recall@{k}" for k in ks) + " | MRR | Queries |",
          "|---|---|" + "---|" * (len(ks) + 2)]

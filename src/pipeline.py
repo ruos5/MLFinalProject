@@ -11,7 +11,7 @@ from src.checkers.consistency_checker import ConsistencyChecker
 from src.checkers.evidence_checker import EvidenceChecker
 from src.claims import build_claims
 from src.repair import attempt_repair
-from src.retrieve import rank, round_score, score_all
+from src.retrieve import center_offset, rank, round_score, score_all
 
 
 @dataclass
@@ -30,6 +30,7 @@ class Context:
     norm_tol: float = 1e-3
     check_timeout_s: float = 10.0
     cache_hash: str | None = None
+    score_center: np.ndarray | None = None      # reference mean image embedding; None = raw cosine scores
     checker: EvidenceChecker = field(init=False)
     consistency: ConsistencyChecker = field(init=False)
 
@@ -53,7 +54,7 @@ class Context:
         return Context(dataset or self.dataset, cache or self.cache, self.encoder, self.identity,
                        self.required_fields, self.verify_threshold, self.suggest_threshold, self.top_k,
                        self.decimals, self.repair_enabled, self.repair_max_attempts, self.norm_tol,
-                       self.check_timeout_s, self.cache_hash)
+                       self.check_timeout_s, self.cache_hash, self.score_center)
 
     @property
     def thresholds(self) -> dict:
@@ -65,7 +66,8 @@ def _score_one(ctx: Context, text_emb, oid: int) -> float | None:
     if v is None:
         return None
     with np.errstate(invalid="ignore"):
-        return round_score(float(np.dot(v.astype(np.float32), np.asarray(text_emb, np.float32))), ctx.decimals)
+        raw = float(np.dot(v.astype(np.float32), np.asarray(text_emb, np.float32)))
+    return round_score(raw - center_offset(text_emb, ctx.score_center), ctx.decimals)
 
 
 def evaluate_result(ctx: Context, query: dict, text_emb, oid: int, rank_pos: int | None,
@@ -107,6 +109,9 @@ def evaluate_result(ctx: Context, query: dict, text_emb, oid: int, rank_pos: int
 
 def retrieve_clip(ctx: Context, text_emb, top_k: int | None = None) -> list[tuple[int, float | None]]:
     scores = score_all(text_emb, ctx.cache, ctx.dataset.object_ids)
+    off = center_offset(text_emb, ctx.score_center)
+    if off:
+        scores = {oid: (None if s is None else s - off) for oid, s in scores.items()}
     return rank(scores, top_k if top_k is not None else ctx.top_k, ctx.decimals)
 
 
