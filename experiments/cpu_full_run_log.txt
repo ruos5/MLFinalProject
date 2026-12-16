@@ -1,31 +1,31 @@
 # Full config/cpu.yaml baseline, COLD: embedding cache deleted first, so all 300 image embeddings are recomputed
-# 2026-12-15T05:24:46Z  commit e546a11  Python 3.11.9
+# 2026-12-16T08:03:24Z  commit d66c81d  Python 3.11.9
 $ rm -rf artifacts/embeddings/clip-vit-b32/met300
 $ python -m src.evaluate --config config/cpu.yaml --device cpu --rerun
 [evaluate] running pipeline first (--rerun)
-[run] artwork-search-cpu-6f4b95de device=cpu threads=4 affinity=[0, 1, 2, 3]
+[run] artwork-search-cpu-efa78bdc device=cpu threads=4 affinity=[0, 1, 2, 3]
 [run] dataset 300 objects (5702978858f8), 41 queries, labels=draft
 [run] embedding cache built: no valid cache on disk
-[run] thresholds (calibrate): verify=0.3425 suggest=0.28
+[run] thresholds (calibrate): verify=0.14 suggest=0.085
 [run] condition missing_metadata: 260 results
 [run] condition corrupted_images: 260 results
 [run] condition shifted_queries: 260 results
 [run] condition adversarial: 20 results
-[run] injection missing_artist_date            target=203342 expected=unverified actual=unverified detected_by=['OBL_META_FIELDS'] repair=False/None passed=True
-[run] injection corrupt_image                  target=203342 expected=defer      actual=defer      detected_by=['OBL_IMAGE_AVAILABLE', 'OBL_PAIRING'] repair=True/False passed=True
-[run] injection missing_embedding_repairable   target=203342 expected=verified   actual=verified   detected_by=['OBL_EMBEDDING_VALID', 'OBL_SCORE_AVAILABLE', 'OBL_THRESHOLD'] repair=True/True passed=True
-[run] injection mismatched_image_metadata      target=203342 expected=defer      actual=defer      detected_by=['OBL_IMAGE_AVAILABLE', 'OBL_PAIRING'] repair=True/False passed=True
-[run] injection tampered_record_swap           target=203342 expected=defer      actual=defer      detected_by=['OBL_PAIRING'] repair=True/False passed=True
-[run] injection invalid_embedding_nan          target=203342 expected=verified   actual=verified   detected_by=['OBL_EMBEDDING_VALID', 'OBL_SCORE_AVAILABLE', 'OBL_THRESHOLD'] repair=True/True passed=True
-[run] injection invalid_embedding_zero         target=203342 expected=verified   actual=verified   detected_by=['OBL_EMBEDDING_VALID', 'OBL_THRESHOLD'] repair=True/True passed=True
-[run] injection adversarial_high_similarity    target=436140 expected=unverified actual=unverified detected_by=['OBL_CRITERIA', 'OBL_THRESHOLD'] repair=False/None passed=True
+[run] injection missing_artist_date            target=196465 expected=unverified actual=unverified detected_by=['OBL_META_FIELDS'] repair=False/None passed=True
+[run] injection corrupt_image                  target=196465 expected=defer      actual=defer      detected_by=['OBL_IMAGE_AVAILABLE', 'OBL_PAIRING'] repair=True/False passed=True
+[run] injection missing_embedding_repairable   target=196465 expected=verified   actual=verified   detected_by=['OBL_EMBEDDING_VALID', 'OBL_SCORE_AVAILABLE', 'OBL_THRESHOLD'] repair=True/True passed=True
+[run] injection mismatched_image_metadata      target=196465 expected=defer      actual=defer      detected_by=['OBL_IMAGE_AVAILABLE', 'OBL_PAIRING'] repair=True/False passed=True
+[run] injection tampered_record_swap           target=196465 expected=defer      actual=defer      detected_by=['OBL_PAIRING'] repair=True/False passed=True
+[run] injection invalid_embedding_nan          target=196465 expected=verified   actual=verified   detected_by=['OBL_EMBEDDING_VALID', 'OBL_SCORE_AVAILABLE', 'OBL_THRESHOLD'] repair=True/True passed=True
+[run] injection invalid_embedding_zero         target=196465 expected=verified   actual=verified   detected_by=['OBL_EMBEDDING_VALID', 'OBL_THRESHOLD'] repair=True/True passed=True
+[run] injection adversarial_high_similarity    target=436140 expected=unverified actual=unverified detected_by=['OBL_CRITERIA'] repair=False/None passed=True
 [run] injection adversarial_high_similarity    target=196465 expected=unverified actual=unverified detected_by=['OBL_CRITERIA'] repair=False/None passed=True
-[run] decisions {'verified': 14, 'unverified': 242, 'defer': 154}  injections passed 9/9  unwarranted=0  runtime=20.3s  peak_rss=907MB
+[run] decisions {'verified': 48, 'unverified': 251, 'defer': 111}  injections passed 9/9  unwarranted=0  runtime=20.5s  peak_rss=908MB
 [run] wrote experiments/cpu/receipt.json
 [evaluate] clean/test clip: R@1=0.4153  R@5=0.754  R@10=0.9487  MRR=0.9533  (n=25)
 [evaluate] clean/test bm25: R@1=0.3553  R@5=0.71  R@10=0.8673  MRR=0.8867  (n=25)
-[evaluate] policy: decisions={'verified': 4, 'unverified': 151, 'defer': 105} FAR=0.25 FRR=0.9545 unnecessary_deferral=0.1364 coverage=1.0
+[evaluate] policy: decisions={'verified': 26, 'unverified': 168, 'defer': 66} FAR=0.2692 FRR=0.7121 unnecessary_deferral=0.0758 coverage=1.0
 [evaluate] injections: detection_rate=1.0 passed=9/9 repair=3/6  unwarranted_total=0
-[evaluate] labels=draft; wrote experiments/cpu/metrics.json, experiments/cpu/summary.md; receipt -> experiments/receipt.json  (evaluate 0.14s, peak 907MB)
-[exit code: 0] [wall time incl. interpreter start-up: 23101 ms]
+[evaluate] labels=draft; wrote experiments/cpu/metrics.json, experiments/cpu/summary.md; receipt -> experiments/receipt.json  (evaluate 0.12s, peak 908MB)
+[exit code: 0] [wall time incl. interpreter start-up: 23254 ms]
 

@@ -17,7 +17,7 @@
       "failure_id": "missing_artist_date",
       "notes": [],
       "passed": true,
-      "query_id": "q10",
+      "query_id": "q04",
       "record": {
         "adversarial": false,
         "claims": [
@@ -26,64 +26,64 @@
             "causal_reason": "Retrieval ranks artworks by similarity to a text query; no intervention or causal relationship is estimated or claimed.",
             "checker_results": {
               "OBL_META_FIELDS": {
-                "reason": "missing/empty fields: artistDisplayName,objectDate; metadata hash mismatch (manifest c42cd1c857c0, file c75c6e7ae36a)",
+                "reason": "missing/empty fields: artistDisplayName,objectDate; metadata hash mismatch (manifest 59c133e38bae, file 81c88911792b)",
                 "status": "fail"
               }
             },
-            "claim_id": "q10:203342:metadata",
+            "claim_id": "q04:196465:metadata",
             "claim_type": "metadata",
             "evidence": [
               {
                 "field": "title",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "<injected-copy>/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "<injected-copy>/196465.json",
                 "source_type": "museum_record",
-                "value": "Dancers"
+                "value": "Spanish Dancer (First State)"
               },
               {
                 "field": "artistDisplayName",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "<injected-copy>/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "<injected-copy>/196465.json",
                 "source_type": "museum_record",
                 "value": ""
               },
               {
                 "field": "objectDate",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "<injected-copy>/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "<injected-copy>/196465.json",
                 "source_type": "museum_record",
                 "value": ""
               },
               {
                 "field": "classification",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "<injected-copy>/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "<injected-copy>/196465.json",
                 "source_type": "museum_record",
-                "value": "Ceramics-Porcelain"
+                "value": "Sculpture-Bronze"
               },
               {
                 "field": "department",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "<injected-copy>/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "<injected-copy>/196465.json",
                 "source_type": "museum_record",
                 "value": "European Sculpture and Decorative Arts"
               },
               {
                 "field": "medium",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "<injected-copy>/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "<injected-copy>/196465.json",
                 "source_type": "museum_record",
-                "value": "Soft-paste porcelain"
+                "value": "Bronze"
               }
             ],
-            "object_id": 203342,
+            "object_id": 196465,
             "obligations": [
               "OBL_META_FIELDS"
             ],
-            "query_id": "q10",
+            "query_id": "q04",
             "risk_tier": "low",
             "score": null,
-            "statement": "Object 203342 is 'Dancers' by [unknown], dated [unknown], per the museum record.",
+            "statement": "Object 196465 is 'Spanish Dancer (First State)' by [unknown], dated [unknown], per the museum record.",
             "status": "unsupported"
           },
           {
@@ -99,25 +99,25 @@
                 "status": "pass"
               },
               "OBL_PAIRING": {
-                "reason": "image bytes belong to object 203342 in the manifest index; metadata record is for object 203342",
+                "reason": "image bytes belong to object 196465 in the manifest index; metadata record is for object 196465",
                 "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
-                "reason": "score 0.384186",
+                "reason": "score 0.203251",
                 "status": "pass"
               },
               "OBL_THRESHOLD": {
-                "reason": "score 0.384186 >= verify threshold 0.3425",
+                "reason": "score 0.203251 >= verify threshold 0.1400",
                 "status": "pass"
               }
             },
-            "claim_id": "q10:203342:visual_match",
+            "claim_id": "q04:196465:visual_match",
             "claim_type": "visual_match",
             "evidence": [
               {
                 "field": "image",
-                "hash": "97a1fc8b8d078d56f9b7d3ec5e5853e7be79b175483019bcbae4627903ce3007",
-                "source": "data/raw/images/203342.jpg",
+                "hash": "d2e40747512109f38efc6a1f9c7dc872a4704e70e439a1a8cfc7a269edb9a104",
+                "source": "data/raw/images/196465.jpg",
                 "source_type": "image_file",
                 "value": null
               },
@@ -133,17 +133,17 @@
                 "hash": null,
                 "source": "clip-vit-b32",
                 "source_type": "model_score",
-                "value": 0.384186
+                "value": 0.203251
               },
               {
                 "field": "text",
                 "hash": null,
-                "source": "q10",
+                "source": "q04",
                 "source_type": "query",
-                "value": "a porcelain figurine of a dancing couple"
+                "value": "a bronze sculpture of a dancing woman"
               }
             ],
-            "object_id": 203342,
+            "object_id": 196465,
             "obligations": [
               "OBL_IMAGE_AVAILABLE",
               "OBL_EMBEDDING_VALID",
@@ -151,10 +151,10 @@
               "OBL_THRESHOLD",
               "OBL_PAIRING"
             ],
-            "query_id": "q10",
+            "query_id": "q04",
             "risk_tier": "high",
-            "score": 0.384186,
-            "statement": "The image of object 203342 appears relevant to query q10 (CLIP cosine similarity). A high similarity score does not prove any specific subject, object or colour is depicted.",
+            "score": 0.203251,
+            "statement": "The image of object 196465 appears relevant to query q04 (CLIP cosine similarity). A high similarity score does not prove any specific subject, object or colour is depicted.",
             "status": "supported"
           },
           {
@@ -162,7 +162,7 @@
             "causal_reason": "Retrieval ranks artworks by similarity to a text query; no intervention or causal relationship is estimated or claimed.",
             "checker_results": {
               "OBL_CRITERIA": {
-                "reason": "classification: want 'Ceramics' in ['Ceramics-Porcelain', 'Group']",
+                "reason": "medium: want 'Bronze' in ['Bronze']",
                 "status": "pass"
               },
               "OBL_EMBEDDING_VALID": {
@@ -174,99 +174,99 @@
                 "status": "pass"
               },
               "OBL_META_FIELDS": {
-                "reason": "missing/empty fields: artistDisplayName,objectDate; metadata hash mismatch (manifest c42cd1c857c0, file c75c6e7ae36a)",
+                "reason": "missing/empty fields: artistDisplayName,objectDate; metadata hash mismatch (manifest 59c133e38bae, file 81c88911792b)",
                 "status": "fail"
               },
               "OBL_PAIRING": {
-                "reason": "image bytes belong to object 203342 in the manifest index; metadata record is for object 203342",
+                "reason": "image bytes belong to object 196465 in the manifest index; metadata record is for object 196465",
                 "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
-                "reason": "score 0.384186",
+                "reason": "score 0.203251",
                 "status": "pass"
               },
               "OBL_THRESHOLD": {
-                "reason": "score 0.384186 >= verify threshold 0.3425",
+                "reason": "score 0.203251 >= verify threshold 0.1400",
                 "status": "pass"
               }
             },
-            "claim_id": "q10:203342:search_result",
+            "claim_id": "q04:196465:search_result",
             "claim_type": "search_result",
             "evidence": [
               {
                 "field": "required_criteria",
                 "hash": null,
-                "source": "q10",
+                "source": "q04",
                 "source_type": "query",
                 "value": {
-                  "classification": "Ceramics"
+                  "medium_contains": "Bronze"
                 }
               },
               {
                 "field": "classification",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "<injected-copy>/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "<injected-copy>/196465.json",
                 "source_type": "museum_record",
-                "value": "Ceramics-Porcelain"
+                "value": "Sculpture-Bronze"
               },
               {
                 "field": "objectName",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "<injected-copy>/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "<injected-copy>/196465.json",
                 "source_type": "museum_record",
-                "value": "Group"
+                "value": "Statuette"
               },
               {
                 "field": "objectBeginDate",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "<injected-copy>/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "<injected-copy>/196465.json",
                 "source_type": "museum_record",
-                "value": 1750
+                "value": 1879
               },
               {
                 "field": "objectEndDate",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "<injected-copy>/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "<injected-copy>/196465.json",
                 "source_type": "museum_record",
-                "value": 1760
+                "value": 1920
               },
               {
                 "field": "artistDisplayName",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "<injected-copy>/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "<injected-copy>/196465.json",
                 "source_type": "museum_record",
                 "value": ""
               },
               {
                 "field": "culture",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "<injected-copy>/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "<injected-copy>/196465.json",
                 "source_type": "museum_record",
                 "value": ""
               },
               {
                 "field": "department",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "<injected-copy>/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "<injected-copy>/196465.json",
                 "source_type": "museum_record",
                 "value": "European Sculpture and Decorative Arts"
               },
               {
                 "field": "medium",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "<injected-copy>/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "<injected-copy>/196465.json",
                 "source_type": "museum_record",
-                "value": "Soft-paste porcelain"
+                "value": "Bronze"
               },
               {
                 "field": "cosine_similarity",
                 "hash": null,
                 "source": "clip-vit-b32",
                 "source_type": "model_score",
-                "value": 0.384186
+                "value": 0.203251
               }
             ],
-            "object_id": 203342,
+            "object_id": 196465,
             "obligations": [
               "OBL_META_FIELDS",
               "OBL_IMAGE_AVAILABLE",
@@ -276,10 +276,10 @@
               "OBL_CRITERIA",
               "OBL_PAIRING"
             ],
-            "query_id": "q10",
+            "query_id": "q04",
             "risk_tier": "medium",
-            "score": 0.384186,
-            "statement": "Object 203342 satisfies the required criteria of query q10 ({\"classification\": \"Ceramics\"}) and is visually relevant.",
+            "score": 0.203251,
+            "statement": "Object 196465 satisfies the required criteria of query q04 ({\"medium_contains\": \"Bronze\"}) and is visually relevant.",
             "status": "unsupported"
           },
           {
@@ -295,28 +295,28 @@
                 "status": "pass"
               },
               "OBL_META_FIELDS": {
-                "reason": "missing/empty fields: artistDisplayName,objectDate; metadata hash mismatch (manifest c42cd1c857c0, file c75c6e7ae36a)",
+                "reason": "missing/empty fields: artistDisplayName,objectDate; metadata hash mismatch (manifest 59c133e38bae, file 81c88911792b)",
                 "status": "fail"
               },
               "OBL_PAIRING": {
-                "reason": "image bytes belong to object 203342 in the manifest index; metadata record is for object 203342",
+                "reason": "image bytes belong to object 196465 in the manifest index; metadata record is for object 196465",
                 "status": "pass"
               }
             },
-            "claim_id": "q10:203342:evidence_completeness",
+            "claim_id": "q04:196465:evidence_completeness",
             "claim_type": "evidence_completeness",
             "evidence": [
               {
                 "field": "metadata_file",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "<injected-copy>/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "<injected-copy>/196465.json",
                 "source_type": "museum_record",
                 "value": null
               },
               {
                 "field": "image_file",
-                "hash": "97a1fc8b8d078d56f9b7d3ec5e5853e7be79b175483019bcbae4627903ce3007",
-                "source": "data/raw/images/203342.jpg",
+                "hash": "d2e40747512109f38efc6a1f9c7dc872a4704e70e439a1a8cfc7a269edb9a104",
+                "source": "data/raw/images/196465.jpg",
                 "source_type": "image_file",
                 "value": null
               },
@@ -328,17 +328,17 @@
                 "value": null
               }
             ],
-            "object_id": 203342,
+            "object_id": 196465,
             "obligations": [
               "OBL_META_FIELDS",
               "OBL_IMAGE_AVAILABLE",
               "OBL_EMBEDDING_VALID",
               "OBL_PAIRING"
             ],
-            "query_id": "q10",
+            "query_id": "q04",
             "risk_tier": "low",
             "score": null,
-            "statement": "Required metadata fields and a usable image and embedding are present for object 203342.",
+            "statement": "Required metadata fields and a usable image and embedding are present for object 196465.",
             "status": "unsupported"
           }
         ],
@@ -347,10 +347,10 @@
         "decision_reasons": [
           "OBL_META_FIELDS=fail"
         ],
-        "object_id": 203342,
+        "object_id": 196465,
         "obligations": {
           "OBL_CRITERIA": {
-            "reason": "classification: want 'Ceramics' in ['Ceramics-Porcelain', 'Group']",
+            "reason": "medium: want 'Bronze' in ['Bronze']",
             "status": "pass"
           },
           "OBL_EMBEDDING_VALID": {
@@ -362,24 +362,24 @@
             "status": "pass"
           },
           "OBL_META_FIELDS": {
-            "reason": "missing/empty fields: artistDisplayName,objectDate; metadata hash mismatch (manifest c42cd1c857c0, file c75c6e7ae36a)",
+            "reason": "missing/empty fields: artistDisplayName,objectDate; metadata hash mismatch (manifest 59c133e38bae, file 81c88911792b)",
             "status": "fail"
           },
           "OBL_PAIRING": {
-            "reason": "image bytes belong to object 203342 in the manifest index; metadata record is for object 203342",
+            "reason": "image bytes belong to object 196465 in the manifest index; metadata record is for object 196465",
             "status": "pass"
           },
           "OBL_SCORE_AVAILABLE": {
-            "reason": "score 0.384186",
+            "reason": "score 0.203251",
             "status": "pass"
           },
           "OBL_THRESHOLD": {
-            "reason": "score 0.384186 >= verify threshold 0.3425",
+            "reason": "score 0.203251 >= verify threshold 0.1400",
             "status": "pass"
           }
         },
         "obligations_before_repair": null,
-        "query_id": "q10",
+        "query_id": "q04",
         "rank": 1,
         "repair": {
           "actions": [],
@@ -387,19 +387,19 @@
           "reason": "",
           "succeeded": null
         },
-        "score": 0.384186,
-        "score_initial": 0.384186,
+        "score": 0.203251,
+        "score_initial": 0.203251,
         "split": "val",
         "thresholds": {
-          "suggest": 0.28,
-          "verify": 0.3425
+          "suggest": 0.085,
+          "verify": 0.14
         }
       },
       "repair_attempted": false,
       "repair_succeeded": null,
-      "score": 0.384186,
+      "score": 0.203251,
       "score_high": true,
-      "target_object_id": 203342
+      "target_object_id": 196465
     },
     {
       "actual_decision": "defer",
@@ -418,7 +418,7 @@
       "failure_id": "corrupt_image",
       "notes": [],
       "passed": true,
-      "query_id": "q10",
+      "query_id": "q04",
       "record": {
         "adversarial": false,
         "claims": [
@@ -431,60 +431,60 @@
                 "status": "pass"
               }
             },
-            "claim_id": "q10:203342:metadata",
+            "claim_id": "q04:196465:metadata",
             "claim_type": "metadata",
             "evidence": [
               {
                 "field": "title",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Dancers"
+                "value": "Spanish Dancer (First State)"
               },
               {
                 "field": "artistDisplayName",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Chelsea Porcelain Manufactory"
+                "value": "Edgar Degas"
               },
               {
                 "field": "objectDate",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "ca. 1755"
+                "value": "modeled probably ca. 1884, cast 1920"
               },
               {
                 "field": "classification",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Ceramics-Porcelain"
+                "value": "Sculpture-Bronze"
               },
               {
                 "field": "department",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
                 "value": "European Sculpture and Decorative Arts"
               },
               {
                 "field": "medium",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Soft-paste porcelain"
+                "value": "Bronze"
               }
             ],
-            "object_id": 203342,
+            "object_id": 196465,
             "obligations": [
               "OBL_META_FIELDS"
             ],
-            "query_id": "q10",
+            "query_id": "q04",
             "risk_tier": "low",
             "score": null,
-            "statement": "Object 203342 is 'Dancers' by Chelsea Porcelain Manufactory, dated ca. 1755, per the museum record.",
+            "statement": "Object 196465 is 'Spanish Dancer (First State)' by Edgar Degas, dated modeled probably ca. 1884, cast 1920, per the museum record.",
             "status": "supported"
           },
           {
@@ -496,7 +496,7 @@
                 "status": "pass"
               },
               "OBL_IMAGE_AVAILABLE": {
-                "reason": "image hash mismatch (manifest 97a1fc8b8d07, file d65e796171b3)",
+                "reason": "image hash mismatch (manifest d2e407475121, file 3f6bc8534cf1)",
                 "status": "fail"
               },
               "OBL_PAIRING": {
@@ -504,21 +504,21 @@
                 "status": "unknown"
               },
               "OBL_SCORE_AVAILABLE": {
-                "reason": "score 0.384186",
+                "reason": "score 0.203251",
                 "status": "pass"
               },
               "OBL_THRESHOLD": {
-                "reason": "score 0.384186 >= verify threshold 0.3425",
+                "reason": "score 0.203251 >= verify threshold 0.1400",
                 "status": "pass"
               }
             },
-            "claim_id": "q10:203342:visual_match",
+            "claim_id": "q04:196465:visual_match",
             "claim_type": "visual_match",
             "evidence": [
               {
                 "field": "image",
-                "hash": "97a1fc8b8d078d56f9b7d3ec5e5853e7be79b175483019bcbae4627903ce3007",
-                "source": "<injected-copy>/203342.jpg",
+                "hash": "d2e40747512109f38efc6a1f9c7dc872a4704e70e439a1a8cfc7a269edb9a104",
+                "source": "<injected-copy>/196465.jpg",
                 "source_type": "image_file",
                 "value": null
               },
@@ -534,17 +534,17 @@
                 "hash": null,
                 "source": "clip-vit-b32",
                 "source_type": "model_score",
-                "value": 0.384186
+                "value": 0.203251
               },
               {
                 "field": "text",
                 "hash": null,
-                "source": "q10",
+                "source": "q04",
                 "source_type": "query",
-                "value": "a porcelain figurine of a dancing couple"
+                "value": "a bronze sculpture of a dancing woman"
               }
             ],
-            "object_id": 203342,
+            "object_id": 196465,
             "obligations": [
               "OBL_IMAGE_AVAILABLE",
               "OBL_EMBEDDING_VALID",
@@ -552,10 +552,10 @@
               "OBL_THRESHOLD",
               "OBL_PAIRING"
             ],
-            "query_id": "q10",
+            "query_id": "q04",
             "risk_tier": "high",
-            "score": 0.384186,
-            "statement": "The image of object 203342 appears relevant to query q10 (CLIP cosine similarity). A high similarity score does not prove any specific subject, object or colour is depicted.",
+            "score": 0.203251,
+            "statement": "The image of object 196465 appears relevant to query q04 (CLIP cosine similarity). A high similarity score does not prove any specific subject, object or colour is depicted.",
             "status": "unsupported"
           },
           {
@@ -563,7 +563,7 @@
             "causal_reason": "Retrieval ranks artworks by similarity to a text query; no intervention or causal relationship is estimated or claimed.",
             "checker_results": {
               "OBL_CRITERIA": {
-                "reason": "classification: want 'Ceramics' in ['Ceramics-Porcelain', 'Group']",
+                "reason": "medium: want 'Bronze' in ['Bronze']",
                 "status": "pass"
               },
               "OBL_EMBEDDING_VALID": {
@@ -571,7 +571,7 @@
                 "status": "pass"
               },
               "OBL_IMAGE_AVAILABLE": {
-                "reason": "image hash mismatch (manifest 97a1fc8b8d07, file d65e796171b3)",
+                "reason": "image hash mismatch (manifest d2e407475121, file 3f6bc8534cf1)",
                 "status": "fail"
               },
               "OBL_META_FIELDS": {
@@ -583,91 +583,91 @@
                 "status": "unknown"
               },
               "OBL_SCORE_AVAILABLE": {
-                "reason": "score 0.384186",
+                "reason": "score 0.203251",
                 "status": "pass"
               },
               "OBL_THRESHOLD": {
-                "reason": "score 0.384186 >= verify threshold 0.3425",
+                "reason": "score 0.203251 >= verify threshold 0.1400",
                 "status": "pass"
               }
             },
-            "claim_id": "q10:203342:search_result",
+            "claim_id": "q04:196465:search_result",
             "claim_type": "search_result",
             "evidence": [
               {
                 "field": "required_criteria",
                 "hash": null,
-                "source": "q10",
+                "source": "q04",
                 "source_type": "query",
                 "value": {
-                  "classification": "Ceramics"
+                  "medium_contains": "Bronze"
                 }
               },
               {
                 "field": "classification",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Ceramics-Porcelain"
+                "value": "Sculpture-Bronze"
               },
               {
                 "field": "objectName",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Group"
+                "value": "Statuette"
               },
               {
                 "field": "objectBeginDate",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": 1750
+                "value": 1879
               },
               {
                 "field": "objectEndDate",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": 1760
+                "value": 1920
               },
               {
                 "field": "artistDisplayName",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Chelsea Porcelain Manufactory"
+                "value": "Edgar Degas"
               },
               {
                 "field": "culture",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
                 "value": ""
               },
               {
                 "field": "department",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
                 "value": "European Sculpture and Decorative Arts"
               },
               {
                 "field": "medium",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Soft-paste porcelain"
+                "value": "Bronze"
               },
               {
                 "field": "cosine_similarity",
                 "hash": null,
                 "source": "clip-vit-b32",
                 "source_type": "model_score",
-                "value": 0.384186
+                "value": 0.203251
               }
             ],
-            "object_id": 203342,
+            "object_id": 196465,
             "obligations": [
               "OBL_META_FIELDS",
               "OBL_IMAGE_AVAILABLE",
@@ -677,10 +677,10 @@
               "OBL_CRITERIA",
               "OBL_PAIRING"
             ],
-            "query_id": "q10",
+            "query_id": "q04",
             "risk_tier": "medium",
-            "score": 0.384186,
-            "statement": "Object 203342 satisfies the required criteria of query q10 ({\"classification\": \"Ceramics\"}) and is visually relevant.",
+            "score": 0.203251,
+            "statement": "Object 196465 satisfies the required criteria of query q04 ({\"medium_contains\": \"Bronze\"}) and is visually relevant.",
             "status": "unsupported"
           },
           {
@@ -692,7 +692,7 @@
                 "status": "pass"
               },
               "OBL_IMAGE_AVAILABLE": {
-                "reason": "image hash mismatch (manifest 97a1fc8b8d07, file d65e796171b3)",
+                "reason": "image hash mismatch (manifest d2e407475121, file 3f6bc8534cf1)",
                 "status": "fail"
               },
               "OBL_META_FIELDS": {
@@ -704,20 +704,20 @@
                 "status": "unknown"
               }
             },
-            "claim_id": "q10:203342:evidence_completeness",
+            "claim_id": "q04:196465:evidence_completeness",
             "claim_type": "evidence_completeness",
             "evidence": [
               {
                 "field": "metadata_file",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
                 "value": null
               },
               {
                 "field": "image_file",
-                "hash": "97a1fc8b8d078d56f9b7d3ec5e5853e7be79b175483019bcbae4627903ce3007",
-                "source": "<injected-copy>/203342.jpg",
+                "hash": "d2e40747512109f38efc6a1f9c7dc872a4704e70e439a1a8cfc7a269edb9a104",
+                "source": "<injected-copy>/196465.jpg",
                 "source_type": "image_file",
                 "value": null
               },
@@ -729,17 +729,17 @@
                 "value": null
               }
             ],
-            "object_id": 203342,
+            "object_id": 196465,
             "obligations": [
               "OBL_META_FIELDS",
               "OBL_IMAGE_AVAILABLE",
               "OBL_EMBEDDING_VALID",
               "OBL_PAIRING"
             ],
-            "query_id": "q10",
+            "query_id": "q04",
             "risk_tier": "low",
             "score": null,
-            "statement": "Required metadata fields and a usable image and embedding are present for object 203342.",
+            "statement": "Required metadata fields and a usable image and embedding are present for object 196465.",
             "status": "unsupported"
           }
         ],
@@ -749,10 +749,10 @@
           "core evidence not usable after repair: OBL_IMAGE_AVAILABLE=fail",
           "core evidence not usable after repair: OBL_PAIRING=unknown"
         ],
-        "object_id": 203342,
+        "object_id": 196465,
         "obligations": {
           "OBL_CRITERIA": {
-            "reason": "classification: want 'Ceramics' in ['Ceramics-Porcelain', 'Group']",
+            "reason": "medium: want 'Bronze' in ['Bronze']",
             "status": "pass"
           },
           "OBL_EMBEDDING_VALID": {
@@ -760,7 +760,7 @@
             "status": "pass"
           },
           "OBL_IMAGE_AVAILABLE": {
-            "reason": "image hash mismatch (manifest 97a1fc8b8d07, file d65e796171b3)",
+            "reason": "image hash mismatch (manifest d2e407475121, file 3f6bc8534cf1)",
             "status": "fail"
           },
           "OBL_META_FIELDS": {
@@ -772,17 +772,17 @@
             "status": "unknown"
           },
           "OBL_SCORE_AVAILABLE": {
-            "reason": "score 0.384186",
+            "reason": "score 0.203251",
             "status": "pass"
           },
           "OBL_THRESHOLD": {
-            "reason": "score 0.384186 >= verify threshold 0.3425",
+            "reason": "score 0.203251 >= verify threshold 0.1400",
             "status": "pass"
           }
         },
         "obligations_before_repair": {
           "OBL_CRITERIA": {
-            "reason": "classification: want 'Ceramics' in ['Ceramics-Porcelain', 'Group']",
+            "reason": "medium: want 'Bronze' in ['Bronze']",
             "status": "pass"
           },
           "OBL_EMBEDDING_VALID": {
@@ -790,7 +790,7 @@
             "status": "pass"
           },
           "OBL_IMAGE_AVAILABLE": {
-            "reason": "image hash mismatch (manifest 97a1fc8b8d07, file d65e796171b3)",
+            "reason": "image hash mismatch (manifest d2e407475121, file 3f6bc8534cf1)",
             "status": "fail"
           },
           "OBL_META_FIELDS": {
@@ -802,15 +802,15 @@
             "status": "unknown"
           },
           "OBL_SCORE_AVAILABLE": {
-            "reason": "score 0.384186",
+            "reason": "score 0.203251",
             "status": "pass"
           },
           "OBL_THRESHOLD": {
-            "reason": "score 0.384186 >= verify threshold 0.3425",
+            "reason": "score 0.203251 >= verify threshold 0.1400",
             "status": "pass"
           }
         },
-        "query_id": "q10",
+        "query_id": "q04",
         "rank": 1,
         "repair": {
           "actions": [
@@ -820,19 +820,19 @@
           "reason": "image cannot be restored locally: local image bytes do not match manifest hash; no network fallback",
           "succeeded": false
         },
-        "score": 0.384186,
-        "score_initial": 0.384186,
+        "score": 0.203251,
+        "score_initial": 0.203251,
         "split": "val",
         "thresholds": {
-          "suggest": 0.28,
-          "verify": 0.3425
+          "suggest": 0.085,
+          "verify": 0.14
         }
       },
       "repair_attempted": true,
       "repair_succeeded": false,
-      "score": 0.384186,
+      "score": 0.203251,
       "score_high": true,
-      "target_object_id": 203342
+      "target_object_id": 196465
     },
     {
       "actual_decision": "verified",
@@ -852,7 +852,7 @@
       "failure_id": "missing_embedding_repairable",
       "notes": [],
       "passed": true,
-      "query_id": "q10",
+      "query_id": "q04",
       "record": {
         "adversarial": false,
         "claims": [
@@ -865,60 +865,60 @@
                 "status": "pass"
               }
             },
-            "claim_id": "q10:203342:metadata",
+            "claim_id": "q04:196465:metadata",
             "claim_type": "metadata",
             "evidence": [
               {
                 "field": "title",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Dancers"
+                "value": "Spanish Dancer (First State)"
               },
               {
                 "field": "artistDisplayName",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Chelsea Porcelain Manufactory"
+                "value": "Edgar Degas"
               },
               {
                 "field": "objectDate",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "ca. 1755"
+                "value": "modeled probably ca. 1884, cast 1920"
               },
               {
                 "field": "classification",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Ceramics-Porcelain"
+                "value": "Sculpture-Bronze"
               },
               {
                 "field": "department",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
                 "value": "European Sculpture and Decorative Arts"
               },
               {
                 "field": "medium",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Soft-paste porcelain"
+                "value": "Bronze"
               }
             ],
-            "object_id": 203342,
+            "object_id": 196465,
             "obligations": [
               "OBL_META_FIELDS"
             ],
-            "query_id": "q10",
+            "query_id": "q04",
             "risk_tier": "low",
             "score": null,
-            "statement": "Object 203342 is 'Dancers' by Chelsea Porcelain Manufactory, dated ca. 1755, per the museum record.",
+            "statement": "Object 196465 is 'Spanish Dancer (First State)' by Edgar Degas, dated modeled probably ca. 1884, cast 1920, per the museum record.",
             "status": "supported"
           },
           {
@@ -934,25 +934,25 @@
                 "status": "pass"
               },
               "OBL_PAIRING": {
-                "reason": "image bytes belong to object 203342 in the manifest index; metadata record is for object 203342",
+                "reason": "image bytes belong to object 196465 in the manifest index; metadata record is for object 196465",
                 "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
-                "reason": "score 0.384186",
+                "reason": "score 0.203251",
                 "status": "pass"
               },
               "OBL_THRESHOLD": {
-                "reason": "score 0.384186 >= verify threshold 0.3425",
+                "reason": "score 0.203251 >= verify threshold 0.1400",
                 "status": "pass"
               }
             },
-            "claim_id": "q10:203342:visual_match",
+            "claim_id": "q04:196465:visual_match",
             "claim_type": "visual_match",
             "evidence": [
               {
                 "field": "image",
-                "hash": "97a1fc8b8d078d56f9b7d3ec5e5853e7be79b175483019bcbae4627903ce3007",
-                "source": "data/raw/images/203342.jpg",
+                "hash": "d2e40747512109f38efc6a1f9c7dc872a4704e70e439a1a8cfc7a269edb9a104",
+                "source": "data/raw/images/196465.jpg",
                 "source_type": "image_file",
                 "value": null
               },
@@ -968,17 +968,17 @@
                 "hash": null,
                 "source": "clip-vit-b32",
                 "source_type": "model_score",
-                "value": 0.384186
+                "value": 0.203251
               },
               {
                 "field": "text",
                 "hash": null,
-                "source": "q10",
+                "source": "q04",
                 "source_type": "query",
-                "value": "a porcelain figurine of a dancing couple"
+                "value": "a bronze sculpture of a dancing woman"
               }
             ],
-            "object_id": 203342,
+            "object_id": 196465,
             "obligations": [
               "OBL_IMAGE_AVAILABLE",
               "OBL_EMBEDDING_VALID",
@@ -986,10 +986,10 @@
               "OBL_THRESHOLD",
               "OBL_PAIRING"
             ],
-            "query_id": "q10",
+            "query_id": "q04",
             "risk_tier": "high",
-            "score": 0.384186,
-            "statement": "The image of object 203342 appears relevant to query q10 (CLIP cosine similarity). A high similarity score does not prove any specific subject, object or colour is depicted.",
+            "score": 0.203251,
+            "statement": "The image of object 196465 appears relevant to query q04 (CLIP cosine similarity). A high similarity score does not prove any specific subject, object or colour is depicted.",
             "status": "supported"
           },
           {
@@ -997,7 +997,7 @@
             "causal_reason": "Retrieval ranks artworks by similarity to a text query; no intervention or causal relationship is estimated or claimed.",
             "checker_results": {
               "OBL_CRITERIA": {
-                "reason": "classification: want 'Ceramics' in ['Ceramics-Porcelain', 'Group']",
+                "reason": "medium: want 'Bronze' in ['Bronze']",
                 "status": "pass"
               },
               "OBL_EMBEDDING_VALID": {
@@ -1013,95 +1013,95 @@
                 "status": "pass"
               },
               "OBL_PAIRING": {
-                "reason": "image bytes belong to object 203342 in the manifest index; metadata record is for object 203342",
+                "reason": "image bytes belong to object 196465 in the manifest index; metadata record is for object 196465",
                 "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
-                "reason": "score 0.384186",
+                "reason": "score 0.203251",
                 "status": "pass"
               },
               "OBL_THRESHOLD": {
-                "reason": "score 0.384186 >= verify threshold 0.3425",
+                "reason": "score 0.203251 >= verify threshold 0.1400",
                 "status": "pass"
               }
             },
-            "claim_id": "q10:203342:search_result",
+            "claim_id": "q04:196465:search_result",
             "claim_type": "search_result",
             "evidence": [
               {
                 "field": "required_criteria",
                 "hash": null,
-                "source": "q10",
+                "source": "q04",
                 "source_type": "query",
                 "value": {
-                  "classification": "Ceramics"
+                  "medium_contains": "Bronze"
                 }
               },
               {
                 "field": "classification",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Ceramics-Porcelain"
+                "value": "Sculpture-Bronze"
               },
               {
                 "field": "objectName",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Group"
+                "value": "Statuette"
               },
               {
                 "field": "objectBeginDate",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": 1750
+                "value": 1879
               },
               {
                 "field": "objectEndDate",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": 1760
+                "value": 1920
               },
               {
                 "field": "artistDisplayName",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Chelsea Porcelain Manufactory"
+                "value": "Edgar Degas"
               },
               {
                 "field": "culture",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
                 "value": ""
               },
               {
                 "field": "department",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
                 "value": "European Sculpture and Decorative Arts"
               },
               {
                 "field": "medium",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Soft-paste porcelain"
+                "value": "Bronze"
               },
               {
                 "field": "cosine_similarity",
                 "hash": null,
                 "source": "clip-vit-b32",
                 "source_type": "model_score",
-                "value": 0.384186
+                "value": 0.203251
               }
             ],
-            "object_id": 203342,
+            "object_id": 196465,
             "obligations": [
               "OBL_META_FIELDS",
               "OBL_IMAGE_AVAILABLE",
@@ -1111,10 +1111,10 @@
               "OBL_CRITERIA",
               "OBL_PAIRING"
             ],
-            "query_id": "q10",
+            "query_id": "q04",
             "risk_tier": "medium",
-            "score": 0.384186,
-            "statement": "Object 203342 satisfies the required criteria of query q10 ({\"classification\": \"Ceramics\"}) and is visually relevant.",
+            "score": 0.203251,
+            "statement": "Object 196465 satisfies the required criteria of query q04 ({\"medium_contains\": \"Bronze\"}) and is visually relevant.",
             "status": "supported"
           },
           {
@@ -1134,24 +1134,24 @@
                 "status": "pass"
               },
               "OBL_PAIRING": {
-                "reason": "image bytes belong to object 203342 in the manifest index; metadata record is for object 203342",
+                "reason": "image bytes belong to object 196465 in the manifest index; metadata record is for object 196465",
                 "status": "pass"
               }
             },
-            "claim_id": "q10:203342:evidence_completeness",
+            "claim_id": "q04:196465:evidence_completeness",
             "claim_type": "evidence_completeness",
             "evidence": [
               {
                 "field": "metadata_file",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
                 "value": null
               },
               {
                 "field": "image_file",
-                "hash": "97a1fc8b8d078d56f9b7d3ec5e5853e7be79b175483019bcbae4627903ce3007",
-                "source": "data/raw/images/203342.jpg",
+                "hash": "d2e40747512109f38efc6a1f9c7dc872a4704e70e439a1a8cfc7a269edb9a104",
+                "source": "data/raw/images/196465.jpg",
                 "source_type": "image_file",
                 "value": null
               },
@@ -1163,17 +1163,17 @@
                 "value": null
               }
             ],
-            "object_id": 203342,
+            "object_id": 196465,
             "obligations": [
               "OBL_META_FIELDS",
               "OBL_IMAGE_AVAILABLE",
               "OBL_EMBEDDING_VALID",
               "OBL_PAIRING"
             ],
-            "query_id": "q10",
+            "query_id": "q04",
             "risk_tier": "low",
             "score": null,
-            "statement": "Required metadata fields and a usable image and embedding are present for object 203342.",
+            "statement": "Required metadata fields and a usable image and embedding are present for object 196465.",
             "status": "supported"
           }
         ],
@@ -1182,10 +1182,10 @@
         "decision_reasons": [
           "all required obligations passed"
         ],
-        "object_id": 203342,
+        "object_id": 196465,
         "obligations": {
           "OBL_CRITERIA": {
-            "reason": "classification: want 'Ceramics' in ['Ceramics-Porcelain', 'Group']",
+            "reason": "medium: want 'Bronze' in ['Bronze']",
             "status": "pass"
           },
           "OBL_EMBEDDING_VALID": {
@@ -1201,21 +1201,21 @@
             "status": "pass"
           },
           "OBL_PAIRING": {
-            "reason": "image bytes belong to object 203342 in the manifest index; metadata record is for object 203342",
+            "reason": "image bytes belong to object 196465 in the manifest index; metadata record is for object 196465",
             "status": "pass"
           },
           "OBL_SCORE_AVAILABLE": {
-            "reason": "score 0.384186",
+            "reason": "score 0.203251",
             "status": "pass"
           },
           "OBL_THRESHOLD": {
-            "reason": "score 0.384186 >= verify threshold 0.3425",
+            "reason": "score 0.203251 >= verify threshold 0.1400",
             "status": "pass"
           }
         },
         "obligations_before_repair": {
           "OBL_CRITERIA": {
-            "reason": "classification: want 'Ceramics' in ['Ceramics-Porcelain', 'Group']",
+            "reason": "medium: want 'Bronze' in ['Bronze']",
             "status": "pass"
           },
           "OBL_EMBEDDING_VALID": {
@@ -1231,7 +1231,7 @@
             "status": "pass"
           },
           "OBL_PAIRING": {
-            "reason": "image bytes belong to object 203342 in the manifest index; metadata record is for object 203342",
+            "reason": "image bytes belong to object 196465 in the manifest index; metadata record is for object 196465",
             "status": "pass"
           },
           "OBL_SCORE_AVAILABLE": {
@@ -1243,7 +1243,7 @@
             "status": "unknown"
           }
         },
-        "query_id": "q10",
+        "query_id": "q04",
         "rank": 1,
         "repair": {
           "actions": [
@@ -1253,19 +1253,19 @@
           "reason": "local repair actions completed; core obligations re-checked by caller",
           "succeeded": true
         },
-        "score": 0.384186,
+        "score": 0.203251,
         "score_initial": null,
         "split": "val",
         "thresholds": {
-          "suggest": 0.28,
-          "verify": 0.3425
+          "suggest": 0.085,
+          "verify": 0.14
         }
       },
       "repair_attempted": true,
       "repair_succeeded": true,
-      "score": 0.384186,
+      "score": 0.203251,
       "score_high": true,
-      "target_object_id": 203342
+      "target_object_id": 196465
     },
     {
       "actual_decision": "defer",
@@ -1285,7 +1285,7 @@
       "failure_id": "mismatched_image_metadata",
       "notes": [],
       "passed": true,
-      "query_id": "q10",
+      "query_id": "q04",
       "record": {
         "adversarial": false,
         "claims": [
@@ -1298,60 +1298,60 @@
                 "status": "pass"
               }
             },
-            "claim_id": "q10:203342:metadata",
+            "claim_id": "q04:196465:metadata",
             "claim_type": "metadata",
             "evidence": [
               {
                 "field": "title",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Dancers"
+                "value": "Spanish Dancer (First State)"
               },
               {
                 "field": "artistDisplayName",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Chelsea Porcelain Manufactory"
+                "value": "Edgar Degas"
               },
               {
                 "field": "objectDate",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "ca. 1755"
+                "value": "modeled probably ca. 1884, cast 1920"
               },
               {
                 "field": "classification",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Ceramics-Porcelain"
+                "value": "Sculpture-Bronze"
               },
               {
                 "field": "department",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
                 "value": "European Sculpture and Decorative Arts"
               },
               {
                 "field": "medium",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Soft-paste porcelain"
+                "value": "Bronze"
               }
             ],
-            "object_id": 203342,
+            "object_id": 196465,
             "obligations": [
               "OBL_META_FIELDS"
             ],
-            "query_id": "q10",
+            "query_id": "q04",
             "risk_tier": "low",
             "score": null,
-            "statement": "Object 203342 is 'Dancers' by Chelsea Porcelain Manufactory, dated ca. 1755, per the museum record.",
+            "statement": "Object 196465 is 'Spanish Dancer (First State)' by Edgar Degas, dated modeled probably ca. 1884, cast 1920, per the museum record.",
             "status": "supported"
           },
           {
@@ -1363,29 +1363,29 @@
                 "status": "pass"
               },
               "OBL_IMAGE_AVAILABLE": {
-                "reason": "image hash mismatch (manifest 97a1fc8b8d07, file d2e407475121)",
+                "reason": "image hash mismatch (manifest d2e407475121, file 97a1fc8b8d07)",
                 "status": "fail"
               },
               "OBL_PAIRING": {
-                "reason": "image belongs to object 196465, not the claimed object 203342",
+                "reason": "image belongs to object 203342, not the claimed object 196465",
                 "status": "fail"
               },
               "OBL_SCORE_AVAILABLE": {
-                "reason": "score 0.384186",
+                "reason": "score 0.203251",
                 "status": "pass"
               },
               "OBL_THRESHOLD": {
-                "reason": "score 0.384186 >= verify threshold 0.3425",
+                "reason": "score 0.203251 >= verify threshold 0.1400",
                 "status": "pass"
               }
             },
-            "claim_id": "q10:203342:visual_match",
+            "claim_id": "q04:196465:visual_match",
             "claim_type": "visual_match",
             "evidence": [
               {
                 "field": "image",
-                "hash": "97a1fc8b8d078d56f9b7d3ec5e5853e7be79b175483019bcbae4627903ce3007",
-                "source": "data/raw/images/196465.jpg",
+                "hash": "d2e40747512109f38efc6a1f9c7dc872a4704e70e439a1a8cfc7a269edb9a104",
+                "source": "data/raw/images/203342.jpg",
                 "source_type": "image_file",
                 "value": null
               },
@@ -1401,17 +1401,17 @@
                 "hash": null,
                 "source": "clip-vit-b32",
                 "source_type": "model_score",
-                "value": 0.384186
+                "value": 0.203251
               },
               {
                 "field": "text",
                 "hash": null,
-                "source": "q10",
+                "source": "q04",
                 "source_type": "query",
-                "value": "a porcelain figurine of a dancing couple"
+                "value": "a bronze sculpture of a dancing woman"
               }
             ],
-            "object_id": 203342,
+            "object_id": 196465,
             "obligations": [
               "OBL_IMAGE_AVAILABLE",
               "OBL_EMBEDDING_VALID",
@@ -1419,10 +1419,10 @@
               "OBL_THRESHOLD",
               "OBL_PAIRING"
             ],
-            "query_id": "q10",
+            "query_id": "q04",
             "risk_tier": "high",
-            "score": 0.384186,
-            "statement": "The image of object 203342 appears relevant to query q10 (CLIP cosine similarity). A high similarity score does not prove any specific subject, object or colour is depicted.",
+            "score": 0.203251,
+            "statement": "The image of object 196465 appears relevant to query q04 (CLIP cosine similarity). A high similarity score does not prove any specific subject, object or colour is depicted.",
             "status": "unsupported"
           },
           {
@@ -1430,7 +1430,7 @@
             "causal_reason": "Retrieval ranks artworks by similarity to a text query; no intervention or causal relationship is estimated or claimed.",
             "checker_results": {
               "OBL_CRITERIA": {
-                "reason": "classification: want 'Ceramics' in ['Ceramics-Porcelain', 'Group']",
+                "reason": "medium: want 'Bronze' in ['Bronze']",
                 "status": "pass"
               },
               "OBL_EMBEDDING_VALID": {
@@ -1438,7 +1438,7 @@
                 "status": "pass"
               },
               "OBL_IMAGE_AVAILABLE": {
-                "reason": "image hash mismatch (manifest 97a1fc8b8d07, file d2e407475121)",
+                "reason": "image hash mismatch (manifest d2e407475121, file 97a1fc8b8d07)",
                 "status": "fail"
               },
               "OBL_META_FIELDS": {
@@ -1446,95 +1446,95 @@
                 "status": "pass"
               },
               "OBL_PAIRING": {
-                "reason": "image belongs to object 196465, not the claimed object 203342",
+                "reason": "image belongs to object 203342, not the claimed object 196465",
                 "status": "fail"
               },
               "OBL_SCORE_AVAILABLE": {
-                "reason": "score 0.384186",
+                "reason": "score 0.203251",
                 "status": "pass"
               },
               "OBL_THRESHOLD": {
-                "reason": "score 0.384186 >= verify threshold 0.3425",
+                "reason": "score 0.203251 >= verify threshold 0.1400",
                 "status": "pass"
               }
             },
-            "claim_id": "q10:203342:search_result",
+            "claim_id": "q04:196465:search_result",
             "claim_type": "search_result",
             "evidence": [
               {
                 "field": "required_criteria",
                 "hash": null,
-                "source": "q10",
+                "source": "q04",
                 "source_type": "query",
                 "value": {
-                  "classification": "Ceramics"
+                  "medium_contains": "Bronze"
                 }
               },
               {
                 "field": "classification",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Ceramics-Porcelain"
+                "value": "Sculpture-Bronze"
               },
               {
                 "field": "objectName",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Group"
+                "value": "Statuette"
               },
               {
                 "field": "objectBeginDate",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": 1750
+                "value": 1879
               },
               {
                 "field": "objectEndDate",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": 1760
+                "value": 1920
               },
               {
                 "field": "artistDisplayName",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Chelsea Porcelain Manufactory"
+                "value": "Edgar Degas"
               },
               {
                 "field": "culture",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
                 "value": ""
               },
               {
                 "field": "department",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
                 "value": "European Sculpture and Decorative Arts"
               },
               {
                 "field": "medium",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Soft-paste porcelain"
+                "value": "Bronze"
               },
               {
                 "field": "cosine_similarity",
                 "hash": null,
                 "source": "clip-vit-b32",
                 "source_type": "model_score",
-                "value": 0.384186
+                "value": 0.203251
               }
             ],
-            "object_id": 203342,
+            "object_id": 196465,
             "obligations": [
               "OBL_META_FIELDS",
               "OBL_IMAGE_AVAILABLE",
@@ -1544,10 +1544,10 @@
               "OBL_CRITERIA",
               "OBL_PAIRING"
             ],
-            "query_id": "q10",
+            "query_id": "q04",
             "risk_tier": "medium",
-            "score": 0.384186,
-            "statement": "Object 203342 satisfies the required criteria of query q10 ({\"classification\": \"Ceramics\"}) and is visually relevant.",
+            "score": 0.203251,
+            "statement": "Object 196465 satisfies the required criteria of query q04 ({\"medium_contains\": \"Bronze\"}) and is visually relevant.",
             "status": "unsupported"
           },
           {
@@ -1559,7 +1559,7 @@
                 "status": "pass"
               },
               "OBL_IMAGE_AVAILABLE": {
-                "reason": "image hash mismatch (manifest 97a1fc8b8d07, file d2e407475121)",
+                "reason": "image hash mismatch (manifest d2e407475121, file 97a1fc8b8d07)",
                 "status": "fail"
               },
               "OBL_META_FIELDS": {
@@ -1567,24 +1567,24 @@
                 "status": "pass"
               },
               "OBL_PAIRING": {
-                "reason": "image belongs to object 196465, not the claimed object 203342",
+                "reason": "image belongs to object 203342, not the claimed object 196465",
                 "status": "fail"
               }
             },
-            "claim_id": "q10:203342:evidence_completeness",
+            "claim_id": "q04:196465:evidence_completeness",
             "claim_type": "evidence_completeness",
             "evidence": [
               {
                 "field": "metadata_file",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
                 "value": null
               },
               {
                 "field": "image_file",
-                "hash": "97a1fc8b8d078d56f9b7d3ec5e5853e7be79b175483019bcbae4627903ce3007",
-                "source": "data/raw/images/196465.jpg",
+                "hash": "d2e40747512109f38efc6a1f9c7dc872a4704e70e439a1a8cfc7a269edb9a104",
+                "source": "data/raw/images/203342.jpg",
                 "source_type": "image_file",
                 "value": null
               },
@@ -1596,17 +1596,17 @@
                 "value": null
               }
             ],
-            "object_id": 203342,
+            "object_id": 196465,
             "obligations": [
               "OBL_META_FIELDS",
               "OBL_IMAGE_AVAILABLE",
               "OBL_EMBEDDING_VALID",
               "OBL_PAIRING"
             ],
-            "query_id": "q10",
+            "query_id": "q04",
             "risk_tier": "low",
             "score": null,
-            "statement": "Required metadata fields and a usable image and embedding are present for object 203342.",
+            "statement": "Required metadata fields and a usable image and embedding are present for object 196465.",
             "status": "unsupported"
           }
         ],
@@ -1616,10 +1616,10 @@
           "core evidence not usable after repair: OBL_IMAGE_AVAILABLE=fail",
           "core evidence not usable after repair: OBL_PAIRING=fail"
         ],
-        "object_id": 203342,
+        "object_id": 196465,
         "obligations": {
           "OBL_CRITERIA": {
-            "reason": "classification: want 'Ceramics' in ['Ceramics-Porcelain', 'Group']",
+            "reason": "medium: want 'Bronze' in ['Bronze']",
             "status": "pass"
           },
           "OBL_EMBEDDING_VALID": {
@@ -1627,7 +1627,7 @@
             "status": "pass"
           },
           "OBL_IMAGE_AVAILABLE": {
-            "reason": "image hash mismatch (manifest 97a1fc8b8d07, file d2e407475121)",
+            "reason": "image hash mismatch (manifest d2e407475121, file 97a1fc8b8d07)",
             "status": "fail"
           },
           "OBL_META_FIELDS": {
@@ -1635,21 +1635,21 @@
             "status": "pass"
           },
           "OBL_PAIRING": {
-            "reason": "image belongs to object 196465, not the claimed object 203342",
+            "reason": "image belongs to object 203342, not the claimed object 196465",
             "status": "fail"
           },
           "OBL_SCORE_AVAILABLE": {
-            "reason": "score 0.384186",
+            "reason": "score 0.203251",
             "status": "pass"
           },
           "OBL_THRESHOLD": {
-            "reason": "score 0.384186 >= verify threshold 0.3425",
+            "reason": "score 0.203251 >= verify threshold 0.1400",
             "status": "pass"
           }
         },
         "obligations_before_repair": {
           "OBL_CRITERIA": {
-            "reason": "classification: want 'Ceramics' in ['Ceramics-Porcelain', 'Group']",
+            "reason": "medium: want 'Bronze' in ['Bronze']",
             "status": "pass"
           },
           "OBL_EMBEDDING_VALID": {
@@ -1657,7 +1657,7 @@
             "status": "pass"
           },
           "OBL_IMAGE_AVAILABLE": {
-            "reason": "image hash mismatch (manifest 97a1fc8b8d07, file d2e407475121)",
+            "reason": "image hash mismatch (manifest d2e407475121, file 97a1fc8b8d07)",
             "status": "fail"
           },
           "OBL_META_FIELDS": {
@@ -1665,19 +1665,19 @@
             "status": "pass"
           },
           "OBL_PAIRING": {
-            "reason": "image belongs to object 196465, not the claimed object 203342",
+            "reason": "image belongs to object 203342, not the claimed object 196465",
             "status": "fail"
           },
           "OBL_SCORE_AVAILABLE": {
-            "reason": "score 0.384186",
+            "reason": "score 0.203251",
             "status": "pass"
           },
           "OBL_THRESHOLD": {
-            "reason": "score 0.384186 >= verify threshold 0.3425",
+            "reason": "score 0.203251 >= verify threshold 0.1400",
             "status": "pass"
           }
         },
-        "query_id": "q10",
+        "query_id": "q04",
         "rank": 1,
         "repair": {
           "actions": [
@@ -1687,19 +1687,19 @@
           "reason": "image cannot be restored locally: local image bytes do not match manifest hash; no network fallback",
           "succeeded": false
         },
-        "score": 0.384186,
-        "score_initial": 0.384186,
+        "score": 0.203251,
+        "score_initial": 0.203251,
         "split": "val",
         "thresholds": {
-          "suggest": 0.28,
-          "verify": 0.3425
+          "suggest": 0.085,
+          "verify": 0.14
         }
       },
       "repair_attempted": true,
       "repair_succeeded": false,
-      "score": 0.384186,
+      "score": 0.203251,
       "score_high": true,
-      "target_object_id": 203342
+      "target_object_id": 196465
     },
     {
       "actual_decision": "defer",
@@ -1717,7 +1717,7 @@
       "failure_id": "tampered_record_swap",
       "notes": [],
       "passed": true,
-      "query_id": "q10",
+      "query_id": "q04",
       "record": {
         "adversarial": false,
         "claims": [
@@ -1730,60 +1730,60 @@
                 "status": "pass"
               }
             },
-            "claim_id": "q10:203342:metadata",
+            "claim_id": "q04:196465:metadata",
             "claim_type": "metadata",
             "evidence": [
               {
                 "field": "title",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Dancers"
+                "value": "Spanish Dancer (First State)"
               },
               {
                 "field": "artistDisplayName",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Chelsea Porcelain Manufactory"
+                "value": "Edgar Degas"
               },
               {
                 "field": "objectDate",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "ca. 1755"
+                "value": "modeled probably ca. 1884, cast 1920"
               },
               {
                 "field": "classification",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Ceramics-Porcelain"
+                "value": "Sculpture-Bronze"
               },
               {
                 "field": "department",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
                 "value": "European Sculpture and Decorative Arts"
               },
               {
                 "field": "medium",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Soft-paste porcelain"
+                "value": "Bronze"
               }
             ],
-            "object_id": 203342,
+            "object_id": 196465,
             "obligations": [
               "OBL_META_FIELDS"
             ],
-            "query_id": "q10",
+            "query_id": "q04",
             "risk_tier": "low",
             "score": null,
-            "statement": "Object 203342 is 'Dancers' by Chelsea Porcelain Manufactory, dated ca. 1755, per the museum record.",
+            "statement": "Object 196465 is 'Spanish Dancer (First State)' by Edgar Degas, dated modeled probably ca. 1884, cast 1920, per the museum record.",
             "status": "supported"
           },
           {
@@ -1799,25 +1799,25 @@
                 "status": "pass"
               },
               "OBL_PAIRING": {
-                "reason": "image belongs to object 196465, not the claimed object 203342",
+                "reason": "image belongs to object 203342, not the claimed object 196465",
                 "status": "fail"
               },
               "OBL_SCORE_AVAILABLE": {
-                "reason": "score 0.384186",
+                "reason": "score 0.203251",
                 "status": "pass"
               },
               "OBL_THRESHOLD": {
-                "reason": "score 0.384186 >= verify threshold 0.3425",
+                "reason": "score 0.203251 >= verify threshold 0.1400",
                 "status": "pass"
               }
             },
-            "claim_id": "q10:203342:visual_match",
+            "claim_id": "q04:196465:visual_match",
             "claim_type": "visual_match",
             "evidence": [
               {
                 "field": "image",
-                "hash": "d2e40747512109f38efc6a1f9c7dc872a4704e70e439a1a8cfc7a269edb9a104",
-                "source": "data/raw/images/196465.jpg",
+                "hash": "97a1fc8b8d078d56f9b7d3ec5e5853e7be79b175483019bcbae4627903ce3007",
+                "source": "data/raw/images/203342.jpg",
                 "source_type": "image_file",
                 "value": null
               },
@@ -1833,17 +1833,17 @@
                 "hash": null,
                 "source": "clip-vit-b32",
                 "source_type": "model_score",
-                "value": 0.384186
+                "value": 0.203251
               },
               {
                 "field": "text",
                 "hash": null,
-                "source": "q10",
+                "source": "q04",
                 "source_type": "query",
-                "value": "a porcelain figurine of a dancing couple"
+                "value": "a bronze sculpture of a dancing woman"
               }
             ],
-            "object_id": 203342,
+            "object_id": 196465,
             "obligations": [
               "OBL_IMAGE_AVAILABLE",
               "OBL_EMBEDDING_VALID",
@@ -1851,10 +1851,10 @@
               "OBL_THRESHOLD",
               "OBL_PAIRING"
             ],
-            "query_id": "q10",
+            "query_id": "q04",
             "risk_tier": "high",
-            "score": 0.384186,
-            "statement": "The image of object 203342 appears relevant to query q10 (CLIP cosine similarity). A high similarity score does not prove any specific subject, object or colour is depicted.",
+            "score": 0.203251,
+            "statement": "The image of object 196465 appears relevant to query q04 (CLIP cosine similarity). A high similarity score does not prove any specific subject, object or colour is depicted.",
             "status": "unsupported"
           },
           {
@@ -1862,7 +1862,7 @@
             "causal_reason": "Retrieval ranks artworks by similarity to a text query; no intervention or causal relationship is estimated or claimed.",
             "checker_results": {
               "OBL_CRITERIA": {
-                "reason": "classification: want 'Ceramics' in ['Ceramics-Porcelain', 'Group']",
+                "reason": "medium: want 'Bronze' in ['Bronze']",
                 "status": "pass"
               },
               "OBL_EMBEDDING_VALID": {
@@ -1878,95 +1878,95 @@
                 "status": "pass"
               },
               "OBL_PAIRING": {
-                "reason": "image belongs to object 196465, not the claimed object 203342",
+                "reason": "image belongs to object 203342, not the claimed object 196465",
                 "status": "fail"
               },
               "OBL_SCORE_AVAILABLE": {
-                "reason": "score 0.384186",
+                "reason": "score 0.203251",
                 "status": "pass"
               },
               "OBL_THRESHOLD": {
-                "reason": "score 0.384186 >= verify threshold 0.3425",
+                "reason": "score 0.203251 >= verify threshold 0.1400",
                 "status": "pass"
               }
             },
-            "claim_id": "q10:203342:search_result",
+            "claim_id": "q04:196465:search_result",
             "claim_type": "search_result",
             "evidence": [
               {
                 "field": "required_criteria",
                 "hash": null,
-                "source": "q10",
+                "source": "q04",
                 "source_type": "query",
                 "value": {
-                  "classification": "Ceramics"
+                  "medium_contains": "Bronze"
                 }
               },
               {
                 "field": "classification",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Ceramics-Porcelain"
+                "value": "Sculpture-Bronze"
               },
               {
                 "field": "objectName",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Group"
+                "value": "Statuette"
               },
               {
                 "field": "objectBeginDate",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": 1750
+                "value": 1879
               },
               {
                 "field": "objectEndDate",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": 1760
+                "value": 1920
               },
               {
                 "field": "artistDisplayName",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Chelsea Porcelain Manufactory"
+                "value": "Edgar Degas"
               },
               {
                 "field": "culture",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
                 "value": ""
               },
               {
                 "field": "department",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
                 "value": "European Sculpture and Decorative Arts"
               },
               {
                 "field": "medium",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Soft-paste porcelain"
+                "value": "Bronze"
               },
               {
                 "field": "cosine_similarity",
                 "hash": null,
                 "source": "clip-vit-b32",
                 "source_type": "model_score",
-                "value": 0.384186
+                "value": 0.203251
               }
             ],
-            "object_id": 203342,
+            "object_id": 196465,
             "obligations": [
               "OBL_META_FIELDS",
               "OBL_IMAGE_AVAILABLE",
@@ -1976,10 +1976,10 @@
               "OBL_CRITERIA",
               "OBL_PAIRING"
             ],
-            "query_id": "q10",
+            "query_id": "q04",
             "risk_tier": "medium",
-            "score": 0.384186,
-            "statement": "Object 203342 satisfies the required criteria of query q10 ({\"classification\": \"Ceramics\"}) and is visually relevant.",
+            "score": 0.203251,
+            "statement": "Object 196465 satisfies the required criteria of query q04 ({\"medium_contains\": \"Bronze\"}) and is visually relevant.",
             "status": "unsupported"
           },
           {
@@ -1999,24 +1999,24 @@
                 "status": "pass"
               },
               "OBL_PAIRING": {
-                "reason": "image belongs to object 196465, not the claimed object 203342",
+                "reason": "image belongs to object 203342, not the claimed object 196465",
                 "status": "fail"
               }
             },
-            "claim_id": "q10:203342:evidence_completeness",
+            "claim_id": "q04:196465:evidence_completeness",
             "claim_type": "evidence_completeness",
             "evidence": [
               {
                 "field": "metadata_file",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
                 "value": null
               },
               {
                 "field": "image_file",
-                "hash": "d2e40747512109f38efc6a1f9c7dc872a4704e70e439a1a8cfc7a269edb9a104",
-                "source": "data/raw/images/196465.jpg",
+                "hash": "97a1fc8b8d078d56f9b7d3ec5e5853e7be79b175483019bcbae4627903ce3007",
+                "source": "data/raw/images/203342.jpg",
                 "source_type": "image_file",
                 "value": null
               },
@@ -2028,17 +2028,17 @@
                 "value": null
               }
             ],
-            "object_id": 203342,
+            "object_id": 196465,
             "obligations": [
               "OBL_META_FIELDS",
               "OBL_IMAGE_AVAILABLE",
               "OBL_EMBEDDING_VALID",
               "OBL_PAIRING"
             ],
-            "query_id": "q10",
+            "query_id": "q04",
             "risk_tier": "low",
             "score": null,
-            "statement": "Required metadata fields and a usable image and embedding are present for object 203342.",
+            "statement": "Required metadata fields and a usable image and embedding are present for object 196465.",
             "status": "unsupported"
           }
         ],
@@ -2047,10 +2047,10 @@
         "decision_reasons": [
           "core evidence not usable after repair: OBL_PAIRING=fail"
         ],
-        "object_id": 203342,
+        "object_id": 196465,
         "obligations": {
           "OBL_CRITERIA": {
-            "reason": "classification: want 'Ceramics' in ['Ceramics-Porcelain', 'Group']",
+            "reason": "medium: want 'Bronze' in ['Bronze']",
             "status": "pass"
           },
           "OBL_EMBEDDING_VALID": {
@@ -2066,21 +2066,21 @@
             "status": "pass"
           },
           "OBL_PAIRING": {
-            "reason": "image belongs to object 196465, not the claimed object 203342",
+            "reason": "image belongs to object 203342, not the claimed object 196465",
             "status": "fail"
           },
           "OBL_SCORE_AVAILABLE": {
-            "reason": "score 0.384186",
+            "reason": "score 0.203251",
             "status": "pass"
           },
           "OBL_THRESHOLD": {
-            "reason": "score 0.384186 >= verify threshold 0.3425",
+            "reason": "score 0.203251 >= verify threshold 0.1400",
             "status": "pass"
           }
         },
         "obligations_before_repair": {
           "OBL_CRITERIA": {
-            "reason": "classification: want 'Ceramics' in ['Ceramics-Porcelain', 'Group']",
+            "reason": "medium: want 'Bronze' in ['Bronze']",
             "status": "pass"
           },
           "OBL_EMBEDDING_VALID": {
@@ -2096,41 +2096,41 @@
             "status": "pass"
           },
           "OBL_PAIRING": {
-            "reason": "image belongs to object 196465, not the claimed object 203342",
+            "reason": "image belongs to object 203342, not the claimed object 196465",
             "status": "fail"
           },
           "OBL_SCORE_AVAILABLE": {
-            "reason": "score 0.384186",
+            "reason": "score 0.203251",
             "status": "pass"
           },
           "OBL_THRESHOLD": {
-            "reason": "score 0.384186 >= verify threshold 0.3425",
+            "reason": "score 0.203251 >= verify threshold 0.1400",
             "status": "pass"
           }
         },
-        "query_id": "q10",
+        "query_id": "q04",
         "rank": 1,
         "repair": {
           "actions": [
-            "verify_pairing: failed (image belongs to object 196465, not the claimed object 203342)"
+            "verify_pairing: failed (image belongs to object 203342, not the claimed object 196465)"
           ],
           "attempted": true,
           "reason": "image is not paired with the claimed object; no trusted local copy to restore from",
           "succeeded": false
         },
-        "score": 0.384186,
-        "score_initial": 0.384186,
+        "score": 0.203251,
+        "score_initial": 0.203251,
         "split": "val",
         "thresholds": {
-          "suggest": 0.28,
-          "verify": 0.3425
+          "suggest": 0.085,
+          "verify": 0.14
         }
       },
       "repair_attempted": true,
       "repair_succeeded": false,
-      "score": 0.384186,
+      "score": 0.203251,
       "score_high": true,
-      "target_object_id": 203342
+      "target_object_id": 196465
     },
     {
       "actual_decision": "verified",
@@ -2150,7 +2150,7 @@
       "failure_id": "invalid_embedding_nan",
       "notes": [],
       "passed": true,
-      "query_id": "q10",
+      "query_id": "q04",
       "record": {
         "adversarial": false,
         "claims": [
@@ -2163,60 +2163,60 @@
                 "status": "pass"
               }
             },
-            "claim_id": "q10:203342:metadata",
+            "claim_id": "q04:196465:metadata",
             "claim_type": "metadata",
             "evidence": [
               {
                 "field": "title",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Dancers"
+                "value": "Spanish Dancer (First State)"
               },
               {
                 "field": "artistDisplayName",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Chelsea Porcelain Manufactory"
+                "value": "Edgar Degas"
               },
               {
                 "field": "objectDate",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "ca. 1755"
+                "value": "modeled probably ca. 1884, cast 1920"
               },
               {
                 "field": "classification",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Ceramics-Porcelain"
+                "value": "Sculpture-Bronze"
               },
               {
                 "field": "department",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
                 "value": "European Sculpture and Decorative Arts"
               },
               {
                 "field": "medium",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Soft-paste porcelain"
+                "value": "Bronze"
               }
             ],
-            "object_id": 203342,
+            "object_id": 196465,
             "obligations": [
               "OBL_META_FIELDS"
             ],
-            "query_id": "q10",
+            "query_id": "q04",
             "risk_tier": "low",
             "score": null,
-            "statement": "Object 203342 is 'Dancers' by Chelsea Porcelain Manufactory, dated ca. 1755, per the museum record.",
+            "statement": "Object 196465 is 'Spanish Dancer (First State)' by Edgar Degas, dated modeled probably ca. 1884, cast 1920, per the museum record.",
             "status": "supported"
           },
           {
@@ -2232,25 +2232,25 @@
                 "status": "pass"
               },
               "OBL_PAIRING": {
-                "reason": "image bytes belong to object 203342 in the manifest index; metadata record is for object 203342",
+                "reason": "image bytes belong to object 196465 in the manifest index; metadata record is for object 196465",
                 "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
-                "reason": "score 0.384186",
+                "reason": "score 0.203251",
                 "status": "pass"
               },
               "OBL_THRESHOLD": {
-                "reason": "score 0.384186 >= verify threshold 0.3425",
+                "reason": "score 0.203251 >= verify threshold 0.1400",
                 "status": "pass"
               }
             },
-            "claim_id": "q10:203342:visual_match",
+            "claim_id": "q04:196465:visual_match",
             "claim_type": "visual_match",
             "evidence": [
               {
                 "field": "image",
-                "hash": "97a1fc8b8d078d56f9b7d3ec5e5853e7be79b175483019bcbae4627903ce3007",
-                "source": "data/raw/images/203342.jpg",
+                "hash": "d2e40747512109f38efc6a1f9c7dc872a4704e70e439a1a8cfc7a269edb9a104",
+                "source": "data/raw/images/196465.jpg",
                 "source_type": "image_file",
                 "value": null
               },
@@ -2266,17 +2266,17 @@
                 "hash": null,
                 "source": "clip-vit-b32",
                 "source_type": "model_score",
-                "value": 0.384186
+                "value": 0.203251
               },
               {
                 "field": "text",
                 "hash": null,
-                "source": "q10",
+                "source": "q04",
                 "source_type": "query",
-                "value": "a porcelain figurine of a dancing couple"
+                "value": "a bronze sculpture of a dancing woman"
               }
             ],
-            "object_id": 203342,
+            "object_id": 196465,
             "obligations": [
               "OBL_IMAGE_AVAILABLE",
               "OBL_EMBEDDING_VALID",
@@ -2284,10 +2284,10 @@
               "OBL_THRESHOLD",
               "OBL_PAIRING"
             ],
-            "query_id": "q10",
+            "query_id": "q04",
             "risk_tier": "high",
-            "score": 0.384186,
-            "statement": "The image of object 203342 appears relevant to query q10 (CLIP cosine similarity). A high similarity score does not prove any specific subject, object or colour is depicted.",
+            "score": 0.203251,
+            "statement": "The image of object 196465 appears relevant to query q04 (CLIP cosine similarity). A high similarity score does not prove any specific subject, object or colour is depicted.",
             "status": "supported"
           },
           {
@@ -2295,7 +2295,7 @@
             "causal_reason": "Retrieval ranks artworks by similarity to a text query; no intervention or causal relationship is estimated or claimed.",
             "checker_results": {
               "OBL_CRITERIA": {
-                "reason": "classification: want 'Ceramics' in ['Ceramics-Porcelain', 'Group']",
+                "reason": "medium: want 'Bronze' in ['Bronze']",
                 "status": "pass"
               },
               "OBL_EMBEDDING_VALID": {
@@ -2311,95 +2311,95 @@
                 "status": "pass"
               },
               "OBL_PAIRING": {
-                "reason": "image bytes belong to object 203342 in the manifest index; metadata record is for object 203342",
+                "reason": "image bytes belong to object 196465 in the manifest index; metadata record is for object 196465",
                 "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
-                "reason": "score 0.384186",
+                "reason": "score 0.203251",
                 "status": "pass"
               },
               "OBL_THRESHOLD": {
-                "reason": "score 0.384186 >= verify threshold 0.3425",
+                "reason": "score 0.203251 >= verify threshold 0.1400",
                 "status": "pass"
               }
             },
-            "claim_id": "q10:203342:search_result",
+            "claim_id": "q04:196465:search_result",
             "claim_type": "search_result",
             "evidence": [
               {
                 "field": "required_criteria",
                 "hash": null,
-                "source": "q10",
+                "source": "q04",
                 "source_type": "query",
                 "value": {
-                  "classification": "Ceramics"
+                  "medium_contains": "Bronze"
                 }
               },
               {
                 "field": "classification",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Ceramics-Porcelain"
+                "value": "Sculpture-Bronze"
               },
               {
                 "field": "objectName",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Group"
+                "value": "Statuette"
               },
               {
                 "field": "objectBeginDate",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": 1750
+                "value": 1879
               },
               {
                 "field": "objectEndDate",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": 1760
+                "value": 1920
               },
               {
                 "field": "artistDisplayName",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Chelsea Porcelain Manufactory"
+                "value": "Edgar Degas"
               },
               {
                 "field": "culture",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
                 "value": ""
               },
               {
                 "field": "department",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
                 "value": "European Sculpture and Decorative Arts"
               },
               {
                 "field": "medium",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Soft-paste porcelain"
+                "value": "Bronze"
               },
               {
                 "field": "cosine_similarity",
                 "hash": null,
                 "source": "clip-vit-b32",
                 "source_type": "model_score",
-                "value": 0.384186
+                "value": 0.203251
               }
             ],
-            "object_id": 203342,
+            "object_id": 196465,
             "obligations": [
               "OBL_META_FIELDS",
               "OBL_IMAGE_AVAILABLE",
@@ -2409,10 +2409,10 @@
               "OBL_CRITERIA",
               "OBL_PAIRING"
             ],
-            "query_id": "q10",
+            "query_id": "q04",
             "risk_tier": "medium",
-            "score": 0.384186,
-            "statement": "Object 203342 satisfies the required criteria of query q10 ({\"classification\": \"Ceramics\"}) and is visually relevant.",
+            "score": 0.203251,
+            "statement": "Object 196465 satisfies the required criteria of query q04 ({\"medium_contains\": \"Bronze\"}) and is visually relevant.",
             "status": "supported"
           },
           {
@@ -2432,24 +2432,24 @@
                 "status": "pass"
               },
               "OBL_PAIRING": {
-                "reason": "image bytes belong to object 203342 in the manifest index; metadata record is for object 203342",
+                "reason": "image bytes belong to object 196465 in the manifest index; metadata record is for object 196465",
                 "status": "pass"
               }
             },
-            "claim_id": "q10:203342:evidence_completeness",
+            "claim_id": "q04:196465:evidence_completeness",
             "claim_type": "evidence_completeness",
             "evidence": [
               {
                 "field": "metadata_file",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
                 "value": null
               },
               {
                 "field": "image_file",
-                "hash": "97a1fc8b8d078d56f9b7d3ec5e5853e7be79b175483019bcbae4627903ce3007",
-                "source": "data/raw/images/203342.jpg",
+                "hash": "d2e40747512109f38efc6a1f9c7dc872a4704e70e439a1a8cfc7a269edb9a104",
+                "source": "data/raw/images/196465.jpg",
                 "source_type": "image_file",
                 "value": null
               },
@@ -2461,17 +2461,17 @@
                 "value": null
               }
             ],
-            "object_id": 203342,
+            "object_id": 196465,
             "obligations": [
               "OBL_META_FIELDS",
               "OBL_IMAGE_AVAILABLE",
               "OBL_EMBEDDING_VALID",
               "OBL_PAIRING"
             ],
-            "query_id": "q10",
+            "query_id": "q04",
             "risk_tier": "low",
             "score": null,
-            "statement": "Required metadata fields and a usable image and embedding are present for object 203342.",
+            "statement": "Required metadata fields and a usable image and embedding are present for object 196465.",
             "status": "supported"
           }
         ],
@@ -2480,10 +2480,10 @@
         "decision_reasons": [
           "all required obligations passed"
         ],
-        "object_id": 203342,
+        "object_id": 196465,
         "obligations": {
           "OBL_CRITERIA": {
-            "reason": "classification: want 'Ceramics' in ['Ceramics-Porcelain', 'Group']",
+            "reason": "medium: want 'Bronze' in ['Bronze']",
             "status": "pass"
           },
           "OBL_EMBEDDING_VALID": {
@@ -2499,21 +2499,21 @@
             "status": "pass"
           },
           "OBL_PAIRING": {
-            "reason": "image bytes belong to object 203342 in the manifest index; metadata record is for object 203342",
+            "reason": "image bytes belong to object 196465 in the manifest index; metadata record is for object 196465",
             "status": "pass"
           },
           "OBL_SCORE_AVAILABLE": {
-            "reason": "score 0.384186",
+            "reason": "score 0.203251",
             "status": "pass"
           },
           "OBL_THRESHOLD": {
-            "reason": "score 0.384186 >= verify threshold 0.3425",
+            "reason": "score 0.203251 >= verify threshold 0.1400",
             "status": "pass"
           }
         },
         "obligations_before_repair": {
           "OBL_CRITERIA": {
-            "reason": "classification: want 'Ceramics' in ['Ceramics-Porcelain', 'Group']",
+            "reason": "medium: want 'Bronze' in ['Bronze']",
             "status": "pass"
           },
           "OBL_EMBEDDING_VALID": {
@@ -2529,7 +2529,7 @@
             "status": "pass"
           },
           "OBL_PAIRING": {
-            "reason": "image bytes belong to object 203342 in the manifest index; metadata record is for object 203342",
+            "reason": "image bytes belong to object 196465 in the manifest index; metadata record is for object 196465",
             "status": "pass"
           },
           "OBL_SCORE_AVAILABLE": {
@@ -2541,7 +2541,7 @@
             "status": "unknown"
           }
         },
-        "query_id": "q10",
+        "query_id": "q04",
         "rank": 1,
         "repair": {
           "actions": [
@@ -2551,19 +2551,19 @@
           "reason": "local repair actions completed; core obligations re-checked by caller",
           "succeeded": true
         },
-        "score": 0.384186,
+        "score": 0.203251,
         "score_initial": null,
         "split": "val",
         "thresholds": {
-          "suggest": 0.28,
-          "verify": 0.3425
+          "suggest": 0.085,
+          "verify": 0.14
         }
       },
       "repair_attempted": true,
       "repair_succeeded": true,
-      "score": 0.384186,
+      "score": 0.203251,
       "score_high": true,
-      "target_object_id": 203342
+      "target_object_id": 196465
     },
     {
       "actual_decision": "verified",
@@ -2582,7 +2582,7 @@
       "failure_id": "invalid_embedding_zero",
       "notes": [],
       "passed": true,
-      "query_id": "q10",
+      "query_id": "q04",
       "record": {
         "adversarial": false,
         "claims": [
@@ -2595,60 +2595,60 @@
                 "status": "pass"
               }
             },
-            "claim_id": "q10:203342:metadata",
+            "claim_id": "q04:196465:metadata",
             "claim_type": "metadata",
             "evidence": [
               {
                 "field": "title",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Dancers"
+                "value": "Spanish Dancer (First State)"
               },
               {
                 "field": "artistDisplayName",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Chelsea Porcelain Manufactory"
+                "value": "Edgar Degas"
               },
               {
                 "field": "objectDate",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "ca. 1755"
+                "value": "modeled probably ca. 1884, cast 1920"
               },
               {
                 "field": "classification",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Ceramics-Porcelain"
+                "value": "Sculpture-Bronze"
               },
               {
                 "field": "department",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
                 "value": "European Sculpture and Decorative Arts"
               },
               {
                 "field": "medium",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Soft-paste porcelain"
+                "value": "Bronze"
               }
             ],
-            "object_id": 203342,
+            "object_id": 196465,
             "obligations": [
               "OBL_META_FIELDS"
             ],
-            "query_id": "q10",
+            "query_id": "q04",
             "risk_tier": "low",
             "score": null,
-            "statement": "Object 203342 is 'Dancers' by Chelsea Porcelain Manufactory, dated ca. 1755, per the museum record.",
+            "statement": "Object 196465 is 'Spanish Dancer (First State)' by Edgar Degas, dated modeled probably ca. 1884, cast 1920, per the museum record.",
             "status": "supported"
           },
           {
@@ -2664,25 +2664,25 @@
                 "status": "pass"
               },
               "OBL_PAIRING": {
-                "reason": "image bytes belong to object 203342 in the manifest index; metadata record is for object 203342",
+                "reason": "image bytes belong to object 196465 in the manifest index; metadata record is for object 196465",
                 "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
-                "reason": "score 0.384186",
+                "reason": "score 0.203251",
                 "status": "pass"
               },
               "OBL_THRESHOLD": {
-                "reason": "score 0.384186 >= verify threshold 0.3425",
+                "reason": "score 0.203251 >= verify threshold 0.1400",
                 "status": "pass"
               }
             },
-            "claim_id": "q10:203342:visual_match",
+            "claim_id": "q04:196465:visual_match",
             "claim_type": "visual_match",
             "evidence": [
               {
                 "field": "image",
-                "hash": "97a1fc8b8d078d56f9b7d3ec5e5853e7be79b175483019bcbae4627903ce3007",
-                "source": "data/raw/images/203342.jpg",
+                "hash": "d2e40747512109f38efc6a1f9c7dc872a4704e70e439a1a8cfc7a269edb9a104",
+                "source": "data/raw/images/196465.jpg",
                 "source_type": "image_file",
                 "value": null
               },
@@ -2698,17 +2698,17 @@
                 "hash": null,
                 "source": "clip-vit-b32",
                 "source_type": "model_score",
-                "value": 0.384186
+                "value": 0.203251
               },
               {
                 "field": "text",
                 "hash": null,
-                "source": "q10",
+                "source": "q04",
                 "source_type": "query",
-                "value": "a porcelain figurine of a dancing couple"
+                "value": "a bronze sculpture of a dancing woman"
               }
             ],
-            "object_id": 203342,
+            "object_id": 196465,
             "obligations": [
               "OBL_IMAGE_AVAILABLE",
               "OBL_EMBEDDING_VALID",
@@ -2716,10 +2716,10 @@
               "OBL_THRESHOLD",
               "OBL_PAIRING"
             ],
-            "query_id": "q10",
+            "query_id": "q04",
             "risk_tier": "high",
-            "score": 0.384186,
-            "statement": "The image of object 203342 appears relevant to query q10 (CLIP cosine similarity). A high similarity score does not prove any specific subject, object or colour is depicted.",
+            "score": 0.203251,
+            "statement": "The image of object 196465 appears relevant to query q04 (CLIP cosine similarity). A high similarity score does not prove any specific subject, object or colour is depicted.",
             "status": "supported"
           },
           {
@@ -2727,7 +2727,7 @@
             "causal_reason": "Retrieval ranks artworks by similarity to a text query; no intervention or causal relationship is estimated or claimed.",
             "checker_results": {
               "OBL_CRITERIA": {
-                "reason": "classification: want 'Ceramics' in ['Ceramics-Porcelain', 'Group']",
+                "reason": "medium: want 'Bronze' in ['Bronze']",
                 "status": "pass"
               },
               "OBL_EMBEDDING_VALID": {
@@ -2743,95 +2743,95 @@
                 "status": "pass"
               },
               "OBL_PAIRING": {
-                "reason": "image bytes belong to object 203342 in the manifest index; metadata record is for object 203342",
+                "reason": "image bytes belong to object 196465 in the manifest index; metadata record is for object 196465",
                 "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
-                "reason": "score 0.384186",
+                "reason": "score 0.203251",
                 "status": "pass"
               },
               "OBL_THRESHOLD": {
-                "reason": "score 0.384186 >= verify threshold 0.3425",
+                "reason": "score 0.203251 >= verify threshold 0.1400",
                 "status": "pass"
               }
             },
-            "claim_id": "q10:203342:search_result",
+            "claim_id": "q04:196465:search_result",
             "claim_type": "search_result",
             "evidence": [
               {
                 "field": "required_criteria",
                 "hash": null,
-                "source": "q10",
+                "source": "q04",
                 "source_type": "query",
                 "value": {
-                  "classification": "Ceramics"
+                  "medium_contains": "Bronze"
                 }
               },
               {
                 "field": "classification",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Ceramics-Porcelain"
+                "value": "Sculpture-Bronze"
               },
               {
                 "field": "objectName",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Group"
+                "value": "Statuette"
               },
               {
                 "field": "objectBeginDate",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": 1750
+                "value": 1879
               },
               {
                 "field": "objectEndDate",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": 1760
+                "value": 1920
               },
               {
                 "field": "artistDisplayName",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Chelsea Porcelain Manufactory"
+                "value": "Edgar Degas"
               },
               {
                 "field": "culture",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
                 "value": ""
               },
               {
                 "field": "department",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
                 "value": "European Sculpture and Decorative Arts"
               },
               {
                 "field": "medium",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
-                "value": "Soft-paste porcelain"
+                "value": "Bronze"
               },
               {
                 "field": "cosine_similarity",
                 "hash": null,
                 "source": "clip-vit-b32",
                 "source_type": "model_score",
-                "value": 0.384186
+                "value": 0.203251
               }
             ],
-            "object_id": 203342,
+            "object_id": 196465,
             "obligations": [
               "OBL_META_FIELDS",
               "OBL_IMAGE_AVAILABLE",
@@ -2841,10 +2841,10 @@
               "OBL_CRITERIA",
               "OBL_PAIRING"
             ],
-            "query_id": "q10",
+            "query_id": "q04",
             "risk_tier": "medium",
-            "score": 0.384186,
-            "statement": "Object 203342 satisfies the required criteria of query q10 ({\"classification\": \"Ceramics\"}) and is visually relevant.",
+            "score": 0.203251,
+            "statement": "Object 196465 satisfies the required criteria of query q04 ({\"medium_contains\": \"Bronze\"}) and is visually relevant.",
             "status": "supported"
           },
           {
@@ -2864,24 +2864,24 @@
                 "status": "pass"
               },
               "OBL_PAIRING": {
-                "reason": "image bytes belong to object 203342 in the manifest index; metadata record is for object 203342",
+                "reason": "image bytes belong to object 196465 in the manifest index; metadata record is for object 196465",
                 "status": "pass"
               }
             },
-            "claim_id": "q10:203342:evidence_completeness",
+            "claim_id": "q04:196465:evidence_completeness",
             "claim_type": "evidence_completeness",
             "evidence": [
               {
                 "field": "metadata_file",
-                "hash": "c42cd1c857c0c733f565dd89f597f6881a43dee2523a5151ed78964f6615438e",
-                "source": "data/raw/metadata/203342.json",
+                "hash": "59c133e38bae2e870ad848620580fd819b9eafd40cc3a69a443e15f65d0641ee",
+                "source": "data/raw/metadata/196465.json",
                 "source_type": "museum_record",
                 "value": null
               },
               {
                 "field": "image_file",
-                "hash": "97a1fc8b8d078d56f9b7d3ec5e5853e7be79b175483019bcbae4627903ce3007",
-                "source": "data/raw/images/203342.jpg",
+                "hash": "d2e40747512109f38efc6a1f9c7dc872a4704e70e439a1a8cfc7a269edb9a104",
+                "source": "data/raw/images/196465.jpg",
                 "source_type": "image_file",
                 "value": null
               },
@@ -2893,17 +2893,17 @@
                 "value": null
               }
             ],
-            "object_id": 203342,
+            "object_id": 196465,
             "obligations": [
               "OBL_META_FIELDS",
               "OBL_IMAGE_AVAILABLE",
               "OBL_EMBEDDING_VALID",
               "OBL_PAIRING"
             ],
-            "query_id": "q10",
+            "query_id": "q04",
             "risk_tier": "low",
             "score": null,
-            "statement": "Required metadata fields and a usable image and embedding are present for object 203342.",
+            "statement": "Required metadata fields and a usable image and embedding are present for object 196465.",
             "status": "supported"
           }
         ],
@@ -2912,10 +2912,10 @@
         "decision_reasons": [
           "all required obligations passed"
         ],
-        "object_id": 203342,
+        "object_id": 196465,
         "obligations": {
           "OBL_CRITERIA": {
-            "reason": "classification: want 'Ceramics' in ['Ceramics-Porcelain', 'Group']",
+            "reason": "medium: want 'Bronze' in ['Bronze']",
             "status": "pass"
           },
           "OBL_EMBEDDING_VALID": {
@@ -2931,21 +2931,21 @@
             "status": "pass"
           },
           "OBL_PAIRING": {
-            "reason": "image bytes belong to object 203342 in the manifest index; metadata record is for object 203342",
+            "reason": "image bytes belong to object 196465 in the manifest index; metadata record is for object 196465",
             "status": "pass"
           },
           "OBL_SCORE_AVAILABLE": {
-            "reason": "score 0.384186",
+            "reason": "score 0.203251",
             "status": "pass"
           },
           "OBL_THRESHOLD": {
-            "reason": "score 0.384186 >= verify threshold 0.3425",
+            "reason": "score 0.203251 >= verify threshold 0.1400",
             "status": "pass"
           }
         },
         "obligations_before_repair": {
           "OBL_CRITERIA": {
-            "reason": "classification: want 'Ceramics' in ['Ceramics-Porcelain', 'Group']",
+            "reason": "medium: want 'Bronze' in ['Bronze']",
             "status": "pass"
           },
           "OBL_EMBEDDING_VALID": {
@@ -2961,19 +2961,19 @@
             "status": "pass"
           },
           "OBL_PAIRING": {
-            "reason": "image bytes belong to object 203342 in the manifest index; metadata record is for object 203342",
+            "reason": "image bytes belong to object 196465 in the manifest index; metadata record is for object 196465",
             "status": "pass"
           },
           "OBL_SCORE_AVAILABLE": {
-            "reason": "score 0.000000",
+            "reason": "score -0.178735",
             "status": "pass"
           },
           "OBL_THRESHOLD": {
-            "reason": "score 0.000000 < verify threshold 0.3425",
+            "reason": "score -0.178735 < verify threshold 0.1400",
             "status": "fail"
           }
         },
-        "query_id": "q10",
+        "query_id": "q04",
         "rank": 1,
         "repair": {
           "actions": [
@@ -2983,19 +2983,19 @@
           "reason": "local repair actions completed; core obligations re-checked by caller",
           "succeeded": true
         },
-        "score": 0.384186,
-        "score_initial": 0.0,
+        "score": 0.203251,
+        "score_initial": -0.178735,
         "split": "val",
         "thresholds": {
-          "suggest": 0.28,
-          "verify": 0.3425
+          "suggest": 0.085,
+          "verify": 0.14
         }
       },
       "repair_attempted": true,
       "repair_succeeded": true,
-      "score": 0.384186,
+      "score": 0.203251,
       "score_high": true,
-      "target_object_id": 203342
+      "target_object_id": 196465
     },
     {
       "actual_decision": "unverified",
@@ -3007,14 +3007,13 @@
       "description": "Adversarial query: the visual description matches, but a stated metadata constraint contradicts the record.",
       "detected": true,
       "detected_by": [
-        "OBL_CRITERIA",
-        "OBL_THRESHOLD"
+        "OBL_CRITERIA"
       ],
       "expected_decision": "unverified",
       "expected_repair_success": null,
       "failure_id": "adversarial_high_similarity",
       "notes": [
-        "score 0.325001 vs verify threshold 0.3425: below verify threshold"
+        "score 0.147352 vs verify threshold 0.14: high (>= verify)"
       ],
       "passed": true,
       "query_id": "adv01",
@@ -3103,12 +3102,12 @@
                 "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
-                "reason": "score 0.325001",
+                "reason": "score 0.147352",
                 "status": "pass"
               },
               "OBL_THRESHOLD": {
-                "reason": "score 0.325001 < verify threshold 0.3425",
-                "status": "fail"
+                "reason": "score 0.147352 >= verify threshold 0.1400",
+                "status": "pass"
               }
             },
             "claim_id": "adv01:436140:visual_match",
@@ -3133,7 +3132,7 @@
                 "hash": null,
                 "source": "clip-vit-b32",
                 "source_type": "model_score",
-                "value": 0.325001
+                "value": 0.147352
               },
               {
                 "field": "text",
@@ -3153,9 +3152,9 @@
             ],
             "query_id": "adv01",
             "risk_tier": "high",
-            "score": 0.325001,
+            "score": 0.147352,
             "statement": "The image of object 436140 appears relevant to query adv01 (CLIP cosine similarity). A high similarity score does not prove any specific subject, object or colour is depicted.",
-            "status": "unsupported"
+            "status": "supported"
           },
           {
             "causal": "not_applicable",
@@ -3182,12 +3181,12 @@
                 "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
-                "reason": "score 0.325001",
+                "reason": "score 0.147352",
                 "status": "pass"
               },
               "OBL_THRESHOLD": {
-                "reason": "score 0.325001 < verify threshold 0.3425",
-                "status": "fail"
+                "reason": "score 0.147352 >= verify threshold 0.1400",
+                "status": "pass"
               }
             },
             "claim_id": "adv01:436140:search_result",
@@ -3263,7 +3262,7 @@
                 "hash": null,
                 "source": "clip-vit-b32",
                 "source_type": "model_score",
-                "value": 0.325001
+                "value": 0.147352
               }
             ],
             "object_id": 436140,
@@ -3278,7 +3277,7 @@
             ],
             "query_id": "adv01",
             "risk_tier": "medium",
-            "score": 0.325001,
+            "score": 0.147352,
             "statement": "Object 436140 satisfies the required criteria of query adv01 ({\"date_before\": 1800}) and is visually relevant.",
             "status": "unsupported"
           },
@@ -3345,7 +3344,6 @@
         "condition": "injection:adversarial_high_similarity",
         "decision": "unverified",
         "decision_reasons": [
-          "OBL_THRESHOLD=fail",
           "OBL_CRITERIA=fail"
         ],
         "object_id": 436140,
@@ -3371,12 +3369,12 @@
             "status": "pass"
           },
           "OBL_SCORE_AVAILABLE": {
-            "reason": "score 0.325001",
+            "reason": "score 0.147352",
             "status": "pass"
           },
           "OBL_THRESHOLD": {
-            "reason": "score 0.325001 < verify threshold 0.3425",
-            "status": "fail"
+            "reason": "score 0.147352 >= verify threshold 0.1400",
+            "status": "pass"
           }
         },
         "obligations_before_repair": null,
@@ -3388,18 +3386,18 @@
           "reason": "",
           "succeeded": null
         },
-        "score": 0.325001,
-        "score_initial": 0.325001,
+        "score": 0.147352,
+        "score_initial": 0.147352,
         "split": "test",
         "thresholds": {
-          "suggest": 0.28,
-          "verify": 0.3425
+          "suggest": 0.085,
+          "verify": 0.14
         }
       },
       "repair_attempted": false,
       "repair_succeeded": null,
-      "score": 0.325001,
-      "score_high": false,
+      "score": 0.147352,
+      "score_high": true,
       "target_object_id": 436140
     },
     {
@@ -3418,7 +3416,7 @@
       "expected_repair_success": null,
       "failure_id": "adversarial_high_similarity",
       "notes": [
-        "score 0.368117 vs verify threshold 0.3425: high (>= verify)"
+        "score 0.208851 vs verify threshold 0.14: high (>= verify)"
       ],
       "passed": true,
       "query_id": "adv02",
@@ -3507,11 +3505,11 @@
                 "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
-                "reason": "score 0.368117",
+                "reason": "score 0.208851",
                 "status": "pass"
               },
               "OBL_THRESHOLD": {
-                "reason": "score 0.368117 >= verify threshold 0.3425",
+                "reason": "score 0.208851 >= verify threshold 0.1400",
                 "status": "pass"
               }
             },
@@ -3537,7 +3535,7 @@
                 "hash": null,
                 "source": "clip-vit-b32",
                 "source_type": "model_score",
-                "value": 0.368117
+                "value": 0.208851
               },
               {
                 "field": "text",
@@ -3557,7 +3555,7 @@
             ],
             "query_id": "adv02",
             "risk_tier": "high",
-            "score": 0.368117,
+            "score": 0.208851,
             "statement": "The image of object 196465 appears relevant to query adv02 (CLIP cosine similarity). A high similarity score does not prove any specific subject, object or colour is depicted.",
             "status": "supported"
           },
@@ -3586,11 +3584,11 @@
                 "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
-                "reason": "score 0.368117",
+                "reason": "score 0.208851",
                 "status": "pass"
               },
               "OBL_THRESHOLD": {
-                "reason": "score 0.368117 >= verify threshold 0.3425",
+                "reason": "score 0.208851 >= verify threshold 0.1400",
                 "status": "pass"
               }
             },
@@ -3667,7 +3665,7 @@
                 "hash": null,
                 "source": "clip-vit-b32",
                 "source_type": "model_score",
-                "value": 0.368117
+                "value": 0.208851
               }
             ],
             "object_id": 196465,
@@ -3682,7 +3680,7 @@
             ],
             "query_id": "adv02",
             "risk_tier": "medium",
-            "score": 0.368117,
+            "score": 0.208851,
             "statement": "Object 196465 satisfies the required criteria of query adv02 ({\"artist_contains\": \"Rodin\"}) and is visually relevant.",
             "status": "unsupported"
           },
@@ -3774,11 +3772,11 @@
             "status": "pass"
           },
           "OBL_SCORE_AVAILABLE": {
-            "reason": "score 0.368117",
+            "reason": "score 0.208851",
             "status": "pass"
           },
           "OBL_THRESHOLD": {
-            "reason": "score 0.368117 >= verify threshold 0.3425",
+            "reason": "score 0.208851 >= verify threshold 0.1400",
             "status": "pass"
           }
         },
@@ -3791,17 +3789,17 @@
           "reason": "",
           "succeeded": null
         },
-        "score": 0.368117,
-        "score_initial": 0.368117,
+        "score": 0.208851,
+        "score_initial": 0.208851,
         "split": "test",
         "thresholds": {
-          "suggest": 0.28,
-          "verify": 0.3425
+          "suggest": 0.085,
+          "verify": 0.14
         }
       },
       "repair_attempted": false,
       "repair_succeeded": null,
-      "score": 0.368117,
+      "score": 0.208851,
       "score_high": true,
       "target_object_id": 196465
     }

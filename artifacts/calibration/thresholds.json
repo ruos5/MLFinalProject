@@ -6,707 +6,707 @@
       "admitted": 150,
       "false_admission_rate": 0.6666666666666666,
       "relevant_admitted": 50,
-      "threshold": 0.15
+      "threshold": 0.0
     },
     {
       "admission_precision": 0.3333333333333333,
       "admitted": 150,
       "false_admission_rate": 0.6666666666666666,
       "relevant_admitted": 50,
-      "threshold": 0.1525
+      "threshold": 0.0025
     },
     {
       "admission_precision": 0.3333333333333333,
       "admitted": 150,
       "false_admission_rate": 0.6666666666666666,
       "relevant_admitted": 50,
-      "threshold": 0.155
+      "threshold": 0.005
     },
     {
       "admission_precision": 0.3333333333333333,
       "admitted": 150,
       "false_admission_rate": 0.6666666666666666,
       "relevant_admitted": 50,
-      "threshold": 0.1575
+      "threshold": 0.0075
     },
     {
       "admission_precision": 0.3333333333333333,
       "admitted": 150,
       "false_admission_rate": 0.6666666666666666,
       "relevant_admitted": 50,
-      "threshold": 0.16
+      "threshold": 0.01
     },
     {
       "admission_precision": 0.3333333333333333,
       "admitted": 150,
       "false_admission_rate": 0.6666666666666666,
       "relevant_admitted": 50,
-      "threshold": 0.1625
+      "threshold": 0.0125
     },
     {
       "admission_precision": 0.3333333333333333,
       "admitted": 150,
       "false_admission_rate": 0.6666666666666666,
       "relevant_admitted": 50,
-      "threshold": 0.165
+      "threshold": 0.015
     },
     {
       "admission_precision": 0.3333333333333333,
       "admitted": 150,
       "false_admission_rate": 0.6666666666666666,
       "relevant_admitted": 50,
-      "threshold": 0.1675
+      "threshold": 0.0175
     },
     {
       "admission_precision": 0.3333333333333333,
       "admitted": 150,
       "false_admission_rate": 0.6666666666666666,
       "relevant_admitted": 50,
-      "threshold": 0.17
+      "threshold": 0.02
     },
     {
       "admission_precision": 0.3333333333333333,
       "admitted": 150,
       "false_admission_rate": 0.6666666666666666,
       "relevant_admitted": 50,
-      "threshold": 0.1725
+      "threshold": 0.0225
     },
     {
       "admission_precision": 0.3333333333333333,
       "admitted": 150,
       "false_admission_rate": 0.6666666666666666,
       "relevant_admitted": 50,
-      "threshold": 0.175
+      "threshold": 0.025
     },
     {
       "admission_precision": 0.3333333333333333,
       "admitted": 150,
       "false_admission_rate": 0.6666666666666666,
       "relevant_admitted": 50,
-      "threshold": 0.1775
+      "threshold": 0.0275
     },
     {
       "admission_precision": 0.3333333333333333,
       "admitted": 150,
       "false_admission_rate": 0.6666666666666666,
       "relevant_admitted": 50,
-      "threshold": 0.18
+      "threshold": 0.03
     },
     {
       "admission_precision": 0.3333333333333333,
       "admitted": 150,
       "false_admission_rate": 0.6666666666666666,
       "relevant_admitted": 50,
-      "threshold": 0.1825
+      "threshold": 0.0325
     },
     {
       "admission_precision": 0.3333333333333333,
       "admitted": 150,
       "false_admission_rate": 0.6666666666666666,
       "relevant_admitted": 50,
-      "threshold": 0.185
+      "threshold": 0.035
     },
     {
       "admission_precision": 0.3333333333333333,
       "admitted": 150,
       "false_admission_rate": 0.6666666666666666,
       "relevant_admitted": 50,
-      "threshold": 0.1875
+      "threshold": 0.0375
     },
     {
       "admission_precision": 0.3333333333333333,
       "admitted": 150,
       "false_admission_rate": 0.6666666666666666,
       "relevant_admitted": 50,
-      "threshold": 0.19
+      "threshold": 0.04
     },
     {
       "admission_precision": 0.3333333333333333,
       "admitted": 150,
       "false_admission_rate": 0.6666666666666666,
       "relevant_admitted": 50,
-      "threshold": 0.1925
+      "threshold": 0.0425
     },
     {
       "admission_precision": 0.3333333333333333,
       "admitted": 150,
       "false_admission_rate": 0.6666666666666666,
       "relevant_admitted": 50,
-      "threshold": 0.195
+      "threshold": 0.045
     },
     {
       "admission_precision": 0.3333333333333333,
       "admitted": 150,
       "false_admission_rate": 0.6666666666666666,
       "relevant_admitted": 50,
-      "threshold": 0.1975
+      "threshold": 0.0475
     },
     {
       "admission_precision": 0.3333333333333333,
       "admitted": 150,
       "false_admission_rate": 0.6666666666666666,
       "relevant_admitted": 50,
-      "threshold": 0.2
+      "threshold": 0.05
     },
     {
       "admission_precision": 0.3333333333333333,
       "admitted": 150,
       "false_admission_rate": 0.6666666666666666,
       "relevant_admitted": 50,
-      "threshold": 0.2025
+      "threshold": 0.0525
     },
     {
-      "admission_precision": 0.3333333333333333,
-      "admitted": 150,
-      "false_admission_rate": 0.6666666666666666,
-      "relevant_admitted": 50,
-      "threshold": 0.205
-    },
-    {
-      "admission_precision": 0.3333333333333333,
-      "admitted": 150,
-      "false_admission_rate": 0.6666666666666666,
-      "relevant_admitted": 50,
-      "threshold": 0.2075
-    },
-    {
-      "admission_precision": 0.3333333333333333,
-      "admitted": 150,
-      "false_admission_rate": 0.6666666666666666,
-      "relevant_admitted": 50,
-      "threshold": 0.21
-    },
-    {
-      "admission_precision": 0.3333333333333333,
-      "admitted": 150,
-      "false_admission_rate": 0.6666666666666666,
-      "relevant_admitted": 50,
-      "threshold": 0.2125
-    },
-    {
-      "admission_precision": 0.33557046979865773,
-      "admitted": 149,
-      "false_admission_rate": 0.6644295302013423,
-      "relevant_admitted": 50,
-      "threshold": 0.215
-    },
-    {
-      "admission_precision": 0.33783783783783783,
-      "admitted": 148,
-      "false_admission_rate": 0.6621621621621622,
-      "relevant_admitted": 50,
-      "threshold": 0.2175
-    },
-    {
-      "admission_precision": 0.3401360544217687,
-      "admitted": 147,
-      "false_admission_rate": 0.6598639455782312,
-      "relevant_admitted": 50,
-      "threshold": 0.22
-    },
-    {
-      "admission_precision": 0.3401360544217687,
-      "admitted": 147,
-      "false_admission_rate": 0.6598639455782312,
-      "relevant_admitted": 50,
-      "threshold": 0.2225
-    },
-    {
-      "admission_precision": 0.3448275862068966,
+      "admission_precision": 0.33793103448275863,
       "admitted": 145,
-      "false_admission_rate": 0.6551724137931034,
-      "relevant_admitted": 50,
-      "threshold": 0.225
+      "false_admission_rate": 0.6620689655172414,
+      "relevant_admitted": 49,
+      "threshold": 0.055
     },
     {
-      "admission_precision": 0.3472222222222222,
-      "admitted": 144,
-      "false_admission_rate": 0.6527777777777778,
-      "relevant_admitted": 50,
-      "threshold": 0.2275
+      "admission_precision": 0.34265734265734266,
+      "admitted": 143,
+      "false_admission_rate": 0.6573426573426573,
+      "relevant_admitted": 49,
+      "threshold": 0.0575
     },
     {
-      "admission_precision": 0.35714285714285715,
-      "admitted": 140,
-      "false_admission_rate": 0.6428571428571429,
-      "relevant_admitted": 50,
-      "threshold": 0.23
+      "admission_precision": 0.3475177304964539,
+      "admitted": 141,
+      "false_admission_rate": 0.6524822695035462,
+      "relevant_admitted": 49,
+      "threshold": 0.06
     },
     {
-      "admission_precision": 0.35714285714285715,
-      "admitted": 140,
-      "false_admission_rate": 0.6428571428571429,
-      "relevant_admitted": 50,
-      "threshold": 0.2325
+      "admission_precision": 0.35251798561151076,
+      "admitted": 139,
+      "false_admission_rate": 0.6474820143884892,
+      "relevant_admitted": 49,
+      "threshold": 0.0625
     },
     {
-      "admission_precision": 0.36231884057971014,
-      "admitted": 138,
-      "false_admission_rate": 0.6376811594202898,
-      "relevant_admitted": 50,
-      "threshold": 0.235
+      "admission_precision": 0.35251798561151076,
+      "admitted": 139,
+      "false_admission_rate": 0.6474820143884892,
+      "relevant_admitted": 49,
+      "threshold": 0.065
     },
     {
-      "admission_precision": 0.36231884057971014,
-      "admitted": 138,
-      "false_admission_rate": 0.6376811594202898,
-      "relevant_admitted": 50,
-      "threshold": 0.2375
-    },
-    {
-      "admission_precision": 0.36231884057971014,
-      "admitted": 138,
-      "false_admission_rate": 0.6376811594202898,
-      "relevant_admitted": 50,
-      "threshold": 0.24
-    },
-    {
-      "admission_precision": 0.36496350364963503,
-      "admitted": 137,
-      "false_admission_rate": 0.635036496350365,
-      "relevant_admitted": 50,
-      "threshold": 0.2425
-    },
-    {
-      "admission_precision": 0.36764705882352944,
-      "admitted": 136,
-      "false_admission_rate": 0.6323529411764706,
-      "relevant_admitted": 50,
-      "threshold": 0.245
-    },
-    {
-      "admission_precision": 0.37037037037037035,
-      "admitted": 135,
-      "false_admission_rate": 0.6296296296296297,
-      "relevant_admitted": 50,
-      "threshold": 0.2475
+      "admission_precision": 0.3656716417910448,
+      "admitted": 134,
+      "false_admission_rate": 0.6343283582089553,
+      "relevant_admitted": 49,
+      "threshold": 0.0675
     },
     {
       "admission_precision": 0.3858267716535433,
       "admitted": 127,
       "false_admission_rate": 0.6141732283464567,
       "relevant_admitted": 49,
-      "threshold": 0.25
+      "threshold": 0.07
     },
     {
       "admission_precision": 0.4016393442622951,
       "admitted": 122,
       "false_admission_rate": 0.5983606557377049,
       "relevant_admitted": 49,
-      "threshold": 0.2525
+      "threshold": 0.0725
     },
     {
-      "admission_precision": 0.4188034188034188,
-      "admitted": 117,
-      "false_admission_rate": 0.5811965811965812,
-      "relevant_admitted": 49,
-      "threshold": 0.255
-    },
-    {
-      "admission_precision": 0.41739130434782606,
-      "admitted": 115,
-      "false_admission_rate": 0.5826086956521739,
+      "admission_precision": 0.40336134453781514,
+      "admitted": 119,
+      "false_admission_rate": 0.5966386554621849,
       "relevant_admitted": 48,
-      "threshold": 0.2575
+      "threshold": 0.075
     },
     {
-      "admission_precision": 0.4247787610619469,
+      "admission_precision": 0.41379310344827586,
+      "admitted": 116,
+      "false_admission_rate": 0.5862068965517241,
+      "relevant_admitted": 48,
+      "threshold": 0.0775
+    },
+    {
+      "admission_precision": 0.415929203539823,
       "admitted": 113,
-      "false_admission_rate": 0.5752212389380531,
-      "relevant_admitted": 48,
-      "threshold": 0.26
-    },
-    {
-      "admission_precision": 0.42857142857142855,
-      "admitted": 112,
-      "false_admission_rate": 0.5714285714285714,
-      "relevant_admitted": 48,
-      "threshold": 0.2625
-    },
-    {
-      "admission_precision": 0.42342342342342343,
-      "admitted": 111,
-      "false_admission_rate": 0.5765765765765766,
+      "false_admission_rate": 0.584070796460177,
       "relevant_admitted": 47,
-      "threshold": 0.265
+      "threshold": 0.08
     },
     {
-      "admission_precision": 0.43119266055045874,
-      "admitted": 109,
-      "false_admission_rate": 0.5688073394495413,
-      "relevant_admitted": 47,
-      "threshold": 0.2675
+      "admission_precision": 0.41818181818181815,
+      "admitted": 110,
+      "false_admission_rate": 0.5818181818181818,
+      "relevant_admitted": 46,
+      "threshold": 0.0825
     },
     {
       "admission_precision": 0.42857142857142855,
       "admitted": 105,
       "false_admission_rate": 0.5714285714285714,
       "relevant_admitted": 45,
-      "threshold": 0.27
+      "threshold": 0.085
     },
     {
-      "admission_precision": 0.4326923076923077,
-      "admitted": 104,
-      "false_admission_rate": 0.5673076923076923,
-      "relevant_admitted": 45,
-      "threshold": 0.2725
-    },
-    {
-      "admission_precision": 0.4326923076923077,
-      "admitted": 104,
-      "false_admission_rate": 0.5673076923076923,
-      "relevant_admitted": 45,
-      "threshold": 0.275
-    },
-    {
-      "admission_precision": 0.44554455445544555,
-      "admitted": 101,
-      "false_admission_rate": 0.5544554455445545,
-      "relevant_admitted": 45,
-      "threshold": 0.2775
-    },
-    {
-      "admission_precision": 0.44554455445544555,
-      "admitted": 101,
-      "false_admission_rate": 0.5544554455445545,
-      "relevant_admitted": 45,
-      "threshold": 0.28
-    },
-    {
-      "admission_precision": 0.43434343434343436,
+      "admission_precision": 0.4444444444444444,
       "admitted": 99,
-      "false_admission_rate": 0.5656565656565656,
-      "relevant_admitted": 43,
-      "threshold": 0.2825
+      "false_admission_rate": 0.5555555555555556,
+      "relevant_admitted": 44,
+      "threshold": 0.0875
     },
     {
-      "admission_precision": 0.4479166666666667,
-      "admitted": 96,
-      "false_admission_rate": 0.5520833333333334,
-      "relevant_admitted": 43,
-      "threshold": 0.285
-    },
-    {
-      "admission_precision": 0.45263157894736844,
+      "admission_precision": 0.4631578947368421,
       "admitted": 95,
-      "false_admission_rate": 0.5473684210526316,
-      "relevant_admitted": 43,
-      "threshold": 0.2875
+      "false_admission_rate": 0.5368421052631579,
+      "relevant_admitted": 44,
+      "threshold": 0.09
     },
     {
-      "admission_precision": 0.48314606741573035,
-      "admitted": 89,
-      "false_admission_rate": 0.5168539325842697,
-      "relevant_admitted": 43,
-      "threshold": 0.29
+      "admission_precision": 0.4731182795698925,
+      "admitted": 93,
+      "false_admission_rate": 0.5268817204301075,
+      "relevant_admitted": 44,
+      "threshold": 0.0925
     },
     {
-      "admission_precision": 0.5384615384615384,
-      "admitted": 78,
-      "false_admission_rate": 0.46153846153846156,
-      "relevant_admitted": 42,
-      "threshold": 0.2925
-    },
-    {
-      "admission_precision": 0.5454545454545454,
-      "admitted": 77,
-      "false_admission_rate": 0.45454545454545453,
-      "relevant_admitted": 42,
-      "threshold": 0.295
-    },
-    {
-      "admission_precision": 0.5138888888888888,
-      "admitted": 72,
-      "false_admission_rate": 0.4861111111111111,
-      "relevant_admitted": 37,
-      "threshold": 0.2975
-    },
-    {
-      "admission_precision": 0.5217391304347826,
-      "admitted": 69,
-      "false_admission_rate": 0.4782608695652174,
-      "relevant_admitted": 36,
-      "threshold": 0.3
+      "admission_precision": 0.4888888888888889,
+      "admitted": 90,
+      "false_admission_rate": 0.5111111111111111,
+      "relevant_admitted": 44,
+      "threshold": 0.095
     },
     {
       "admission_precision": 0.5,
-      "admitted": 62,
+      "admitted": 86,
       "false_admission_rate": 0.5,
-      "relevant_admitted": 31,
-      "threshold": 0.3025
+      "relevant_admitted": 43,
+      "threshold": 0.0975
     },
     {
-      "admission_precision": 0.5087719298245614,
-      "admitted": 57,
-      "false_admission_rate": 0.49122807017543857,
+      "admission_precision": 0.5061728395061729,
+      "admitted": 81,
+      "false_admission_rate": 0.49382716049382713,
+      "relevant_admitted": 41,
+      "threshold": 0.1
+    },
+    {
+      "admission_precision": 0.5125,
+      "admitted": 80,
+      "false_admission_rate": 0.4875,
+      "relevant_admitted": 41,
+      "threshold": 0.1025
+    },
+    {
+      "admission_precision": 0.5063291139240507,
+      "admitted": 79,
+      "false_admission_rate": 0.4936708860759494,
+      "relevant_admitted": 40,
+      "threshold": 0.105
+    },
+    {
+      "admission_precision": 0.5066666666666667,
+      "admitted": 75,
+      "false_admission_rate": 0.49333333333333335,
+      "relevant_admitted": 38,
+      "threshold": 0.1075
+    },
+    {
+      "admission_precision": 0.5211267605633803,
+      "admitted": 71,
+      "false_admission_rate": 0.4788732394366197,
+      "relevant_admitted": 37,
+      "threshold": 0.11
+    },
+    {
+      "admission_precision": 0.5483870967741935,
+      "admitted": 62,
+      "false_admission_rate": 0.45161290322580644,
+      "relevant_admitted": 34,
+      "threshold": 0.1125
+    },
+    {
+      "admission_precision": 0.5357142857142857,
+      "admitted": 56,
+      "false_admission_rate": 0.4642857142857143,
+      "relevant_admitted": 30,
+      "threshold": 0.115
+    },
+    {
+      "admission_precision": 0.5686274509803921,
+      "admitted": 51,
+      "false_admission_rate": 0.43137254901960786,
       "relevant_admitted": 29,
-      "threshold": 0.305
+      "threshold": 0.1175
     },
     {
-      "admission_precision": 0.5283018867924528,
-      "admitted": 53,
-      "false_admission_rate": 0.4716981132075472,
-      "relevant_admitted": 28,
-      "threshold": 0.3075
-    },
-    {
-      "admission_precision": 0.5319148936170213,
+      "admission_precision": 0.5957446808510638,
       "admitted": 47,
-      "false_admission_rate": 0.46808510638297873,
-      "relevant_admitted": 25,
-      "threshold": 0.31
+      "false_admission_rate": 0.40425531914893614,
+      "relevant_admitted": 28,
+      "threshold": 0.12
     },
     {
-      "admission_precision": 0.5227272727272727,
+      "admission_precision": 0.6136363636363636,
       "admitted": 44,
-      "false_admission_rate": 0.4772727272727273,
-      "relevant_admitted": 23,
-      "threshold": 0.3125
+      "false_admission_rate": 0.38636363636363635,
+      "relevant_admitted": 27,
+      "threshold": 0.1225
     },
     {
-      "admission_precision": 0.5476190476190477,
-      "admitted": 42,
-      "false_admission_rate": 0.4523809523809524,
-      "relevant_admitted": 23,
-      "threshold": 0.315
-    },
-    {
-      "admission_precision": 0.5526315789473685,
-      "admitted": 38,
-      "false_admission_rate": 0.4473684210526316,
-      "relevant_admitted": 21,
-      "threshold": 0.3175
-    },
-    {
-      "admission_precision": 0.5833333333333334,
+      "admission_precision": 0.6111111111111112,
       "admitted": 36,
-      "false_admission_rate": 0.4166666666666667,
-      "relevant_admitted": 21,
-      "threshold": 0.32
+      "false_admission_rate": 0.3888888888888889,
+      "relevant_admitted": 22,
+      "threshold": 0.125
     },
     {
-      "admission_precision": 0.5882352941176471,
+      "admission_precision": 0.6176470588235294,
       "admitted": 34,
-      "false_admission_rate": 0.4117647058823529,
-      "relevant_admitted": 20,
-      "threshold": 0.3225
+      "false_admission_rate": 0.38235294117647056,
+      "relevant_admitted": 21,
+      "threshold": 0.1275
     },
     {
-      "admission_precision": 0.6206896551724138,
-      "admitted": 29,
-      "false_admission_rate": 0.3793103448275862,
-      "relevant_admitted": 18,
-      "threshold": 0.325
+      "admission_precision": 0.6774193548387096,
+      "admitted": 31,
+      "false_admission_rate": 0.3225806451612903,
+      "relevant_admitted": 21,
+      "threshold": 0.13
     },
     {
-      "admission_precision": 0.6538461538461539,
-      "admitted": 26,
-      "false_admission_rate": 0.34615384615384615,
-      "relevant_admitted": 17,
-      "threshold": 0.3275
-    },
-    {
-      "admission_precision": 0.6666666666666666,
-      "admitted": 21,
-      "false_admission_rate": 0.3333333333333333,
-      "relevant_admitted": 14,
-      "threshold": 0.33
-    },
-    {
-      "admission_precision": 0.65,
-      "admitted": 20,
-      "false_admission_rate": 0.35,
-      "relevant_admitted": 13,
-      "threshold": 0.3325
-    },
-    {
-      "admission_precision": 0.7222222222222222,
-      "admitted": 18,
-      "false_admission_rate": 0.2777777777777778,
-      "relevant_admitted": 13,
-      "threshold": 0.335
-    },
-    {
-      "admission_precision": 0.7333333333333333,
-      "admitted": 15,
-      "false_admission_rate": 0.26666666666666666,
-      "relevant_admitted": 11,
-      "threshold": 0.3375
-    },
-    {
-      "admission_precision": 0.7857142857142857,
-      "admitted": 14,
-      "false_admission_rate": 0.21428571428571427,
-      "relevant_admitted": 11,
-      "threshold": 0.34
-    },
-    {
-      "admission_precision": 0.8,
-      "admitted": 10,
-      "false_admission_rate": 0.2,
-      "relevant_admitted": 8,
-      "threshold": 0.3425
-    },
-    {
-      "admission_precision": 0.8,
-      "admitted": 10,
-      "false_admission_rate": 0.2,
-      "relevant_admitted": 8,
-      "threshold": 0.345
+      "admission_precision": 0.7,
+      "admitted": 30,
+      "false_admission_rate": 0.3,
+      "relevant_admitted": 21,
+      "threshold": 0.1325
     },
     {
       "admission_precision": 0.7777777777777778,
-      "admitted": 9,
+      "admitted": 27,
       "false_admission_rate": 0.2222222222222222,
-      "relevant_admitted": 7,
-      "threshold": 0.3475
+      "relevant_admitted": 21,
+      "threshold": 0.135
     },
     {
-      "admission_precision": 0.8571428571428571,
+      "admission_precision": 0.7916666666666666,
+      "admitted": 24,
+      "false_admission_rate": 0.20833333333333334,
+      "relevant_admitted": 19,
+      "threshold": 0.1375
+    },
+    {
+      "admission_precision": 0.8181818181818182,
+      "admitted": 22,
+      "false_admission_rate": 0.18181818181818182,
+      "relevant_admitted": 18,
+      "threshold": 0.14
+    },
+    {
+      "admission_precision": 0.8333333333333334,
+      "admitted": 18,
+      "false_admission_rate": 0.16666666666666666,
+      "relevant_admitted": 15,
+      "threshold": 0.1425
+    },
+    {
+      "admission_precision": 0.875,
+      "admitted": 16,
+      "false_admission_rate": 0.125,
+      "relevant_admitted": 14,
+      "threshold": 0.145
+    },
+    {
+      "admission_precision": 0.9285714285714286,
+      "admitted": 14,
+      "false_admission_rate": 0.07142857142857142,
+      "relevant_admitted": 13,
+      "threshold": 0.1475
+    },
+    {
+      "admission_precision": 0.9230769230769231,
+      "admitted": 13,
+      "false_admission_rate": 0.07692307692307693,
+      "relevant_admitted": 12,
+      "threshold": 0.15
+    },
+    {
+      "admission_precision": 0.9090909090909091,
+      "admitted": 11,
+      "false_admission_rate": 0.09090909090909091,
+      "relevant_admitted": 10,
+      "threshold": 0.1525
+    },
+    {
+      "admission_precision": 1.0,
+      "admitted": 9,
+      "false_admission_rate": 0.0,
+      "relevant_admitted": 9,
+      "threshold": 0.155
+    },
+    {
+      "admission_precision": 1.0,
+      "admitted": 9,
+      "false_admission_rate": 0.0,
+      "relevant_admitted": 9,
+      "threshold": 0.1575
+    },
+    {
+      "admission_precision": 1.0,
+      "admitted": 8,
+      "false_admission_rate": 0.0,
+      "relevant_admitted": 8,
+      "threshold": 0.16
+    },
+    {
+      "admission_precision": 1.0,
+      "admitted": 8,
+      "false_admission_rate": 0.0,
+      "relevant_admitted": 8,
+      "threshold": 0.1625
+    },
+    {
+      "admission_precision": 1.0,
       "admitted": 7,
-      "false_admission_rate": 0.14285714285714285,
+      "false_admission_rate": 0.0,
+      "relevant_admitted": 7,
+      "threshold": 0.165
+    },
+    {
+      "admission_precision": 1.0,
+      "admitted": 7,
+      "false_admission_rate": 0.0,
+      "relevant_admitted": 7,
+      "threshold": 0.1675
+    },
+    {
+      "admission_precision": 1.0,
+      "admitted": 6,
+      "false_admission_rate": 0.0,
       "relevant_admitted": 6,
-      "threshold": 0.35
-    },
-    {
-      "admission_precision": 0.8,
-      "admitted": 5,
-      "false_admission_rate": 0.2,
-      "relevant_admitted": 4,
-      "threshold": 0.3525
-    },
-    {
-      "admission_precision": 0.8,
-      "admitted": 5,
-      "false_admission_rate": 0.2,
-      "relevant_admitted": 4,
-      "threshold": 0.355
-    },
-    {
-      "admission_precision": 0.8,
-      "admitted": 5,
-      "false_admission_rate": 0.2,
-      "relevant_admitted": 4,
-      "threshold": 0.3575
+      "threshold": 0.17
     },
     {
       "admission_precision": 1.0,
       "admitted": 4,
       "false_admission_rate": 0.0,
       "relevant_admitted": 4,
-      "threshold": 0.36
+      "threshold": 0.1725
     },
     {
       "admission_precision": 1.0,
       "admitted": 3,
       "false_admission_rate": 0.0,
       "relevant_admitted": 3,
-      "threshold": 0.3625
+      "threshold": 0.175
+    },
+    {
+      "admission_precision": 1.0,
+      "admitted": 3,
+      "false_admission_rate": 0.0,
+      "relevant_admitted": 3,
+      "threshold": 0.1775
+    },
+    {
+      "admission_precision": 1.0,
+      "admitted": 3,
+      "false_admission_rate": 0.0,
+      "relevant_admitted": 3,
+      "threshold": 0.18
     },
     {
       "admission_precision": 1.0,
       "admitted": 2,
       "false_admission_rate": 0.0,
       "relevant_admitted": 2,
-      "threshold": 0.365
+      "threshold": 0.1825
     },
     {
       "admission_precision": 1.0,
       "admitted": 2,
       "false_admission_rate": 0.0,
       "relevant_admitted": 2,
-      "threshold": 0.3675
+      "threshold": 0.185
     },
     {
       "admission_precision": 1.0,
       "admitted": 2,
       "false_admission_rate": 0.0,
       "relevant_admitted": 2,
-      "threshold": 0.37
+      "threshold": 0.1875
     },
     {
       "admission_precision": 1.0,
       "admitted": 2,
       "false_admission_rate": 0.0,
       "relevant_admitted": 2,
-      "threshold": 0.3725
+      "threshold": 0.19
     },
     {
       "admission_precision": 1.0,
       "admitted": 2,
       "false_admission_rate": 0.0,
       "relevant_admitted": 2,
-      "threshold": 0.375
+      "threshold": 0.1925
     },
     {
       "admission_precision": 1.0,
       "admitted": 2,
       "false_admission_rate": 0.0,
       "relevant_admitted": 2,
-      "threshold": 0.3775
+      "threshold": 0.195
     },
     {
       "admission_precision": 1.0,
       "admitted": 2,
       "false_admission_rate": 0.0,
       "relevant_admitted": 2,
-      "threshold": 0.38
+      "threshold": 0.1975
+    },
+    {
+      "admission_precision": 1.0,
+      "admitted": 2,
+      "false_admission_rate": 0.0,
+      "relevant_admitted": 2,
+      "threshold": 0.2
     },
     {
       "admission_precision": 1.0,
       "admitted": 1,
       "false_admission_rate": 0.0,
       "relevant_admitted": 1,
-      "threshold": 0.3825
+      "threshold": 0.2025
     },
     {
       "admission_precision": null,
       "admitted": 0,
       "false_admission_rate": null,
       "relevant_admitted": 0,
-      "threshold": 0.385
+      "threshold": 0.205
     },
     {
       "admission_precision": null,
       "admitted": 0,
       "false_admission_rate": null,
       "relevant_admitted": 0,
-      "threshold": 0.3875
+      "threshold": 0.2075
     },
     {
       "admission_precision": null,
       "admitted": 0,
       "false_admission_rate": null,
       "relevant_admitted": 0,
-      "threshold": 0.39
+      "threshold": 0.21
     },
     {
       "admission_precision": null,
       "admitted": 0,
       "false_admission_rate": null,
       "relevant_admitted": 0,
-      "threshold": 0.3925
+      "threshold": 0.2125
     },
     {
       "admission_precision": null,
       "admitted": 0,
       "false_admission_rate": null,
       "relevant_admitted": 0,
-      "threshold": 0.395
+      "threshold": 0.215
     },
     {
       "admission_precision": null,
       "admitted": 0,
       "false_admission_rate": null,
       "relevant_admitted": 0,
-      "threshold": 0.3975
+      "threshold": 0.2175
     },
     {
       "admission_precision": null,
       "admitted": 0,
       "false_admission_rate": null,
       "relevant_admitted": 0,
-      "threshold": 0.4
+      "threshold": 0.22
+    },
+    {
+      "admission_precision": null,
+      "admitted": 0,
+      "false_admission_rate": null,
+      "relevant_admitted": 0,
+      "threshold": 0.2225
+    },
+    {
+      "admission_precision": null,
+      "admitted": 0,
+      "false_admission_rate": null,
+      "relevant_admitted": 0,
+      "threshold": 0.225
+    },
+    {
+      "admission_precision": null,
+      "admitted": 0,
+      "false_admission_rate": null,
+      "relevant_admitted": 0,
+      "threshold": 0.2275
+    },
+    {
+      "admission_precision": null,
+      "admitted": 0,
+      "false_admission_rate": null,
+      "relevant_admitted": 0,
+      "threshold": 0.23
+    },
+    {
+      "admission_precision": null,
+      "admitted": 0,
+      "false_admission_rate": null,
+      "relevant_admitted": 0,
+      "threshold": 0.2325
+    },
+    {
+      "admission_precision": null,
+      "admitted": 0,
+      "false_admission_rate": null,
+      "relevant_admitted": 0,
+      "threshold": 0.235
+    },
+    {
+      "admission_precision": null,
+      "admitted": 0,
+      "false_admission_rate": null,
+      "relevant_admitted": 0,
+      "threshold": 0.2375
+    },
+    {
+      "admission_precision": null,
+      "admitted": 0,
+      "false_admission_rate": null,
+      "relevant_admitted": 0,
+      "threshold": 0.24
+    },
+    {
+      "admission_precision": null,
+      "admitted": 0,
+      "false_admission_rate": null,
+      "relevant_admitted": 0,
+      "threshold": 0.2425
+    },
+    {
+      "admission_precision": null,
+      "admitted": 0,
+      "false_admission_rate": null,
+      "relevant_admitted": 0,
+      "threshold": 0.245
+    },
+    {
+      "admission_precision": null,
+      "admitted": 0,
+      "false_admission_rate": null,
+      "relevant_admitted": 0,
+      "threshold": 0.2475
+    },
+    {
+      "admission_precision": null,
+      "admitted": 0,
+      "false_admission_rate": null,
+      "relevant_admitted": 0,
+      "threshold": 0.25
     }
   ],
   "labels_status": "draft",
@@ -715,30 +715,551 @@
     "description": "Threshold calibration on the val split only (A2 interface).\n\nRule (deterministic, documented in thresholds.json):\n  * Candidate thresholds: fixed grid start..stop (inclusive) with `step`.\n  * Admissions at threshold t = val CLIP top-k results with score >= t.\n  * verify_threshold = smallest grid t whose admission set has at least `min_admissions`\n    results and a false-admission rate (non-relevant / admitted) <= `target_false_admission_rate`.\n    If no t qualifies, the most conservative grid value (stop) is used.\n  * suggest_threshold = largest grid t <= verify_threshold such that at least\n    `suggest_relevant_coverage` of the relevant val top-k results have score >= t\n    (so most relevant items are at least suggested). If there are no relevant results,\n    suggest_threshold = verify_threshold.\nUnjudged results count as non-relevant. Thresholds are then held fixed for the test split.",
     "grid": {
       "n": 101,
-      "start": 0.15,
+      "start": 0.0,
       "step": 0.0025,
-      "stop": 0.4
+      "stop": 0.25
     },
     "min_admissions": 5,
     "suggest_relevant_coverage": 0.9,
     "target_false_admission_rate": 0.2,
     "target_met": true
   },
+  "score": {
+    "center": [
+      -0.025691313669085503,
+      0.005791179835796356,
+      -0.0038458327762782574,
+      -0.0013500850182026625,
+      0.020972097292542458,
+      0.006686470936983824,
+      0.003999719861894846,
+      -0.00017941831902135164,
+      -0.015580312348902225,
+      0.012792184017598629,
+      0.006521874573081732,
+      -0.021611440926790237,
+      -0.00041908700950443745,
+      -0.017790528014302254,
+      0.021035443991422653,
+      -0.03004830703139305,
+      0.002384560415521264,
+      -0.004164878744632006,
+      0.012764283455908298,
+      -0.007524102460592985,
+      0.027646487578749657,
+      0.030834883451461792,
+      -0.0017050706082955003,
+      0.02290572039783001,
+      0.021088654175400734,
+      0.024656277149915695,
+      -0.008340724743902683,
+      -0.005180970765650272,
+      -0.002817063592374325,
+      -0.017973870038986206,
+      0.002758803777396679,
+      0.004486777354031801,
+      -0.0008915326907299459,
+      -0.01705867052078247,
+      -0.015314062125980854,
+      0.004693856928497553,
+      -0.0004542264505289495,
+      0.002117329044267535,
+      0.018062813207507133,
+      0.06365156173706055,
+      -0.012372076511383057,
+      -0.008458840660750866,
+      0.020940326154232025,
+      -0.017837252467870712,
+      0.03519490361213684,
+      -0.12768715620040894,
+      -0.023757783696055412,
+      0.008562969043850899,
+      0.030871940776705742,
+      0.002201196039095521,
+      0.01582234352827072,
+      0.0004888453404419124,
+      0.008214393630623817,
+      -0.025585591793060303,
+      -0.0225357823073864,
+      -0.008763655088841915,
+      -0.0005944474833086133,
+      -0.018027693033218384,
+      -0.012531149201095104,
+      0.00861921813338995,
+      0.03628018870949745,
+      -0.028840912505984306,
+      0.039547450840473175,
+      0.0027712397277355194,
+      -0.0013162941904738545,
+      -0.0011560319690033793,
+      0.0067550805397331715,
+      -0.001515555428341031,
+      -0.01347231213003397,
+      -0.02375413477420807,
+      -0.0038761135656386614,
+      -0.008105581626296043,
+      -0.009297226555645466,
+      -0.006675442680716515,
+      -0.012641905806958675,
+      -0.005254912190139294,
+      0.02330503612756729,
+      -0.01416049338877201,
+      0.018486041575670242,
+      -0.02441505156457424,
+      0.0020325961522758007,
+      0.02183777466416359,
+      0.007026148959994316,
+      -0.009672872722148895,
+      0.011759811080992222,
+      0.02836364135146141,
+      0.004332170356065035,
+      -0.011346832849085331,
+      -0.03399841859936714,
+      0.002679447876289487,
+      -0.007374725304543972,
+      -0.003861128818243742,
+      -0.5486763119697571,
+      0.054155077785253525,
+      0.007961424998939037,
+      0.025195011869072914,
+      0.016771914437413216,
+      0.02067890577018261,
+      0.030559498816728592,
+      0.001190250157378614,
+      0.03381551802158356,
+      -0.0029475425835698843,
+      -0.011698470450937748,
+      0.014457253739237785,
+      0.025023354217410088,
+      -0.008994203992187977,
+      -0.13642618060112,
+      -0.007484231609851122,
+      -0.013170029036700726,
+      0.007423039060086012,
+      -0.005764272063970566,
+      -0.01761939935386181,
+      0.012513221241533756,
+      0.011883463710546494,
+      0.018081795424222946,
+      -0.012799288146197796,
+      -0.012683119624853134,
+      0.0020257069263607264,
+      0.004568450152873993,
+      0.010347282513976097,
+      0.017693575471639633,
+      -0.019651729613542557,
+      -0.010894756764173508,
+      -0.014287104830145836,
+      -0.010918914340436459,
+      -0.022639406844973564,
+      -0.0038666538894176483,
+      0.02419714815914631,
+      -0.008174405433237553,
+      0.020815331488847733,
+      0.015017763711512089,
+      -0.005040357355028391,
+      0.00445904117077589,
+      0.0761130228638649,
+      0.028383120894432068,
+      -0.01307207252830267,
+      -0.02649279683828354,
+      0.02020137570798397,
+      0.00706803984940052,
+      0.0021244592498987913,
+      -0.0028470270335674286,
+      0.010053263045847416,
+      -0.059304721653461456,
+      -0.0029140813276171684,
+      -0.023107193410396576,
+      -0.002922261832281947,
+      0.025479618459939957,
+      0.0014273544074967504,
+      -0.01677730306982994,
+      -0.004848677199333906,
+      0.007370927836745977,
+      0.00032694413675926626,
+      0.04118133336305618,
+      0.0014683628687635064,
+      0.009932941757142544,
+      -0.018338968977332115,
+      -0.023749645799398422,
+      -0.01958894357085228,
+      0.012216816656291485,
+      0.02739819698035717,
+      -0.0019445419311523438,
+      -0.006575531791895628,
+      -0.021731195971369743,
+      -0.003982840571552515,
+      -0.004025537054985762,
+      0.03128121420741081,
+      0.015084067359566689,
+      0.0016559025971218944,
+      -0.022479597479104996,
+      0.0024328813888132572,
+      0.008859913796186447,
+      -0.01660197786986828,
+      -0.012764353305101395,
+      -0.009866139851510525,
+      -0.014364026486873627,
+      0.0034190474543720484,
+      -0.007936835289001465,
+      0.008182168006896973,
+      0.06831608712673187,
+      0.007724178954958916,
+      0.007357850205153227,
+      0.013722880743443966,
+      0.017598723992705345,
+      0.0009470036602579057,
+      -0.0030955851543694735,
+      0.005664398428052664,
+      0.007261030841618776,
+      0.006560901179909706,
+      -0.004446248058229685,
+      0.016496801748871803,
+      -0.006823032628744841,
+      0.004668551497161388,
+      0.027416354045271873,
+      -0.0020463070832192898,
+      0.018159547820687294,
+      0.004598973784595728,
+      0.024275656789541245,
+      0.004981381818652153,
+      -0.04636378586292267,
+      0.00474208127707243,
+      0.026977596804499626,
+      0.00925417523831129,
+      -0.014072839170694351,
+      0.011578479781746864,
+      0.03280169144272804,
+      -0.01572655700147152,
+      -0.012785404920578003,
+      -0.004184668883681297,
+      -0.03162543103098869,
+      0.00484563410282135,
+      -0.021635381504893303,
+      0.0819365531206131,
+      -0.006852862890809774,
+      -0.019269511103630066,
+      0.015634963288903236,
+      -0.006682171020656824,
+      0.026389412581920624,
+      -0.005072527565062046,
+      -0.023593207821249962,
+      0.023725170642137527,
+      -0.011470281518995762,
+      0.016276447102427483,
+      0.006855233572423458,
+      -0.008074268698692322,
+      0.016734255477786064,
+      -0.011557037010788918,
+      -0.002457929775118828,
+      -0.008312329649925232,
+      -0.012508643791079521,
+      0.003859985852614045,
+      -0.010121249593794346,
+      0.012154613621532917,
+      0.0017326002707704902,
+      0.0065368227660655975,
+      -0.005458036437630653,
+      -0.005050510633736849,
+      0.023762011900544167,
+      0.0015362516278401017,
+      -0.01653263531625271,
+      -0.028928520157933235,
+      0.012675228528678417,
+      0.006908215116709471,
+      0.025302354246377945,
+      -0.030283493921160698,
+      -0.0346963070333004,
+      -0.00626412034034729,
+      0.009376980364322662,
+      0.01314886286854744,
+      0.0016319004353135824,
+      -0.006677176337689161,
+      -0.0030908233020454645,
+      -0.009791933000087738,
+      0.004599804524332285,
+      0.007028327789157629,
+      0.015871349722146988,
+      0.02763516642153263,
+      -0.03514286130666733,
+      -0.009758788160979748,
+      -0.03376057371497154,
+      0.015245814807713032,
+      0.013683785684406757,
+      0.018703926354646683,
+      -0.014703242108225822,
+      -0.03242778405547142,
+      0.0312560573220253,
+      -0.008957537822425365,
+      -0.010328801348805428,
+      -0.011782609857618809,
+      0.009521123953163624,
+      0.009726203978061676,
+      -0.00984242931008339,
+      0.011155509389936924,
+      0.02743687480688095,
+      0.008437198586761951,
+      0.010638822801411152,
+      0.0036479521077126265,
+      -0.00917897466570139,
+      -0.005515950731933117,
+      0.00938833225518465,
+      -0.036570288240909576,
+      0.004858123604208231,
+      0.006741408724337816,
+      0.028553953394293785,
+      0.0011587641201913357,
+      -0.0022948302794247866,
+      -0.00046377244871109724,
+      -0.08357972651720047,
+      0.0006951310206204653,
+      -0.017846975475549698,
+      0.004632170777767897,
+      0.037584338337183,
+      -0.0099459458142519,
+      0.01097895484417677,
+      0.005700675304979086,
+      -0.029628515243530273,
+      0.008860732428729534,
+      0.00016394582053180784,
+      -0.000502408598549664,
+      0.0010181869147345424,
+      0.021942153573036194,
+      -0.014439132064580917,
+      -0.02025699056684971,
+      0.0009244299726560712,
+      -0.005973360501229763,
+      0.00796569138765335,
+      -0.034181419759988785,
+      0.004502560943365097,
+      0.02380838617682457,
+      0.009048789739608765,
+      -0.006415281444787979,
+      -0.030817031860351562,
+      0.032768916338682175,
+      0.07586219161748886,
+      0.007861780002713203,
+      0.012747727334499359,
+      0.007653197273612022,
+      0.02353587932884693,
+      -0.0006992865237407386,
+      0.028231175616383553,
+      -0.05634940043091774,
+      0.02455093152821064,
+      0.15287528932094574,
+      0.002315836725756526,
+      -0.04084056243300438,
+      -0.0011181830195710063,
+      -0.009943735785782337,
+      0.010370518080890179,
+      0.008361411280930042,
+      -0.011649834923446178,
+      -0.03690234571695328,
+      -0.011373543180525303,
+      0.013157914392650127,
+      0.008937662467360497,
+      0.0005662861512973905,
+      -0.010573671199381351,
+      0.011952612549066544,
+      0.02819899655878544,
+      0.003272001864388585,
+      0.017969699576497078,
+      -0.0005501650157384574,
+      0.001060984330251813,
+      -0.01272688340395689,
+      0.002224452793598175,
+      -0.0007482234505005181,
+      0.008417763747274876,
+      -0.006562554277479649,
+      0.011974013410508633,
+      0.005493003409355879,
+      -0.005702005233615637,
+      -0.004633241333067417,
+      0.010351422242820263,
+      0.02814951166510582,
+      0.03202439099550247,
+      -0.004434121772646904,
+      -0.029430709779262543,
+      0.007549903355538845,
+      -0.019817816093564034,
+      -0.1046544685959816,
+      -0.006222547497600317,
+      0.0052975378930568695,
+      0.021392330527305603,
+      -0.029867881909012794,
+      0.005215991288423538,
+      -0.015134819783270359,
+      -0.0982787162065506,
+      -0.010897043161094189,
+      -0.018388081341981888,
+      0.0017804349772632122,
+      0.031117672100663185,
+      0.03117247298359871,
+      0.019002269953489304,
+      -0.014950068667531013,
+      0.018461426720023155,
+      -0.007186627946794033,
+      0.01822645030915737,
+      -0.009856470860540867,
+      0.04651154205203056,
+      -0.013472266495227814,
+      -0.003341480391100049,
+      -0.007651004008948803,
+      -0.003570748958736658,
+      -0.040717579424381256,
+      -0.005331955384463072,
+      -0.02469467744231224,
+      0.006745561491698027,
+      0.009447195567190647,
+      0.004984581843018532,
+      -0.008703635074198246,
+      -0.029527505859732628,
+      0.10581320524215698,
+      0.014523177407681942,
+      0.01948537491261959,
+      0.016174625605344772,
+      0.004034860525280237,
+      -0.00936074648052454,
+      0.0009193961159326136,
+      -0.0007174723432399333,
+      0.0008462658734060824,
+      0.036156442016363144,
+      -0.040840476751327515,
+      -0.015584724955260754,
+      -0.0032408118713647127,
+      0.032879967242479324,
+      0.000188740566954948,
+      -0.01075905840843916,
+      -0.013427319936454296,
+      -0.009409303776919842,
+      0.029095442965626717,
+      0.024215754121541977,
+      -0.0003545393992681056,
+      0.00021469495550263673,
+      0.01659187488257885,
+      -0.012342561036348343,
+      -0.0016270952764898539,
+      -0.019402923062443733,
+      0.001084204763174057,
+      -0.008141620084643364,
+      0.0041865399107337,
+      -0.025037312880158424,
+      -0.008195169270038605,
+      0.006889565382152796,
+      -0.02225799672305584,
+      -0.008092517033219337,
+      0.022014271467924118,
+      -0.009243900887668133,
+      -0.0038535294588655233,
+      0.006126713007688522,
+      -0.0400625616312027,
+      0.10384242981672287,
+      0.0165589340031147,
+      0.011149114929139614,
+      0.04532083123922348,
+      0.12170529365539551,
+      -0.01715864986181259,
+      0.00033018412068486214,
+      -0.006660159677267075,
+      0.006853528320789337,
+      -0.013736484572291374,
+      -0.01823972910642624,
+      -0.003881692886352539,
+      0.003250775160267949,
+      0.01675388775765896,
+      -0.0232837051153183,
+      0.023322436958551407,
+      0.01188427209854126,
+      -0.012265950441360474,
+      0.0023581606801599264,
+      -0.008542132563889027,
+      -0.0035230598878115416,
+      0.02171361818909645,
+      0.0014026378048583865,
+      0.0003716994833666831,
+      0.007570593152195215,
+      0.032627370208501816,
+      -0.0010909675620496273,
+      0.0010693210642784834,
+      0.022455841302871704,
+      0.004286909010261297,
+      0.0067248777486383915,
+      0.004324133973568678,
+      0.01698337309062481,
+      -0.023903951048851013,
+      0.002142238197848201,
+      -0.011763825081288815,
+      0.02358490787446499,
+      -0.00215926393866539,
+      0.015442064963281155,
+      -0.0077512082643806934,
+      -0.011203029192984104,
+      0.0020295139402151108,
+      -0.0011632370296865702,
+      -0.011795506812632084,
+      -0.019433990120887756,
+      -0.015352539718151093,
+      0.01233877707272768,
+      -0.014377238228917122,
+      0.0008029493037611246,
+      -0.018422504886984825,
+      0.013469284400343895,
+      0.01138418260961771,
+      -0.006192075088620186,
+      -0.026545418426394463,
+      0.005144970491528511,
+      0.02423173002898693,
+      0.029990334063768387,
+      0.003061966272071004,
+      0.0038103475235402584,
+      -0.010404840111732483,
+      -0.0018956741550937295,
+      -0.043963201344013214,
+      -0.0068063195794820786,
+      0.005753250326961279,
+      -0.00015615741722285748,
+      -0.04006030410528183,
+      -0.016920840367674828,
+      0.017873145639896393,
+      0.031197067350149155,
+      0.020747588947415352,
+      -0.0007621524855494499,
+      0.007420226465910673,
+      0.0032778149470686913,
+      -0.021314183250069618,
+      0.001829643500968814,
+      -0.004893559496849775,
+      0.04153481125831604,
+      -0.006088086869567633,
+      -0.02758118323981762,
+      0.00885701272636652,
+      0.006775565445423126,
+      0.03614214435219765,
+      -0.017786890268325806,
+      -0.00289279967546463
+    ],
+    "center_dim": 512,
+    "center_n_objects": 300,
+    "center_sha256": "e57c5c2931fb1e72fb1d228655099ffb6734413c8adebf16b466fe516ccc6807",
+    "definition": "cosine(image, text) - dot(center, text); center = mean image embedding of the calibration collection, so the score is the margin over that query's average image",
+    "mode": "centered"
+  },
   "split": "val",
-  "suggest_threshold": 0.28,
+  "suggest_threshold": 0.085,
   "val_metrics": {
     "at_verify_threshold": {
-      "admission_precision": 0.8,
-      "admitted": 10,
-      "false_admission_rate": 0.2,
-      "relevant_admitted": 8,
-      "threshold": 0.3425
+      "admission_precision": 0.8181818181818182,
+      "admitted": 22,
+      "false_admission_rate": 0.18181818181818182,
+      "relevant_admitted": 18,
+      "threshold": 0.14
     },
     "n_relevant_results": 50,
     "n_val_queries": 15,
     "n_val_results": 150,
     "relevant_coverage_at_suggest": 0.9,
-    "relevant_coverage_at_verify": 0.16
+    "relevant_coverage_at_verify": 0.36
   },
-  "verify_threshold": 0.3425
+  "verify_threshold": 0.14
 }

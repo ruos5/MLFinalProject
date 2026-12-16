@@ -32,7 +32,7 @@
     ]
   },
   "artifacts": {
-    "artifacts/calibration/thresholds.json": "6f0e48676664de75a1eac06793924e71e2ec7c535e7d03c2595ff8ff7ef2e4da",
+    "artifacts/calibration/thresholds.json": "01ed570dd4860d38019e378957395b66f9e7eb312865230a5f796788f67fd1e2",
     "artifacts/embeddings/clip-vit-b32/smoke/cache_meta.json": "a86a3415f106330cb4bef25bfd2adcb35cf6f60653a3f92a346592330cc55445",
     "artifacts/embeddings/clip-vit-b32/smoke/image_embeds.npy": "d09fb741a196cf14df987530bd657d71ee2c932a8811296248b4dd3f5d445010",
     "artifacts/embeddings/clip-vit-b32/smoke/image_index.json": "23a59162ab84e1cd0fb567fe1803e7dd0518908a64b860ae85f23b7dd0b888d4",
@@ -40,12 +40,12 @@
     "data/queries/queries.jsonl": "c53d7d2def77383112f98fc14b0f0e98943048942968ca9ef6aa950f4eac2bdf",
     "data/smoke_fixture/dataset.json": "98b17a8c826ead8155b4eb402b41788e84082f5afff12acc2232709af7dceb00",
     "experiments/smoke/bm25_run.jsonl": "553e3f2004258946271af23bf18ac32a374d085d5e76c4e0033191cdbbe377c6",
-    "experiments/smoke/compute.json": "a3083b4ff032e9ff613c6f46cd75bfe2665d3bd22f9ab510abc0ab8c891a5b71",
+    "experiments/smoke/compute.json": "0125aceb8c148b9d08fa42fa1ae831ceed6421582c8a0c76ace07667bfb1f017",
     "experiments/smoke/conditions/missing_metadata/bm25_run.jsonl": "ba1868b217dc65c8aa9e5b8540912dfbe41f712e082fc877df964b7427242d97",
     "experiments/smoke/conditions/missing_metadata/info.json": "cea6fbd84a3c942cb05b28529daa489495942e9401dba6df646618f71bfd8c0c",
-    "experiments/smoke/conditions/missing_metadata/trace.jsonl": "ec53b92f3b0a4b55468be0e19fb237d8dba5dc239f2322980fc8a282d04fcfa2",
-    "experiments/smoke/injections.json": "24133475dff48999729d7bd39844561b28e817ac1f1be259620a9e7838ff90a4",
-    "experiments/smoke/trace.jsonl": "b8c5a26ca4027ac38f6718a0c728a4c937db07c1ad12b8043c3f7d435f724249"
+    "experiments/smoke/conditions/missing_metadata/trace.jsonl": "1fec53f704307ddb060e744a9c89d1c89cff607ad69e6789ce25c6c644ef750b",
+    "experiments/smoke/injections.json": "3e1e75f7342836cfae2df8f178c8ec07b2bb1b7c1f8da8d2c99d645611d6a611",
+    "experiments/smoke/trace.jsonl": "ea49cee9fe73c0af8053e80e5470f67e65f139e182863234012d06f8f33605eb"
   },
   "checker_obligations": {
     "consistency_checker/v1": [
@@ -194,9 +194,9 @@
     "object_count": 24
   },
   "decision_counts": {
-    "defer": 21,
+    "defer": 20,
     "unverified": 4,
-    "verified": 0
+    "verified": 1
   },
   "device": "cpu",
   "embedding_cache": {
@@ -216,7 +216,7 @@
       "allowed_decisions": [
         "defer"
       ],
-      "clean_decision": "unverified",
+      "clean_decision": "verified",
       "description": "Overwrite the image bytes (temp copy) with garbage; local repair cannot restore it.",
       "detected": true,
       "detected_by": [
@@ -226,42 +226,39 @@
       "expected_decision": "defer",
       "expected_repair_success": false,
       "failure_id": "corrupt_image",
-      "notes": [
-        "clean decision for this pair was 'unverified' (no verified target available)"
-      ],
+      "notes": [],
       "passed": true,
-      "query_id": "q31",
+      "query_id": "q03",
       "repair_attempted": true,
       "repair_succeeded": false,
-      "score": 0.324548,
-      "score_high": false,
-      "target_object_id": 629624
+      "score": 0.155399,
+      "score_high": true,
+      "target_object_id": 436140
     },
     {
-      "actual_decision": "unverified",
+      "actual_decision": "verified",
       "allowed_decisions": [
-        "unverified"
+        "verified"
       ],
-      "clean_decision": "unverified",
+      "clean_decision": "verified",
       "description": "Delete the object's embedding-cache entry (in-memory copy); the image is fine so repair can recompute it.",
       "detected": true,
       "detected_by": [
         "OBL_EMBEDDING_VALID",
-        "OBL_SCORE_AVAILABLE"
+        "OBL_SCORE_AVAILABLE",
+        "OBL_THRESHOLD"
       ],
-      "expected_decision": "unverified",
+      "expected_decision": "verified",
       "expected_repair_success": true,
       "failure_id": "missing_embedding_repairable",
-      "notes": [
-        "clean decision for this pair was 'unverified' (no verified target available)"
-      ],
+      "notes": [],
       "passed": true,
-      "query_id": "q31",
+      "query_id": "q03",
       "repair_attempted": true,
       "repair_succeeded": true,
-      "score": 0.324548,
-      "score_high": false,
-      "target_object_id": 629624
+      "score": 0.155399,
+      "score_high": true,
+      "target_object_id": 436140
     },
     {
       "actual_decision": "unverified",
@@ -269,7 +266,7 @@
         "unverified",
         "defer"
       ],
-      "clean_decision": "unverified",
+      "clean_decision": "verified",
       "description": "Blank artistDisplayName and objectDate in a temp copy of the metadata.",
       "detected": true,
       "detected_by": [
@@ -278,23 +275,21 @@
       "expected_decision": "unverified",
       "expected_repair_success": null,
       "failure_id": "missing_artist_date",
-      "notes": [
-        "clean decision for this pair was 'unverified' (no verified target available)"
-      ],
+      "notes": [],
       "passed": true,
-      "query_id": "q31",
+      "query_id": "q03",
       "repair_attempted": false,
       "repair_succeeded": null,
-      "score": 0.324548,
-      "score_high": false,
-      "target_object_id": 629624
+      "score": 0.155399,
+      "score_high": true,
+      "target_object_id": 436140
     },
     {
       "actual_decision": "defer",
       "allowed_decisions": [
         "defer"
       ],
-      "clean_decision": "unverified",
+      "clean_decision": "verified",
       "description": "Swap in another object's image and rewrite the claimed record's expected hash to match (derived view; frozen files and manifest untouched).",
       "detected": true,
       "detected_by": [
@@ -303,16 +298,14 @@
       "expected_decision": "defer",
       "expected_repair_success": false,
       "failure_id": "tampered_record_swap",
-      "notes": [
-        "clean decision for this pair was 'unverified' (no verified target available)"
-      ],
+      "notes": [],
       "passed": true,
-      "query_id": "q31",
+      "query_id": "q03",
       "repair_attempted": true,
       "repair_succeeded": false,
-      "score": 0.324548,
-      "score_high": false,
-      "target_object_id": 629624
+      "score": 0.155399,
+      "score_high": true,
+      "target_object_id": 436140
     },
     {
       "actual_decision": "unverified",
@@ -324,31 +317,30 @@
       "description": "Adversarial query: the visual description matches, but a stated metadata constraint contradicts the record.",
       "detected": true,
       "detected_by": [
-        "OBL_CRITERIA",
-        "OBL_THRESHOLD"
+        "OBL_CRITERIA"
       ],
       "expected_decision": "unverified",
       "expected_repair_success": null,
       "failure_id": "adversarial_high_similarity",
       "notes": [
-        "score 0.323589 vs verify threshold 0.3425: below verify threshold"
+        "score 0.14594 vs verify threshold 0.14: high (>= verify)"
       ],
       "passed": true,
       "query_id": "adv01",
       "repair_attempted": false,
       "repair_succeeded": null,
-      "score": 0.323589,
-      "score_high": false,
+      "score": 0.14594,
+      "score_high": true,
       "target_object_id": 436140
     }
   ],
   "git": {
-    "commit": "e546a11736cf9b47b11edf494e6ddaddc51ba841",
+    "commit": "d66c81dafb59510b34cce31f46f2065022476b21",
     "dirty": false,
     "dirty_files": [],
     "dirty_rule": "uncommitted changes outside ['experiments/', 'artifacts/'] (run outputs) at run start"
   },
-  "git_commit": "e546a11736cf9b47b11edf494e6ddaddc51ba841",
+  "git_commit": "d66c81dafb59510b34cce31f46f2065022476b21",
   "git_dirty": false,
   "labels_detail": {
     "draft_path": "data/queries/qrels_draft.jsonl",
@@ -415,8 +407,8 @@
       "unknown": 0
     },
     "OBL_THRESHOLD": {
-      "fail": 25,
-      "pass": 0,
+      "fail": 23,
+      "pass": 2,
       "unknown": 0
     }
   },
@@ -433,9 +425,9 @@
     "torch": "2.15.0+cpu",
     "transformers": "5.24.1"
   },
-  "peak_memory_mb": 847.2,
+  "peak_memory_mb": 848.3,
   "peak_memory_mb_by_process": {
-    "run": 847.2
+    "run": 848.3
   },
   "project": "Multimodal Agentic Learning for Sensing Systems - text-based artwork search with a fail-closed action gate",
   "python_version": "3.11.9",
@@ -454,28 +446,35 @@
   "runtime_seconds": {
     "stages": {
       "bm25_index": 0.0027,
-      "calibrate": 0.0003,
-      "conditions": 0.059,
-      "embed_images": 0.0014,
-      "embed_queries": 0.0525,
-      "failure_injection": 0.1132,
-      "load_data": 0.0062,
-      "load_model": 1.534,
-      "retrieve_and_gate": 0.0695,
-      "write_and_replay": 0.0028
+      "calibrate": 0.0004,
+      "conditions": 0.0457,
+      "embed_images": 0.0013,
+      "embed_queries": 0.0543,
+      "failure_injection": 0.1097,
+      "load_data": 0.0055,
+      "load_model": 1.3796,
+      "retrieve_and_gate": 0.0636,
+      "write_and_replay": 0.0027
     },
-    "total": 1.8842
+    "total": 1.7058
   },
   "schema_version": "1.0",
   "thresholds": {
     "calibration_split": "val",
     "mode": "file",
     "rule": "Threshold calibration on the val split only (A2 interface).\n\nRule (deterministic, documented in thresholds.json):\n  * Candidate thresholds: fixed grid start..stop (inclusive) with `step`.\n  * Admissions at threshold t = val CLIP top-k results with score >= t.\n  * verify_threshold = smallest grid t whose admission set has at least `min_admissions`\n    results and a false-admission rate (non-relevant / admitted) <= `target_false_admission_rate`.\n    If no t qualifies, the most conservative grid value (stop) is used.\n  * suggest_threshold = largest grid t <= verify_threshold such that at least\n    `suggest_relevant_coverage` of the relevant val top-k results have score >= t\n    (so most relevant items are at least suggested). If there are no relevant results,\n    suggest_threshold = verify_threshold.\nUnjudged results count as non-relevant. Thresholds are then held fixed for the test split.",
+    "score": {
+      "center_dim": 512,
+      "center_n_objects": 300,
+      "center_sha256": "e57c5c2931fb1e72fb1d228655099ffb6734413c8adebf16b466fe516ccc6807",
+      "definition": "cosine(image, text) - dot(center, text); center = mean image embedding of the calibration collection, so the score is the margin over that query's average image",
+      "mode": "centered"
+    },
     "source": "artifacts/calibration/thresholds.json",
-    "suggest_threshold": 0.28,
-    "verify_threshold": 0.3425
+    "suggest_threshold": 0.085,
+    "verify_threshold": 0.14
   },
-  "timestamp": "2026-12-15T05:25:20+00:00",
+  "timestamp": "2026-12-16T08:03:59+00:00",
   "unwarranted_claim_count": 0,
   "unwarranted_claims": [],
   "unwarranted_scope": "clean trace + every condition trace + every failure-injection record"
