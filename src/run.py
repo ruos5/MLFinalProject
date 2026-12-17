@@ -99,6 +99,10 @@ def run_pipeline(cfg: dict, device: str = "cpu", encoder=None, copy_receipt: boo
                 f"local data for {cfg['data']['manifest']} is incomplete. The smoke fixture is committed; "
                 "the full set must be fetched once with: python scripts/fetch_data.py")
         queries = load_queries(cfg["queries"]["path"], cfg["queries"].get("query_ids"), cfg["queries"].get("splits"))
+        object_type_info = {"enabled": False}
+        if cfg["queries"].get("auto_object_type", False):
+            from src.object_type import add_object_type_criteria
+            queries, object_type_info = add_object_type_criteria(queries, dataset)
         qrels, labels_status, labels_path = load_qrels(cfg.get("labels", {}))
         labels_detail = label_sources(cfg.get("labels", {}))
     log(f"[run] dataset {len(dataset)} objects ({dataset.dataset_hash[:12]}), {len(queries)} queries, labels={labels_status}")
@@ -234,6 +238,7 @@ def run_pipeline(cfg: dict, device: str = "cpu", encoder=None, copy_receipt: boo
         compute=compute)
     receipt["run_dir"] = rel(run_dir)
     receipt["labels_detail"] = _labels_detail(labels_detail, queries)
+    receipt["object_type_conditions"] = object_type_info
     receipt["peak_memory_mb_by_process"] = {"run": peak}
     receipt["evaluation"] = {"ran": False}
     receipt["compute_path"] = rel(run_dir / "compute.json")

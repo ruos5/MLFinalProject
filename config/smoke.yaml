@@ -14,6 +14,7 @@ data:
 
 queries:
   path: data/queries/queries.jsonl
+  auto_object_type: true                       # derive an object-type condition from each query's text
   query_ids: [q03, q21, q24, q31, adv01]       # includes one adversarial query
   max_queries: 5
 

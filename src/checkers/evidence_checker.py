@@ -207,6 +207,9 @@ def check_criterion(key: str, want, meta: dict) -> tuple[str, str]:
         return substr(["medium"], "medium")
     if key == "department":
         return substr(["department"], "department")
+    if key == "object_type_any":      # derived from the query text by src/object_type.py
+        from src.object_type import record_matches
+        return record_matches(meta, list(want) if isinstance(want, (list, tuple)) else [str(want)])
     if key in ("date_before", "date_after"):
         if not _present(meta.get("objectDate")):
             return "unknown", f"{key}: objectDate missing"
