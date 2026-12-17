@@ -40,12 +40,12 @@
     "data/queries/queries.jsonl": "c53d7d2def77383112f98fc14b0f0e98943048942968ca9ef6aa950f4eac2bdf",
     "data/smoke_fixture/dataset.json": "98b17a8c826ead8155b4eb402b41788e84082f5afff12acc2232709af7dceb00",
     "experiments/smoke/bm25_run.jsonl": "553e3f2004258946271af23bf18ac32a374d085d5e76c4e0033191cdbbe377c6",
-    "experiments/smoke/compute.json": "0125aceb8c148b9d08fa42fa1ae831ceed6421582c8a0c76ace07667bfb1f017",
+    "experiments/smoke/compute.json": "585e317c219d5da5f9672036c7c6e142c20a754759c62a34373a7d4fa8f27e3e",
     "experiments/smoke/conditions/missing_metadata/bm25_run.jsonl": "ba1868b217dc65c8aa9e5b8540912dfbe41f712e082fc877df964b7427242d97",
     "experiments/smoke/conditions/missing_metadata/info.json": "cea6fbd84a3c942cb05b28529daa489495942e9401dba6df646618f71bfd8c0c",
     "experiments/smoke/conditions/missing_metadata/trace.jsonl": "1fec53f704307ddb060e744a9c89d1c89cff607ad69e6789ce25c6c644ef750b",
     "experiments/smoke/injections.json": "3e1e75f7342836cfae2df8f178c8ec07b2bb1b7c1f8da8d2c99d645611d6a611",
-    "experiments/smoke/trace.jsonl": "ea49cee9fe73c0af8053e80e5470f67e65f139e182863234012d06f8f33605eb"
+    "experiments/smoke/trace.jsonl": "bd7d4ad7710a167045b4c94eaa4cd851a4db3e80219e8cfc223244bf696fbdd4"
   },
   "checker_obligations": {
     "consistency_checker/v1": [
@@ -163,6 +163,7 @@
       }
     },
     "queries": {
+      "auto_object_type": true,
       "max_queries": 5,
       "path": "data/queries/queries.jsonl",
       "query_ids": [
@@ -180,7 +181,7 @@
     },
     "seed": 42
   },
-  "config_hash": "f7ac811a02702ef290fa21fe96587dd6b56864429a365e911ddcb71f85fae6a2",
+  "config_hash": "1e654faa458a20f3db416f913fc1e4961996a50ac3736131e611c24845c30c3d",
   "config_path": "config/smoke.yaml",
   "core_obligations": [
     "OBL_IMAGE_AVAILABLE",
@@ -335,12 +336,12 @@
     }
   ],
   "git": {
-    "commit": "d66c81dafb59510b34cce31f46f2065022476b21",
+    "commit": "3246627f5d7252be08176337d02dd5ed646cab5d",
     "dirty": false,
     "dirty_files": [],
     "dirty_rule": "uncommitted changes outside ['experiments/', 'artifacts/'] (run outputs) at run start"
   },
-  "git_commit": "d66c81dafb59510b34cce31f46f2065022476b21",
+  "git_commit": "3246627f5d7252be08176337d02dd5ed646cab5d",
   "git_dirty": false,
   "labels_detail": {
     "draft_path": "data/queries/qrels_draft.jsonl",
@@ -375,6 +376,43 @@
   "n_queries": 5,
   "n_results": 25,
   "num_threads": 4,
+  "object_type_conditions": {
+    "conditions": {
+      "q31": [
+        "etching"
+      ]
+    },
+    "criterion": "object_type_any",
+    "enabled": true,
+    "min_records": 2,
+    "n_queries_with_condition": 1,
+    "vocabulary": {
+      "qualifiers": [
+        "black ink",
+        "etching",
+        "ink",
+        "oil",
+        "porcelain",
+        "silk",
+        "silver",
+        "soft paste porcelain",
+        "woven"
+      ],
+      "types": [
+        "caster",
+        "ceramic",
+        "drawing",
+        "painting",
+        "photograph",
+        "print",
+        "sculpture",
+        "textile",
+        "textile sample",
+        "toy"
+      ]
+    },
+    "vocabulary_size": 19
+  },
   "obligation_counts": {
     "OBL_CRITERIA": {
       "fail": 7,
@@ -425,9 +463,9 @@
     "torch": "2.15.0+cpu",
     "transformers": "5.24.1"
   },
-  "peak_memory_mb": 848.3,
+  "peak_memory_mb": 850.4,
   "peak_memory_mb_by_process": {
-    "run": 848.3
+    "run": 850.4
   },
   "project": "Multimodal Agentic Learning for Sensing Systems - text-based artwork search with a fail-closed action gate",
   "python_version": "3.11.9",
@@ -442,21 +480,21 @@
     "scope": "clean trace + condition traces + injection records"
   },
   "run_dir": "experiments/smoke",
-  "run_id": "artwork-search-smoke-f7ac811a",
+  "run_id": "artwork-search-smoke-1e654faa",
   "runtime_seconds": {
     "stages": {
-      "bm25_index": 0.0027,
-      "calibrate": 0.0004,
-      "conditions": 0.0457,
-      "embed_images": 0.0013,
-      "embed_queries": 0.0543,
-      "failure_injection": 0.1097,
-      "load_data": 0.0055,
-      "load_model": 1.3796,
-      "retrieve_and_gate": 0.0636,
-      "write_and_replay": 0.0027
+      "bm25_index": 0.0005,
+      "calibrate": 0.0008,
+      "conditions": 0.0493,
+      "embed_images": 0.0016,
+      "embed_queries": 0.0701,
+      "failure_injection": 0.1181,
+      "load_data": 0.0147,
+      "load_model": 1.7073,
+      "retrieve_and_gate": 0.0758,
+      "write_and_replay": 0.0033
     },
-    "total": 1.7058
+    "total": 2.1012
   },
   "schema_version": "1.0",
   "thresholds": {
@@ -474,7 +512,7 @@
     "suggest_threshold": 0.085,
     "verify_threshold": 0.14
   },
-  "timestamp": "2026-12-16T08:03:59+00:00",
+  "timestamp": "2026-12-17T01:53:46+00:00",
   "unwarranted_claim_count": 0,
   "unwarranted_claims": [],
   "unwarranted_scope": "clean trace + every condition trace + every failure-injection record"

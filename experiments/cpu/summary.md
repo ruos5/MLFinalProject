@@ -1,4 +1,4 @@
-# Evaluation summary: `artwork-search-cpu-efa78bdc`
+# Evaluation summary: `artwork-search-cpu-e28fdc8a`
 
 Split: **test**. Labels: **draft**. DRAFT labels (source=draft_auto, pooled from CLIP and BM25 top-10): metrics are provisional and biased toward the two systems. Unjudged results count as non-relevant.
 Thresholds (calibrated on val, fixed for test): verify = 0.14, suggest = 0.085.
@@ -23,11 +23,11 @@ Thresholded score (centered): cosine(image, text) - dot(center, text); center = 
 
 | Condition | Results | Verified | Unverified | Defer | False admission | False rejection | Unnecessary deferral | Checker coverage | Repairs (ok/attempted) | Unwarranted |
 |---|---|---|---|---|---|---|---|---|---|---|
-| clean | 260 | 26 | 168 | 66 | 0.269 | 0.712 | 0.076 | 1.000 | 0/0 | 0 |
+| clean | 260 | 24 | 170 | 66 | 0.208 | 0.712 | 0.076 | 1.000 | 0/0 | 0 |
 | adversarial | 20 | 0 | 17 | 3 | n/a | 1.000 | 0.000 | 1.000 | 0/0 | 0 |
-| corrupted_images | 260 | 23 | 126 | 111 | 0.261 | 0.742 | 0.288 | 0.968 | 0/58 | 0 |
-| missing_metadata | 260 | 22 | 172 | 66 | 0.273 | 0.758 | 0.076 | 0.996 | 0/0 | 0 |
-| shifted_queries | 260 | 12 | 108 | 140 | 0.250 | 0.833 | 0.389 | 1.000 | 0/0 | 0 |
+| corrupted_images | 260 | 21 | 128 | 111 | 0.191 | 0.742 | 0.288 | 0.968 | 0/58 | 0 |
+| missing_metadata | 260 | 20 | 174 | 66 | 0.200 | 0.758 | 0.076 | 0.996 | 0/0 | 0 |
+| shifted_queries | 260 | 10 | 110 | 140 | 0.100 | 0.833 | 0.389 | 1.000 | 0/0 | 0 |
 
 ## Failure injections
 
@@ -53,15 +53,15 @@ Unwarranted claims (verified while any obligation failed), all traces + injectio
 
 | Verify threshold | Admitted | Relevant admitted | False admissions | False admission rate | Relevant not admitted | False rejection rate |
 |---|---|---|---|---|---|---|
-| 0.0850 | 147 | 61 | 86 | 0.585 | 5 | 0.076 |
-| 0.0950 | 132 | 58 | 74 | 0.561 | 8 | 0.121 |
-| 0.1050 | 101 | 46 | 55 | 0.545 | 20 | 0.303 |
-| 0.1150 | 73 | 38 | 35 | 0.479 | 28 | 0.424 |
-| 0.1250 | 48 | 30 | 18 | 0.375 | 36 | 0.545 |
-| 0.1350 | 32 | 23 | 9 | 0.281 | 43 | 0.651 |
-| 0.1400 (operating point) | 26 | 19 | 7 | 0.269 | 47 | 0.712 |
-| 0.1450 | 17 | 12 | 5 | 0.294 | 54 | 0.818 |
-| 0.1550 | 9 | 7 | 2 | 0.222 | 59 | 0.894 |
+| 0.0850 | 122 | 57 | 65 | 0.533 | 9 | 0.136 |
+| 0.0950 | 110 | 54 | 56 | 0.509 | 12 | 0.182 |
+| 0.1050 | 86 | 43 | 43 | 0.500 | 23 | 0.348 |
+| 0.1150 | 65 | 37 | 28 | 0.431 | 29 | 0.439 |
+| 0.1250 | 43 | 29 | 14 | 0.326 | 37 | 0.561 |
+| 0.1350 | 29 | 23 | 6 | 0.207 | 43 | 0.651 |
+| 0.1400 (operating point) | 24 | 19 | 5 | 0.208 | 47 | 0.712 |
+| 0.1450 | 15 | 12 | 3 | 0.200 | 54 | 0.818 |
+| 0.1550 | 8 | 7 | 1 | 0.125 | 59 | 0.894 |
 | 0.1650 | 4 | 4 | 0 | 0.000 | 62 | 0.939 |
 | 0.1750 | 1 | 1 | 0 | 0.000 | 65 | 0.985 |
 | 0.1850 | 0 | 0 | 0 | n/a | 66 | 1.000 |
