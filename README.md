@@ -89,10 +89,10 @@ pinned to 4 CPUs. The source files are `experiments/*/compute.json` and
 
 | Run | Wall-clock | Peak RSS |
 |---|---|---|
-| Full `config/cpu.yaml` baseline, cold: 300 images embedded, 41 queries, 4 conditions, 9 injections, evaluation | **20.5 s** (14.6 s of it image embedding) | **907 MB** |
-| `src.evaluate` on existing run outputs | 0.12 s (2.3 s including interpreter start-up) | 318 MB |
-| Smoke run (`config/smoke.yaml`) | **1.7 s** (4.0 s including interpreter start-up) | **848 MB** |
-| `pytest -q` (117 tests) | 6.0 s | – |
+| Full `config/cpu.yaml` baseline, cold: 300 images embedded, 41 queries, 4 conditions, 9 injections, evaluation | **21.7 s** (15.4 s of it image embedding) | **911 MB** |
+| `src.evaluate` on existing run outputs | 0.20 s (3.0 s including interpreter start-up) | 319 MB |
+| Smoke run (`config/smoke.yaml`) | **2.1 s** (5.2 s including interpreter start-up) | **850 MB** |
+| `pytest -q` (124 tests) | 7.2 s | – |
 
 The limits are 4 h and 16 GB for the baseline and 2 CPU-hours for the evaluator.
 `bash scripts/regenerate_evidence.sh` reproduces these runs and rewrites the two logs. See
@@ -145,6 +145,7 @@ scripts/                               fetch_data, download_model, build_queries
 src/run.py, src/evaluate.py            entry points
 src/data.py, embed.py, retrieve.py, baseline.py, queries.py      data, CLIP cache, retrieval, BM25
 src/claims.py                          typed claims (A3; causal = not_applicable)
+src/object_type.py                     automatic object-type condition added to each query's required criteria
 src/checkers/evidence_checker.py       checker 1: six obligations (does each file match what its record expects?)
 src/checkers/consistency_checker.py    checker 2: OBL_PAIRING (whose image and metadata is this?)
 src/gate.py, repair.py, calibrate.py   action gate (+ invariant), bounded local repair, A2 thresholds
@@ -165,7 +166,7 @@ docs/REPRODUCIBILITY.md                reproducibility appendix
 | `OBL_EMBEDDING_VALID` | evidence | a cached vector exists with dimension 512, finite values and a norm of about 1, and the cache sidecar's model and dataset hashes match |
 | `OBL_SCORE_AVAILABLE` | evidence | the score is finite |
 | `OBL_THRESHOLD` | evidence | centered score ≥ verify threshold (calibrated on val, then fixed) |
-| `OBL_CRITERIA` | evidence | every `required_criteria` of the query holds in the record (a missing field gives `unknown`, which counts as fail) |
+| `OBL_CRITERIA` | evidence | every `required_criteria` of the query holds in the record, including the automatic object-type condition described below (a missing field gives `unknown`, which counts as fail) |
 | `OBL_PAIRING` | consistency | the image bytes on disk belong to the claimed objectID in a reverse index (hash to objectID) built from the whole frozen manifest, and the metadata record is for the same objectID (`unknown` when ownership cannot be established) |
 
 **What the thresholded score is.** Raw CLIP cosine scores sit on a different level for every query,
@@ -186,6 +187,46 @@ validation queries only (leave-one-query-out), then run once on test.
 | Queries with at least one verified result | 1 of 26 | 11 of 26 |
 
 The false admission rate on test is above the 0.20 target that the threshold met on val (0.18).
+The numbers in this table are from the run before the object-type condition was added.
+
+**Object-type condition.** A query such as "a Chinese hanging scroll of mountains" names the kind
+of object it wants, and CLIP can score a woodblock print of mountains just as high. With
+`queries.auto_object_type: true`, [src/object_type.py](src/object_type.py) adds a condition
+`object_type_any` to the query's `required_criteria` before retrieval. No model and no per-query
+rule is involved:
+
+1. The vocabulary is read from the loaded collection's own records. Type terms are the first
+   classification segment and the object names. Qualifier terms are the later classification
+   segments and the leading phrase of the medium. A term is kept only if at least two records carry it.
+2. Only the words before the query's first preposition are scanned, so "a still life with flowers
+   in a vase" does not ask for a vase.
+3. A result passes when its classification, object name or medium contains at least one detected
+   term. A query with no detected term gets no condition.
+
+The condition is checked inside `OBL_CRITERIA`, so a failing result can still be shown as
+`unverified` but is never `verified`. The vocabulary and each query's terms are written to the
+receipt under `object_type_conditions`. On the 300-object collection the vocabulary has 64 terms
+and 24 of 41 queries get a condition. The 24-object smoke fixture yields 19 terms.
+
+Three matching variants were compared on the validation queries only. The "any term" variant was
+kept because it was the only one that failed no relevant validation result (14 of 150 validation
+results fail it, and none of them is labeled relevant). The thresholds are unchanged because
+calibration does not read this condition.
+
+| Test split, draft labels | Centered score only | With object-type condition |
+|---|---|---|
+| Results labeled verified | 26 of 260 | 24 of 260 |
+| Relevant results verified | 19 of 66 | 19 of 66 |
+| False admission rate | 0.27 (7 of 26) | 0.21 (5 of 24) |
+| False rejection rate | 0.712 | 0.712 |
+| Queries with at least one verified result | 11 of 26 | 11 of 26 |
+
+Two limits apply to this table. First, the condition was designed after a test-split failure was
+seen (two woodblock prints verified for the hanging-scroll query), and those two results are
+exactly the ones it removes. The test improvement is therefore not an independent estimate. Second,
+55 of 260 test results fail the condition and 5 of them are labeled relevant in the draft labels,
+for example a bronze statuette of a horse for the query "a figure of a horse galloping". None of
+the five was above the verify threshold, but a loosely worded query can fail a correct result.
 
 **Why two checkers.** The evidence checker compares each file with the hash that the claimed
 object's own record expects. The consistency checker never reads that expected hash. It hashes the
