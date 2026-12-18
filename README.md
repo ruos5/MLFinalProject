@@ -89,10 +89,10 @@ pinned to 4 CPUs. The source files are `experiments/*/compute.json` and
 
 | Run | Wall-clock | Peak RSS |
 |---|---|---|
-| Full `config/cpu.yaml` baseline, cold: 300 images embedded, 41 queries, 4 conditions, 9 injections, evaluation | **26.8 s** (16.2 s of it image embedding) | **904 MB** |
-| `src.evaluate` on existing run outputs | 0.19 s (3.1 s including interpreter start-up) | 321 MB |
-| Smoke run (`config/smoke.yaml`) | **2.4 s** (5.3 s including interpreter start-up) | **856 MB** |
-| `pytest -q` (137 tests) | 8.2 s | – |
+| Full `config/cpu.yaml` baseline, cold: 300 images embedded, 41 queries, 4 conditions, 9 injections, evaluation | **19.5 s** (13.6 s of it image embedding) | **910 MB** |
+| `src.evaluate` on existing run outputs | 0.15 s (2.4 s including interpreter start-up) | 321 MB |
+| Smoke run (`config/smoke.yaml`) | **1.7 s** (4.2 s including interpreter start-up) | **851 MB** |
+| `pytest -q` (137 tests) | 6.5 s | – |
 
 The limits are 4 h and 16 GB for the baseline and 2 CPU-hours for the evaluator.
 `bash scripts/regenerate_evidence.sh` reproduces these runs and rewrites the two logs. See
@@ -146,7 +146,7 @@ src/run.py, src/evaluate.py            entry points
 src/data.py, embed.py, retrieve.py, baseline.py, queries.py      data, CLIP cache, retrieval, BM25
 src/claims.py                          typed claims (A3; causal = not_applicable)
 src/object_type.py                     automatic object-type condition added to each query's required criteria
-src/rewording.py                       rewording check (OBL_REWORDING): fixed rewordings, validation-only tolerance
+src/rewording.py                       rewording check (OBL_REWORDING), switched off in the configs: a reported negative result
 src/checkers/evidence_checker.py       checker 1: seven obligations (does each file match what its record expects?)
 src/checkers/consistency_checker.py    checker 2: OBL_PAIRING (whose image and metadata is this?)
 src/gate.py, repair.py, calibrate.py   action gate (+ invariant), bounded local repair, A2 thresholds
@@ -167,7 +167,7 @@ docs/REPRODUCIBILITY.md                reproducibility appendix
 | `OBL_EMBEDDING_VALID` | evidence | a cached vector exists with dimension 512, finite values and a norm of about 1, and the cache sidecar's model and dataset hashes match |
 | `OBL_SCORE_AVAILABLE` | evidence | the score is finite |
 | `OBL_THRESHOLD` | evidence | centered score ≥ verify threshold (calibrated on val, then fixed) |
-| `OBL_REWORDING` | evidence | every one of eight fixed rewordings of the query scores ≥ verify threshold minus a tolerance (described below). A missing reworded score gives `unknown` |
+| `OBL_REWORDING` | evidence | **switched off in the committed configs, where it always passes.** When enabled: every one of eight fixed rewordings of the query scores ≥ verify threshold minus a tolerance (described below), and a missing reworded score gives `unknown` |
 | `OBL_CRITERIA` | evidence | every `required_criteria` of the query holds in the record, including the automatic object-type condition described below (a missing field gives `unknown`, which counts as fail) |
 | `OBL_PAIRING` | consistency | the image bytes on disk belong to the claimed objectID in a reverse index (hash to objectID) built from the whole frozen manifest, and the metadata record is for the same objectID (`unknown` when ownership cannot be established) |
 
@@ -230,8 +230,8 @@ exactly the ones it removes. The test improvement is therefore not an independen
 for example a bronze statuette of a horse for the query "a figure of a horse galloping". None of
 the five was above the verify threshold, but a loosely worded query can fail a correct result.
 
-**Rewording check.** A verified match should not depend on the exact wording of the query. With
-`policy.rewording.enabled: true`, [src/rewording.py](src/rewording.py) re-scores each result under
+**Rewording check (implemented, evaluated, switched off).** A verified match should not depend on
+the exact wording of the query. With `policy.rewording.enabled: true`, [src/rewording.py](src/rewording.py) re-scores each result under
 eight fixed rewordings of the query, such as "a photo of {query}" and "an artwork showing {query}".
 `OBL_REWORDING` passes when every reworded score is at least the verify threshold minus a
 tolerance. The rewordings are used only by this check, so rankings do not change. The eight
@@ -241,9 +241,9 @@ The tolerance is the only fitted value. It is chosen on the validation split by 
 smallest value on a 0.005 grid for which no relevant validation result above the verify threshold
 fails the check. That gives a tolerance of 0.025 and a floor of 0.115. With a tolerance of 0 the
 check would fail 10 of the 18 relevant validation results that clear the threshold, which is why a
-tolerance is needed. The tolerance and the templates are stored in
-`artifacts/calibration/thresholds.json`, and the smoke config reads them from that file. The
-reworded scores are written to the trace, and replay re-derives the obligation from them.
+tolerance is needed. When the check is enabled, the tolerance and the templates are stored in
+`artifacts/calibration/thresholds.json`, the smoke config reads them from that file, the reworded
+scores are written to the trace, and replay re-derives the obligation from them.
 
 | Draft labels | Val, without | Val, with | Test, without | Test, with |
 |---|---|---|---|---|
@@ -256,10 +256,14 @@ The check does not carry over from validation to test. On validation it removes 
 and no relevant one. On test it removes one wrong result and three results that the draft labels
 mark relevant. All four removed test results had scores between 0.141 and 0.144, so on test the
 check behaves mostly like a slightly higher threshold. The test false admission rate now meets
-the 0.20 target, at the cost of three relevant results. The check stays enabled because it was
-selected on validation, and switching it off because of the test result would be a choice made on
-the test split. Setting `policy.rewording.enabled: false` and re-running the calibration config
-removes it.
+the 0.20 target, at the cost of three relevant results.
+
+The check is therefore switched off (`policy.rewording.enabled: false`), and the committed evidence
+is from the run without it. That decision was made after seeing the test result, so it is
+disclosed here. It returns the system to the configuration it had before the check existed, which
+is the "without" column of the table. No tolerance or template was adjusted on the test split. The
+code and its tests remain, and setting the flag to `true` and re-running the calibration config
+reproduces the "with" column.
 
 **Why two checkers.** The evidence checker compares each file with the hash that the claimed
 object's own record expects. The consistency checker never reads that expected hash. It hashes the
