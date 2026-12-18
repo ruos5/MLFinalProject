@@ -265,7 +265,7 @@ removes it.
 object's own record expects. The consistency checker never reads that expected hash. It hashes the
 bytes on disk and asks the frozen manifest whose file it is. They disagree when the record itself
 is wrong: the `tampered_record_swap` injection swaps in another object's image and rewrites the
-record's expected hash to match, so all six evidence obligations pass and only `OBL_PAIRING`
+record's expected hash to match, so all seven evidence obligations pass and only `OBL_PAIRING`
 fails. The image, embedding, score and pairing obligations are **core**: if one fails after
 repair, the result is deferred.
 
