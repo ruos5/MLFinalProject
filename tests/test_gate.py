@@ -7,7 +7,7 @@ import pytest
 
 from src import gate
 
-OBLIGATIONS = gate.REQUIRED_OBLIGATIONS  # six from the evidence checker + OBL_PAIRING from the consistency checker
+OBLIGATIONS = gate.REQUIRED_OBLIGATIONS  # seven from the evidence checker + OBL_PAIRING from the consistency checker
 
 
 def _all_pass():

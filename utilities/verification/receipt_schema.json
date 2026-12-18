@@ -60,7 +60,7 @@
     },
     "obligation_counts": {
       "type": "object",
-      "required": ["OBL_META_FIELDS", "OBL_IMAGE_AVAILABLE", "OBL_EMBEDDING_VALID", "OBL_SCORE_AVAILABLE", "OBL_THRESHOLD", "OBL_CRITERIA", "OBL_PAIRING"],
+      "required": ["OBL_META_FIELDS", "OBL_IMAGE_AVAILABLE", "OBL_EMBEDDING_VALID", "OBL_SCORE_AVAILABLE", "OBL_THRESHOLD", "OBL_REWORDING", "OBL_CRITERIA", "OBL_PAIRING"],
       "additionalProperties": {
         "type": "object",
         "required": ["pass", "fail", "unknown"],

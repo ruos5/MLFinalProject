@@ -57,6 +57,10 @@ policy:
     target_false_admission_rate: 0.2
     min_admissions: 5
     suggest_relevant_coverage: 0.9
+  rewording:
+    enabled: true                                # OBL_REWORDING: every fixed rewording must score >= verify - tolerance
+    tolerance_step: 0.005                        # tolerance is chosen on val only (rule in src/rewording.py)
+    tolerance_max: 0.05
   repair:
     enabled: true
     max_attempts: 2

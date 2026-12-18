@@ -75,6 +75,8 @@ def run_pipeline(cfg: dict, device: str = "cpu", encoder=None, copy_receipt: boo
     from src.failures import run_injections
     from src.pipeline import Context, replay_trace, retrieve_clip, run_queries
     from src.retrieve import collection_center
+    from src.rewording import TEMPLATES as REWORD_TEMPLATES
+    from src.rewording import calibrate_tolerance, embed_rewordings, reworded_scores
     from src.profiling import PeakRSSSampler, StageTimer, machine_info
     from src.queries import label_sources, load_qrels, load_queries
     from src.receipt import artifact_hashes, build_compute, build_receipt, git_info, write_receipt
@@ -136,9 +138,12 @@ def run_pipeline(cfg: dict, device: str = "cpu", encoder=None, copy_receipt: boo
                   norm_tol=float(pol.get("embedding_norm_tolerance", 1e-3)), check_timeout_s=float(pol.get("check_timeout_s", 10)),
                   cache_hash=cache.sidecar.get("embeds_sha256"))
 
+    rcfg = pol.get("rewording") or {}
+    reword_memo: dict = {}
     with timer.stage("calibrate"):
         mode = tcfg["mode"]
         center = None
+        reword_tol = None
         if mode == "calibrate":
             if tcfg.get("score_centering", False):
                 center = collection_center(cache, dataset.object_ids)
@@ -150,6 +155,18 @@ def run_pipeline(cfg: dict, device: str = "cpu", encoder=None, copy_receipt: boo
             th["dataset_hash"] = dataset.dataset_hash
             th["model_weight_sha256"] = identity["weight_sha256"]
             th["score"] = _score_spec(center, len(dataset))
+            if rcfg.get("enabled", False):
+                rows = []
+                for qid, oid, s in val_results:
+                    low = None
+                    if s is not None and s >= th["verify_threshold"]:     # only admitted results are needed
+                        alt = reworded_scores(encoder, cache, center, common["decimals"], reword_memo,
+                                              _qmap(queries)[qid]["text"], oid)
+                        low = None if any(a is None for a in alt) else min(alt)
+                    rows.append((s, int(qrels.get(qid, {}).get(oid, 0)), low))
+                th["rewording"] = calibrate_tolerance(rows, th["verify_threshold"], float(rcfg.get("tolerance_step", 0.005)),
+                                                      float(rcfg.get("tolerance_max", 0.05)))
+                reword_tol = float(th["rewording"]["tolerance"])
             write_json(tcfg["file"], th)
         elif mode == "file":
             p = resolve(tcfg["file"])
@@ -158,9 +175,19 @@ def run_pipeline(cfg: dict, device: str = "cpu", encoder=None, copy_receipt: boo
             th = json.loads(p.read_text(encoding="utf-8"))
             if (th.get("score") or {}).get("mode") == "centered":   # thresholds only hold for the scores they were set on
                 center = np.asarray(th["score"]["center"], dtype=np.float32)
+            rw = th.get("rewording") or {}
+            if rw.get("enabled", False):                            # the check travels with the thresholds it was set for
+                if list(rw.get("templates") or []) != list(REWORD_TEMPLATES):
+                    raise ValueError(f"{tcfg['file']} was calibrated with different rewording templates; "
+                                     "re-run the calibration config")
+                reword_tol = float(rw["tolerance"])
         elif mode == "fixed":
             th = {"verify_threshold": float(tcfg["verify"]), "suggest_threshold": float(tcfg["suggest"]),
                   "rule": {"description": "fixed in config"}}
+            if tcfg.get("rewording_tolerance") is not None:
+                reword_tol = float(tcfg["rewording_tolerance"])
+                th["rewording"] = {"enabled": True, "tolerance": reword_tol, "templates": list(REWORD_TEMPLATES),
+                                   "rule": "fixed in config"}
         else:
             raise ValueError(f"unknown thresholds.mode {mode}")
         verify_t, suggest_t = float(th["verify_threshold"]), float(th["suggest_threshold"])
@@ -168,7 +195,14 @@ def run_pipeline(cfg: dict, device: str = "cpu", encoder=None, copy_receipt: boo
             raise ValueError("suggest_threshold must be <= verify_threshold")
     log(f"[run] thresholds ({mode}): verify={verify_t} suggest={suggest_t}")
     ctx = Context(dataset, cache, encoder, identity, verify_threshold=verify_t, suggest_threshold=suggest_t,
-                  score_center=center, **common)
+                  score_center=center, rewording_tolerance=reword_tol, reword_memo=reword_memo, **common)
+
+    if reword_tol is not None:
+        log(f"[run] rewording check: {len(REWORD_TEMPLATES)} rewordings, tolerance={reword_tol} "
+            f"(floor={round(verify_t - reword_tol, 6)})")
+        with timer.stage("embed_rewordings"):
+            for q in queries:
+                embed_rewordings(encoder, q["text"], reword_memo)
 
     with timer.stage("retrieve_and_gate"):
         trace, bm25_runs = run_queries(ctx, queries, text_embs, bm25, condition="clean")
@@ -228,7 +262,9 @@ def run_pipeline(cfg: dict, device: str = "cpu", encoder=None, copy_receipt: boo
     thresholds = {"mode": mode, "verify_threshold": verify_t, "suggest_threshold": suggest_t,
                   "source": tcfg.get("file") if mode != "fixed" else "config",
                   "calibration_split": th.get("split"), "rule": (th.get("rule") or {}).get("description"),
-                  "score": {k: v for k, v in (th.get("score") or {"mode": "cosine"}).items() if k != "center"}}
+                  "score": {k: v for k, v in (th.get("score") or {"mode": "cosine"}).items() if k != "center"},
+                  "rewording": ({k: v for k, v in th["rewording"].items() if k != "grid_table"}
+                                if reword_tol is not None else {"enabled": False})}
     receipt = build_receipt(
         cfg_public=public_config(cfg), cfg_hash=cfg_hash, cfg_path=cfg.get("_config_path", ""), run_id=run_id,
         device=device, num_threads=threads, dataset=dataset, model_identity=identity, cache=cache, cache_info=cache_info,

@@ -8,6 +8,8 @@ For each (query, object) pair it returns, per obligation, {"status": pass|fail|u
                        cache sidecar's model/dataset hashes match the current config
   OBL_SCORE_AVAILABLE  a finite similarity score was computed
   OBL_THRESHOLD        score >= verify threshold
+  OBL_REWORDING        every fixed rewording of the query scores >= verify threshold - tolerance
+                       (src/rewording.py; passes when the check is not enabled for the run)
   OBL_CRITERIA         every required_criteria field of the query is satisfied by the metadata record
                        (missing field -> unknown, which counts as a fail for verification)
 
@@ -23,7 +25,7 @@ import time
 import numpy as np
 
 OBLIGATIONS = ["OBL_META_FIELDS", "OBL_IMAGE_AVAILABLE", "OBL_EMBEDDING_VALID",
-               "OBL_SCORE_AVAILABLE", "OBL_THRESHOLD", "OBL_CRITERIA"]
+               "OBL_SCORE_AVAILABLE", "OBL_THRESHOLD", "OBL_REWORDING", "OBL_CRITERIA"]
 OBJECT_LEVEL = ["OBL_META_FIELDS", "OBL_IMAGE_AVAILABLE", "OBL_EMBEDDING_VALID"]
 CHECKER_ID = "evidence_checker/v1"
 
@@ -47,7 +49,7 @@ def _as_int(v):
 
 class EvidenceChecker:
     def __init__(self, dataset, cache, model_identity: dict, required_fields: list[str], verify_threshold: float,
-                 norm_tol: float = 1e-3, timeout_s: float = 10.0):
+                 norm_tol: float = 1e-3, timeout_s: float = 10.0, rewording_tolerance: float | None = None):
         self.dataset = dataset
         self.cache = cache
         self.identity = model_identity
@@ -55,6 +57,7 @@ class EvidenceChecker:
         self.verify_threshold = float(verify_threshold)
         self.norm_tol = float(norm_tol)
         self.timeout_s = float(timeout_s)
+        self.rewording_tolerance = None if rewording_tolerance is None else float(rewording_tolerance)
         self._memo: dict[int, dict[str, dict]] = {}
 
     # ------------------------------------------------------------------ public
@@ -72,10 +75,11 @@ class EvidenceChecker:
             }
         return dict(self._memo[oid])
 
-    def check(self, query: dict, oid: int, score: float | None) -> dict[str, dict]:
+    def check(self, query: dict, oid: int, score: float | None, reworded: list | None = None) -> dict[str, dict]:
         out = self.check_object(oid)
         out["OBL_SCORE_AVAILABLE"] = self._guard(self._score_available, score)
         out["OBL_THRESHOLD"] = self._guard(self._threshold, score)
+        out["OBL_REWORDING"] = self._guard(self._rewording, reworded)
         out["OBL_CRITERIA"] = self._guard(self._criteria, query, oid)
         return {k: out[k] for k in OBLIGATIONS}
 
@@ -171,6 +175,10 @@ class EvidenceChecker:
         if float(score) >= self.verify_threshold:
             return _r("pass", f"score {float(score):.6f} >= verify threshold {self.verify_threshold:.4f}")
         return _r("fail", f"score {float(score):.6f} < verify threshold {self.verify_threshold:.4f}")
+
+    def _rewording(self, reworded) -> dict:
+        from src.rewording import status
+        return _r(*status(reworded, self.verify_threshold, self.rewording_tolerance))
 
     def _criteria(self, query: dict, oid: int) -> dict:
         crit = query.get("required_criteria") or {}

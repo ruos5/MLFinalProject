@@ -6,7 +6,7 @@
               threshold, but some verification obligation failed or was unknown.
   defer       core evidence is missing/invalid (after repair), or score < suggest threshold.
 
-The required obligations come from two independent checkers: the evidence checker (six
+The required obligations come from two independent checkers: the evidence checker (seven
 obligations) and the consistency checker (OBL_PAIRING). An image that does not belong to the
 claimed object is unusable evidence, so OBL_PAIRING is a core obligation.
 

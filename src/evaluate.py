@@ -176,6 +176,15 @@ def compute_metrics(run_dir, receipt: dict, qrels: dict, labels_status: str, k_v
     }
 
 
+def _rewording_line(receipt: dict) -> str:
+    rw = receipt["thresholds"].get("rewording") or {}
+    if not rw.get("enabled"):
+        return "Rewording check: off."
+    return (f"Rewording check: each of {len(rw.get('templates') or [])} fixed rewordings of the query must score at least "
+            f"verify - {rw['tolerance']} = {rw.get('floor', round(receipt['thresholds']['verify_threshold'] - rw['tolerance'], 6))} "
+            f"(tolerance chosen on val).")
+
+
 def summary_markdown(metrics: dict, receipt: dict) -> str:
     ks = metrics["k_values"]
     L = [f"# Evaluation summary: `{receipt['run_id']}`", "",
@@ -184,7 +193,8 @@ def summary_markdown(metrics: dict, receipt: dict) -> str:
          f"Thresholds (calibrated on val, fixed for test): verify = {receipt['thresholds']['verify_threshold']}, "
          f"suggest = {receipt['thresholds']['suggest_threshold']}.",
          f"Thresholded score ({(receipt['thresholds'].get('score') or {}).get('mode', 'cosine')}): "
-         f"{(receipt['thresholds'].get('score') or {}).get('definition', 'cosine(image embedding, text embedding)')}.", "",
+         f"{(receipt['thresholds'].get('score') or {}).get('definition', 'cosine(image embedding, text embedding)')}.",
+         _rewording_line(receipt), "",
          "## Task performance (retrieval)", "",
          "| Condition | System | " + " | ".join(f"Recall@{k}" for k in ks) + " | MRR | Queries |",
          "|---|---|" + "---|" * (len(ks) + 2)]
@@ -219,7 +229,7 @@ def summary_markdown(metrics: dict, receipt: dict) -> str:
     if ts.get("rows"):
         L += [f"## Threshold sensitivity ({metrics['split']} split, clean)", "",
               f"{ts['n_relevant_results']} of {ts['n_results']} results are relevant. Each row re-gates the recorded "
-              "results at one verify threshold. This table is for analysis only: the operating point (marked) was chosen "
+              "results at one verify threshold, with every other check (including the rewording floor) as recorded. This table is for analysis only: the operating point (marked) was chosen "
               "on the validation split.", "",
               "| Verify threshold | Admitted | Relevant admitted | False admissions | False admission rate | Relevant not admitted | False rejection rate |",
               "|---|---|---|---|---|---|---|"]

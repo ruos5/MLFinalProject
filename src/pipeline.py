@@ -6,7 +6,7 @@ from dataclasses import dataclass, field
 
 import numpy as np
 
-from src import gate
+from src import gate, rewording
 from src.checkers.consistency_checker import ConsistencyChecker
 from src.checkers.evidence_checker import EvidenceChecker
 from src.claims import build_claims
@@ -31,17 +31,27 @@ class Context:
     check_timeout_s: float = 10.0
     cache_hash: str | None = None
     score_center: np.ndarray | None = None      # reference mean image embedding; None = raw cosine scores
+    rewording_tolerance: float | None = None    # None = rewording check off (OBL_REWORDING passes)
+    reword_memo: dict = field(default_factory=dict)   # query text -> embeddings of its rewordings (shared by derive)
     checker: EvidenceChecker = field(init=False)
     consistency: ConsistencyChecker = field(init=False)
 
     def __post_init__(self):
         self.checker = EvidenceChecker(self.dataset, self.cache, self.identity, self.required_fields,
-                                       self.verify_threshold, self.norm_tol, self.check_timeout_s)
+                                       self.verify_threshold, self.norm_tol, self.check_timeout_s,
+                                       self.rewording_tolerance)
         self.consistency = ConsistencyChecker(self.dataset, self.check_timeout_s)
 
-    def check(self, query: dict, oid: int, score: float | None) -> dict[str, dict]:
+    def reworded(self, query: dict, oid: int) -> list[float | None] | None:
+        """Scores of (query, object) under the fixed rewordings; None when the check is off."""
+        if self.rewording_tolerance is None:
+            return None
+        return rewording.reworded_scores(self.encoder, self.cache, self.score_center, self.decimals,
+                                         self.reword_memo, query.get("text", ""), oid)
+
+    def check(self, query: dict, oid: int, score: float | None, reworded: list | None = None) -> dict[str, dict]:
         """Run both independent checkers and return every required obligation, in gate order."""
-        out = dict(self.checker.check(query, oid, score))
+        out = dict(self.checker.check(query, oid, score, reworded))
         out.update(self.consistency.check(query, oid, score))
         return {o: out[o] for o in gate.REQUIRED_OBLIGATIONS}
 
@@ -54,11 +64,15 @@ class Context:
         return Context(dataset or self.dataset, cache or self.cache, self.encoder, self.identity,
                        self.required_fields, self.verify_threshold, self.suggest_threshold, self.top_k,
                        self.decimals, self.repair_enabled, self.repair_max_attempts, self.norm_tol,
-                       self.check_timeout_s, self.cache_hash, self.score_center)
+                       self.check_timeout_s, self.cache_hash, self.score_center, self.rewording_tolerance,
+                       self.reword_memo)
 
     @property
     def thresholds(self) -> dict:
-        return {"verify": self.verify_threshold, "suggest": self.suggest_threshold}
+        th = {"verify": self.verify_threshold, "suggest": self.suggest_threshold}
+        if self.rewording_tolerance is not None:
+            th["rewording_tolerance"] = self.rewording_tolerance
+        return th
 
 
 def _score_one(ctx: Context, text_emb, oid: int) -> float | None:
@@ -74,7 +88,8 @@ def evaluate_result(ctx: Context, query: dict, text_emb, oid: int, rank_pos: int
                     score: float | None, condition: str = "clean") -> dict:
     oid = int(oid)
     score_initial = score
-    checks = ctx.check(query, oid, score)
+    reworded = ctx.reworded(query, oid)
+    checks = ctx.check(query, oid, score, reworded)
     repair = {"attempted": False, "succeeded": None, "actions": [], "reason": ""}
     checks_before = None
     if ctx.repair_enabled and any(checks[o]["status"] != "pass" for o in gate.CORE_OBLIGATIONS):
@@ -82,7 +97,8 @@ def evaluate_result(ctx: Context, query: dict, text_emb, oid: int, rank_pos: int
         repair = attempt_repair(oid, ctx.dataset, ctx.cache, ctx.encoder, checks, ctx.repair_max_attempts, ctx.norm_tol)
         ctx.invalidate(oid)
         score = _score_one(ctx, text_emb, oid)
-        checks = ctx.check(query, oid, score)
+        reworded = ctx.reworded(query, oid)
+        checks = ctx.check(query, oid, score, reworded)
         repair["succeeded"] = all(checks[o]["status"] == "pass" for o in gate.CORE_OBLIGATIONS)
     g = gate.decide(checks, score, ctx.suggest_threshold)
     meta = ctx.dataset.load_metadata(oid)
@@ -97,6 +113,7 @@ def evaluate_result(ctx: Context, query: dict, text_emb, oid: int, rank_pos: int
         "rank": rank_pos,
         "score_initial": score_initial,
         "score": score,
+        "reworded_scores": reworded,
         "thresholds": ctx.thresholds,
         "obligations": checks,
         "obligations_before_repair": checks_before,
@@ -134,8 +151,9 @@ def run_queries(ctx: Context, queries: list[dict], text_embs: dict[str, np.ndarr
 def replay_decision(record: dict) -> str:
     """Recompute the gate decision from a trace record alone (no model, no data files).
 
-    The threshold obligation is re-derived from the recorded score and thresholds; all other
-    obligations are taken from the recorded checker output.
+    The threshold obligation is re-derived from the recorded score and thresholds, and the rewording
+    obligation from the recorded reworded scores and tolerance. All other obligations are taken from
+    the recorded checker output.
     """
     checks = {o: dict(record["obligations"].get(o) or {"status": "unknown"}) for o in gate.REQUIRED_OBLIGATIONS}
     s = record.get("score")
@@ -144,6 +162,9 @@ def replay_decision(record: dict) -> str:
         checks["OBL_THRESHOLD"] = {"status": "unknown"}
     else:
         checks["OBL_THRESHOLD"] = {"status": "pass" if float(s) >= vt else "fail"}
+    tol = record["thresholds"].get("rewording_tolerance")
+    if tol is not None:
+        checks[rewording.OBLIGATION] = {"status": rewording.status(record.get("reworded_scores"), vt, tol)[0]}
     return gate.decide(checks, s, record["thresholds"]["suggest"])["decision"]
 
 
