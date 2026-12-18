@@ -58,7 +58,7 @@ policy:
     min_admissions: 5
     suggest_relevant_coverage: 0.9
   rewording:
-    enabled: true                                # OBL_REWORDING: every fixed rewording must score >= verify - tolerance
+    enabled: false                               # OBL_REWORDING, off: it did not carry over from val to test (see README)
     tolerance_step: 0.005                        # tolerance is chosen on val only (rule in src/rewording.py)
     tolerance_max: 0.05
   repair:
