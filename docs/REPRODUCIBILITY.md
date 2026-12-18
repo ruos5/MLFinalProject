@@ -103,6 +103,7 @@ any of these differs.
 | Thresholds | Chosen by a fixed grid rule on val only, then held fixed for test |
 | Score centering | The center vector is the mean of the 300 cached image embeddings. It is stored with the thresholds in `artifacts/calibration/thresholds.json` (SHA-256 recorded in the receipt) |
 | Object-type condition | Derived at the start of each run from the query text and the loaded collection's metadata by `src/object_type.py`. No random numbers, no model and no network. The vocabulary and every query's terms are recorded in the receipt under `object_type_conditions` |
+| Rewording check | The eight templates are fixed in `src/rewording.py`. Each query's rewordings are embedded as one batch, once per query text, so the scores do not depend on which other queries are in the run. The tolerance is calibrated on val and stored with the thresholds in `artifacts/calibration/thresholds.json`. The reworded scores are recorded in every trace line |
 | Failure injections and conditions | Targets and affected objects are chosen by seeded, sorted rules |
 
 Two runs of the same config produce byte-identical traces, BM25 runs, injection records,
@@ -141,10 +142,10 @@ thread. Sources: `experiments/*/compute.json` and the two logs.
 
 | Run | Wall-clock | Peak RSS |
 |---|---|---|
-| Full `config/cpu.yaml` baseline, cold (300 images embedded, 41 queries, 4 conditions, 9 injections, evaluation) | 21.7 s, of which 15.4 s is image embedding | 911 MB |
-| `src.evaluate` on existing run outputs | 0.20 s (3.0 s with interpreter start-up) | 319 MB |
-| Smoke run | 2.1 s (5.2 s with interpreter start-up) | 850 MB |
-| `pytest -q` (124 tests) | 7.2 s | not measured |
+| Full `config/cpu.yaml` baseline, cold (300 images embedded, 41 queries, 4 conditions, 9 injections, evaluation) | 26.8 s, of which 16.2 s is image embedding | 904 MB |
+| `src.evaluate` on existing run outputs | 0.19 s (3.1 s with interpreter start-up) | 321 MB |
+| Smoke run | 2.4 s (5.3 s with interpreter start-up) | 856 MB |
+| `pytest -q` (137 tests) | 8.2 s | not measured |
 
 The limits are 4 hours on 4 CPU cores with 16 GB RAM for the baseline and 2 CPU hours for the
 evaluator.
