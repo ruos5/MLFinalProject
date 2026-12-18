@@ -8,7 +8,8 @@ Open the page in a browser. Each query shows its text, its required criteria and
 order WITHOUT the draft label or either system's rank, so the judgment is not anchored on the
 systems being evaluated. Click Relevant or Not relevant (or press Y / N for the highlighted card).
 Progress is kept in the browser. "Download qrels.jsonl" saves the judged pairs with
-source = "manual"; move that file to data/queries/qrels.jsonl.
+source = "manual"; move that file to data/queries/qrels.jsonl. "Clear all labels" asks for
+confirmation, then deletes the progress kept in the browser.
 
 Test-split queries come first, so a partial session covers the evaluation split before validation.
 Existing labels in data/queries/qrels.jsonl are loaded so a session can be resumed.
@@ -58,6 +59,7 @@ PAGE = """<!doctype html>
   <button id="next">Next query</button>
   <span id="progress"></span>
   <button id="save">Download qrels.jsonl</button>
+  <button id="clear">Clear all labels</button>
   <span>Keys: Y relevant, N not relevant, arrows move, Enter next query</span>
 </header>
 <main><h2 id="qtext"></h2><div class="crit" id="qcrit"></div><div class="grid" id="grid"></div></main>
@@ -113,6 +115,12 @@ $("save").onclick = () => {
   rows.sort((a, b) => a.query_id < b.query_id ? -1 : a.query_id > b.query_id ? 1 : a.object_id - b.object_id);
   const blob = new Blob([rows.map(r => JSON.stringify(r)).join("\\n") + "\\n"], {type: "application/json"});
   const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "qrels.jsonl"; a.click();
+};
+$("clear").onclick = () => {
+  const n = Object.keys(labels).length;
+  if (confirm("Delete all " + n + " labels saved in this browser and start over? This cannot be undone.")) {
+    localStorage.removeItem(KEY); location.reload();
+  }
 };
 document.onkeydown = e => {
   const q = DATA.queries[qi], n = q.candidates.length, k = e.key.toLowerCase();
