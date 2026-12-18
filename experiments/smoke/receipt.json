@@ -32,7 +32,7 @@
     ]
   },
   "artifacts": {
-    "artifacts/calibration/thresholds.json": "01ed570dd4860d38019e378957395b66f9e7eb312865230a5f796788f67fd1e2",
+    "artifacts/calibration/thresholds.json": "1295b4df2276de115c92705da568d2b77bffc689b2b522a1443e982fa9ec8778",
     "artifacts/embeddings/clip-vit-b32/smoke/cache_meta.json": "a86a3415f106330cb4bef25bfd2adcb35cf6f60653a3f92a346592330cc55445",
     "artifacts/embeddings/clip-vit-b32/smoke/image_embeds.npy": "d09fb741a196cf14df987530bd657d71ee2c932a8811296248b4dd3f5d445010",
     "artifacts/embeddings/clip-vit-b32/smoke/image_index.json": "23a59162ab84e1cd0fb567fe1803e7dd0518908a64b860ae85f23b7dd0b888d4",
@@ -40,12 +40,12 @@
     "data/queries/queries.jsonl": "c53d7d2def77383112f98fc14b0f0e98943048942968ca9ef6aa950f4eac2bdf",
     "data/smoke_fixture/dataset.json": "98b17a8c826ead8155b4eb402b41788e84082f5afff12acc2232709af7dceb00",
     "experiments/smoke/bm25_run.jsonl": "553e3f2004258946271af23bf18ac32a374d085d5e76c4e0033191cdbbe377c6",
-    "experiments/smoke/compute.json": "585e317c219d5da5f9672036c7c6e142c20a754759c62a34373a7d4fa8f27e3e",
+    "experiments/smoke/compute.json": "9eabecb7fffcf6a73787ce792b8787749c16ccca9d74728959c857c2825c62ab",
     "experiments/smoke/conditions/missing_metadata/bm25_run.jsonl": "ba1868b217dc65c8aa9e5b8540912dfbe41f712e082fc877df964b7427242d97",
     "experiments/smoke/conditions/missing_metadata/info.json": "cea6fbd84a3c942cb05b28529daa489495942e9401dba6df646618f71bfd8c0c",
-    "experiments/smoke/conditions/missing_metadata/trace.jsonl": "1fec53f704307ddb060e744a9c89d1c89cff607ad69e6789ce25c6c644ef750b",
-    "experiments/smoke/injections.json": "3e1e75f7342836cfae2df8f178c8ec07b2bb1b7c1f8da8d2c99d645611d6a611",
-    "experiments/smoke/trace.jsonl": "bd7d4ad7710a167045b4c94eaa4cd851a4db3e80219e8cfc223244bf696fbdd4"
+    "experiments/smoke/conditions/missing_metadata/trace.jsonl": "43178e04a45cb828b53b3359270987ce826d11ebeb236c73f2ada11919cc36b0",
+    "experiments/smoke/injections.json": "a02d1e03b36c8bb744f5da072496a7f37e44675469ad9c8f2a6ece3efe552662",
+    "experiments/smoke/trace.jsonl": "ade6c9079bb76adf57a497976612360ee6b1b8e82a55ef2a193ae55ee64e6fdf"
   },
   "checker_obligations": {
     "consistency_checker/v1": [
@@ -57,6 +57,7 @@
       "OBL_EMBEDDING_VALID",
       "OBL_SCORE_AVAILABLE",
       "OBL_THRESHOLD",
+      "OBL_REWORDING",
       "OBL_CRITERIA"
     ]
   },
@@ -246,6 +247,7 @@
       "detected": true,
       "detected_by": [
         "OBL_EMBEDDING_VALID",
+        "OBL_REWORDING",
         "OBL_SCORE_AVAILABLE",
         "OBL_THRESHOLD"
       ],
@@ -336,12 +338,12 @@
     }
   ],
   "git": {
-    "commit": "3246627f5d7252be08176337d02dd5ed646cab5d",
+    "commit": "d0b6afbc3aea2fbaeb351fbc6e38919250382f33",
     "dirty": false,
     "dirty_files": [],
     "dirty_rule": "uncommitted changes outside ['experiments/', 'artifacts/'] (run outputs) at run start"
   },
-  "git_commit": "3246627f5d7252be08176337d02dd5ed646cab5d",
+  "git_commit": "d0b6afbc3aea2fbaeb351fbc6e38919250382f33",
   "git_dirty": false,
   "labels_detail": {
     "draft_path": "data/queries/qrels_draft.jsonl",
@@ -439,6 +441,11 @@
       "pass": 25,
       "unknown": 0
     },
+    "OBL_REWORDING": {
+      "fail": 23,
+      "pass": 2,
+      "unknown": 0
+    },
     "OBL_SCORE_AVAILABLE": {
       "fail": 0,
       "pass": 25,
@@ -463,9 +470,9 @@
     "torch": "2.15.0+cpu",
     "transformers": "5.24.1"
   },
-  "peak_memory_mb": 850.4,
+  "peak_memory_mb": 855.7,
   "peak_memory_mb_by_process": {
-    "run": 850.4
+    "run": 855.7
   },
   "project": "Multimodal Agentic Learning for Sensing Systems - text-based artwork search with a fail-closed action gate",
   "python_version": "3.11.9",
@@ -484,22 +491,57 @@
   "runtime_seconds": {
     "stages": {
       "bm25_index": 0.0005,
-      "calibrate": 0.0008,
-      "conditions": 0.0493,
-      "embed_images": 0.0016,
-      "embed_queries": 0.0701,
-      "failure_injection": 0.1181,
-      "load_data": 0.0147,
-      "load_model": 1.7073,
-      "retrieve_and_gate": 0.0758,
-      "write_and_replay": 0.0033
+      "calibrate": 0.0007,
+      "conditions": 0.0554,
+      "embed_images": 0.002,
+      "embed_queries": 0.0588,
+      "embed_rewordings": 0.2885,
+      "failure_injection": 0.1279,
+      "load_data": 0.0087,
+      "load_model": 1.7398,
+      "retrieve_and_gate": 0.08,
+      "write_and_replay": 0.0041
     },
-    "total": 2.1012
+    "total": 2.4247
   },
   "schema_version": "1.0",
   "thresholds": {
     "calibration_split": "val",
     "mode": "file",
+    "rewording": {
+      "enabled": true,
+      "floor": 0.115,
+      "grid": {
+        "max": 0.05,
+        "step": 0.005
+      },
+      "rule": "tolerance = smallest grid value (0, step, ..., max) for which no relevant validation result with score >= verify_threshold fails the check; if no grid value qualifies, the largest one is used. Unjudged results count as non-relevant.",
+      "rule_met": true,
+      "split": "val",
+      "templates": [
+        "a photo of {q}",
+        "a picture of {q}",
+        "an image of {q}",
+        "an artwork showing {q}",
+        "a museum photograph of {q}",
+        "{q}, in a museum collection",
+        "this is {q}",
+        "a close-up photo of {q}"
+      ],
+      "tolerance": 0.025,
+      "val_metrics": {
+        "at_tolerance": {
+          "blocked": 2,
+          "floor": 0.115,
+          "kept": 20,
+          "relevant_blocked": 0,
+          "relevant_kept": 18,
+          "tolerance": 0.025
+        },
+        "n_admitted": 22,
+        "n_relevant_admitted": 18
+      }
+    },
     "rule": "Threshold calibration on the val split only (A2 interface).\n\nRule (deterministic, documented in thresholds.json):\n  * Candidate thresholds: fixed grid start..stop (inclusive) with `step`.\n  * Admissions at threshold t = val CLIP top-k results with score >= t.\n  * verify_threshold = smallest grid t whose admission set has at least `min_admissions`\n    results and a false-admission rate (non-relevant / admitted) <= `target_false_admission_rate`.\n    If no t qualifies, the most conservative grid value (stop) is used.\n  * suggest_threshold = largest grid t <= verify_threshold such that at least\n    `suggest_relevant_coverage` of the relevant val top-k results have score >= t\n    (so most relevant items are at least suggested). If there are no relevant results,\n    suggest_threshold = verify_threshold.\nUnjudged results count as non-relevant. Thresholds are then held fixed for the test split.",
     "score": {
       "center_dim": 512,
@@ -512,7 +554,7 @@
     "suggest_threshold": 0.085,
     "verify_threshold": 0.14
   },
-  "timestamp": "2026-12-17T01:53:46+00:00",
+  "timestamp": "2026-12-18T14:30:55+00:00",
   "unwarranted_claim_count": 0,
   "unwarranted_claims": [],
   "unwarranted_scope": "clean trace + every condition trace + every failure-injection record"

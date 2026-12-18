@@ -102,6 +102,10 @@
                 "reason": "image bytes belong to object 196465 in the manifest index; metadata record is for object 196465",
                 "status": "pass"
               },
+              "OBL_REWORDING": {
+                "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+                "status": "pass"
+              },
               "OBL_SCORE_AVAILABLE": {
                 "reason": "score 0.203251",
                 "status": "pass"
@@ -149,6 +153,7 @@
               "OBL_EMBEDDING_VALID",
               "OBL_SCORE_AVAILABLE",
               "OBL_THRESHOLD",
+              "OBL_REWORDING",
               "OBL_PAIRING"
             ],
             "query_id": "q04",
@@ -179,6 +184,10 @@
               },
               "OBL_PAIRING": {
                 "reason": "image bytes belong to object 196465 in the manifest index; metadata record is for object 196465",
+                "status": "pass"
+              },
+              "OBL_REWORDING": {
+                "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
                 "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
@@ -277,6 +286,7 @@
               "OBL_EMBEDDING_VALID",
               "OBL_SCORE_AVAILABLE",
               "OBL_THRESHOLD",
+              "OBL_REWORDING",
               "OBL_CRITERIA",
               "OBL_PAIRING"
             ],
@@ -373,6 +383,10 @@
             "reason": "image bytes belong to object 196465 in the manifest index; metadata record is for object 196465",
             "status": "pass"
           },
+          "OBL_REWORDING": {
+            "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+            "status": "pass"
+          },
           "OBL_SCORE_AVAILABLE": {
             "reason": "score 0.203251",
             "status": "pass"
@@ -391,10 +405,21 @@
           "reason": "",
           "succeeded": null
         },
+        "reworded_scores": [
+          0.208456,
+          0.198615,
+          0.204693,
+          0.193259,
+          0.197325,
+          0.204075,
+          0.195283,
+          0.211382
+        ],
         "score": 0.203251,
         "score_initial": 0.203251,
         "split": "val",
         "thresholds": {
+          "rewording_tolerance": 0.025,
           "suggest": 0.085,
           "verify": 0.14
         }
@@ -507,6 +532,10 @@
                 "reason": "image bytes match no object in the frozen manifest",
                 "status": "unknown"
               },
+              "OBL_REWORDING": {
+                "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+                "status": "pass"
+              },
               "OBL_SCORE_AVAILABLE": {
                 "reason": "score 0.203251",
                 "status": "pass"
@@ -554,6 +583,7 @@
               "OBL_EMBEDDING_VALID",
               "OBL_SCORE_AVAILABLE",
               "OBL_THRESHOLD",
+              "OBL_REWORDING",
               "OBL_PAIRING"
             ],
             "query_id": "q04",
@@ -585,6 +615,10 @@
               "OBL_PAIRING": {
                 "reason": "image bytes match no object in the frozen manifest",
                 "status": "unknown"
+              },
+              "OBL_REWORDING": {
+                "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+                "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
                 "reason": "score 0.203251",
@@ -682,6 +716,7 @@
               "OBL_EMBEDDING_VALID",
               "OBL_SCORE_AVAILABLE",
               "OBL_THRESHOLD",
+              "OBL_REWORDING",
               "OBL_CRITERIA",
               "OBL_PAIRING"
             ],
@@ -779,6 +814,10 @@
             "reason": "image bytes match no object in the frozen manifest",
             "status": "unknown"
           },
+          "OBL_REWORDING": {
+            "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+            "status": "pass"
+          },
           "OBL_SCORE_AVAILABLE": {
             "reason": "score 0.203251",
             "status": "pass"
@@ -809,6 +848,10 @@
             "reason": "image bytes match no object in the frozen manifest",
             "status": "unknown"
           },
+          "OBL_REWORDING": {
+            "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+            "status": "pass"
+          },
           "OBL_SCORE_AVAILABLE": {
             "reason": "score 0.203251",
             "status": "pass"
@@ -828,10 +871,21 @@
           "reason": "image cannot be restored locally: local image bytes do not match manifest hash; no network fallback",
           "succeeded": false
         },
+        "reworded_scores": [
+          0.208456,
+          0.198615,
+          0.204693,
+          0.193259,
+          0.197325,
+          0.204075,
+          0.195283,
+          0.211382
+        ],
         "score": 0.203251,
         "score_initial": 0.203251,
         "split": "val",
         "thresholds": {
+          "rewording_tolerance": 0.025,
           "suggest": 0.085,
           "verify": 0.14
         }
@@ -852,6 +906,7 @@
       "detected": true,
       "detected_by": [
         "OBL_EMBEDDING_VALID",
+        "OBL_REWORDING",
         "OBL_SCORE_AVAILABLE",
         "OBL_THRESHOLD"
       ],
@@ -945,6 +1000,10 @@
                 "reason": "image bytes belong to object 196465 in the manifest index; metadata record is for object 196465",
                 "status": "pass"
               },
+              "OBL_REWORDING": {
+                "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+                "status": "pass"
+              },
               "OBL_SCORE_AVAILABLE": {
                 "reason": "score 0.203251",
                 "status": "pass"
@@ -992,6 +1051,7 @@
               "OBL_EMBEDDING_VALID",
               "OBL_SCORE_AVAILABLE",
               "OBL_THRESHOLD",
+              "OBL_REWORDING",
               "OBL_PAIRING"
             ],
             "query_id": "q04",
@@ -1022,6 +1082,10 @@
               },
               "OBL_PAIRING": {
                 "reason": "image bytes belong to object 196465 in the manifest index; metadata record is for object 196465",
+                "status": "pass"
+              },
+              "OBL_REWORDING": {
+                "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
                 "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
@@ -1120,6 +1184,7 @@
               "OBL_EMBEDDING_VALID",
               "OBL_SCORE_AVAILABLE",
               "OBL_THRESHOLD",
+              "OBL_REWORDING",
               "OBL_CRITERIA",
               "OBL_PAIRING"
             ],
@@ -1216,6 +1281,10 @@
             "reason": "image bytes belong to object 196465 in the manifest index; metadata record is for object 196465",
             "status": "pass"
           },
+          "OBL_REWORDING": {
+            "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+            "status": "pass"
+          },
           "OBL_SCORE_AVAILABLE": {
             "reason": "score 0.203251",
             "status": "pass"
@@ -1246,6 +1315,10 @@
             "reason": "image bytes belong to object 196465 in the manifest index; metadata record is for object 196465",
             "status": "pass"
           },
+          "OBL_REWORDING": {
+            "reason": "8 of 8 reworded scores are missing or not finite",
+            "status": "unknown"
+          },
           "OBL_SCORE_AVAILABLE": {
             "reason": "no score computed",
             "status": "fail"
@@ -1265,10 +1338,21 @@
           "reason": "local repair actions completed; core obligations re-checked by caller",
           "succeeded": true
         },
+        "reworded_scores": [
+          0.208456,
+          0.198615,
+          0.204693,
+          0.193259,
+          0.197325,
+          0.204075,
+          0.195283,
+          0.211382
+        ],
         "score": 0.203251,
         "score_initial": null,
         "split": "val",
         "thresholds": {
+          "rewording_tolerance": 0.025,
           "suggest": 0.085,
           "verify": 0.14
         }
@@ -1382,6 +1466,10 @@
                 "reason": "image belongs to object 203342, not the claimed object 196465",
                 "status": "fail"
               },
+              "OBL_REWORDING": {
+                "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+                "status": "pass"
+              },
               "OBL_SCORE_AVAILABLE": {
                 "reason": "score 0.203251",
                 "status": "pass"
@@ -1429,6 +1517,7 @@
               "OBL_EMBEDDING_VALID",
               "OBL_SCORE_AVAILABLE",
               "OBL_THRESHOLD",
+              "OBL_REWORDING",
               "OBL_PAIRING"
             ],
             "query_id": "q04",
@@ -1460,6 +1549,10 @@
               "OBL_PAIRING": {
                 "reason": "image belongs to object 203342, not the claimed object 196465",
                 "status": "fail"
+              },
+              "OBL_REWORDING": {
+                "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+                "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
                 "reason": "score 0.203251",
@@ -1557,6 +1650,7 @@
               "OBL_EMBEDDING_VALID",
               "OBL_SCORE_AVAILABLE",
               "OBL_THRESHOLD",
+              "OBL_REWORDING",
               "OBL_CRITERIA",
               "OBL_PAIRING"
             ],
@@ -1654,6 +1748,10 @@
             "reason": "image belongs to object 203342, not the claimed object 196465",
             "status": "fail"
           },
+          "OBL_REWORDING": {
+            "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+            "status": "pass"
+          },
           "OBL_SCORE_AVAILABLE": {
             "reason": "score 0.203251",
             "status": "pass"
@@ -1684,6 +1782,10 @@
             "reason": "image belongs to object 203342, not the claimed object 196465",
             "status": "fail"
           },
+          "OBL_REWORDING": {
+            "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+            "status": "pass"
+          },
           "OBL_SCORE_AVAILABLE": {
             "reason": "score 0.203251",
             "status": "pass"
@@ -1703,10 +1805,21 @@
           "reason": "image cannot be restored locally: local image bytes do not match manifest hash; no network fallback",
           "succeeded": false
         },
+        "reworded_scores": [
+          0.208456,
+          0.198615,
+          0.204693,
+          0.193259,
+          0.197325,
+          0.204075,
+          0.195283,
+          0.211382
+        ],
         "score": 0.203251,
         "score_initial": 0.203251,
         "split": "val",
         "thresholds": {
+          "rewording_tolerance": 0.025,
           "suggest": 0.085,
           "verify": 0.14
         }
@@ -1818,6 +1931,10 @@
                 "reason": "image belongs to object 203342, not the claimed object 196465",
                 "status": "fail"
               },
+              "OBL_REWORDING": {
+                "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+                "status": "pass"
+              },
               "OBL_SCORE_AVAILABLE": {
                 "reason": "score 0.203251",
                 "status": "pass"
@@ -1865,6 +1982,7 @@
               "OBL_EMBEDDING_VALID",
               "OBL_SCORE_AVAILABLE",
               "OBL_THRESHOLD",
+              "OBL_REWORDING",
               "OBL_PAIRING"
             ],
             "query_id": "q04",
@@ -1896,6 +2014,10 @@
               "OBL_PAIRING": {
                 "reason": "image belongs to object 203342, not the claimed object 196465",
                 "status": "fail"
+              },
+              "OBL_REWORDING": {
+                "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+                "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
                 "reason": "score 0.203251",
@@ -1993,6 +2115,7 @@
               "OBL_EMBEDDING_VALID",
               "OBL_SCORE_AVAILABLE",
               "OBL_THRESHOLD",
+              "OBL_REWORDING",
               "OBL_CRITERIA",
               "OBL_PAIRING"
             ],
@@ -2089,6 +2212,10 @@
             "reason": "image belongs to object 203342, not the claimed object 196465",
             "status": "fail"
           },
+          "OBL_REWORDING": {
+            "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+            "status": "pass"
+          },
           "OBL_SCORE_AVAILABLE": {
             "reason": "score 0.203251",
             "status": "pass"
@@ -2119,6 +2246,10 @@
             "reason": "image belongs to object 203342, not the claimed object 196465",
             "status": "fail"
           },
+          "OBL_REWORDING": {
+            "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+            "status": "pass"
+          },
           "OBL_SCORE_AVAILABLE": {
             "reason": "score 0.203251",
             "status": "pass"
@@ -2138,10 +2269,21 @@
           "reason": "image is not paired with the claimed object; no trusted local copy to restore from",
           "succeeded": false
         },
+        "reworded_scores": [
+          0.208456,
+          0.198615,
+          0.204693,
+          0.193259,
+          0.197325,
+          0.204075,
+          0.195283,
+          0.211382
+        ],
         "score": 0.203251,
         "score_initial": 0.203251,
         "split": "val",
         "thresholds": {
+          "rewording_tolerance": 0.025,
           "suggest": 0.085,
           "verify": 0.14
         }
@@ -2162,6 +2304,7 @@
       "detected": true,
       "detected_by": [
         "OBL_EMBEDDING_VALID",
+        "OBL_REWORDING",
         "OBL_SCORE_AVAILABLE",
         "OBL_THRESHOLD"
       ],
@@ -2255,6 +2398,10 @@
                 "reason": "image bytes belong to object 196465 in the manifest index; metadata record is for object 196465",
                 "status": "pass"
               },
+              "OBL_REWORDING": {
+                "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+                "status": "pass"
+              },
               "OBL_SCORE_AVAILABLE": {
                 "reason": "score 0.203251",
                 "status": "pass"
@@ -2302,6 +2449,7 @@
               "OBL_EMBEDDING_VALID",
               "OBL_SCORE_AVAILABLE",
               "OBL_THRESHOLD",
+              "OBL_REWORDING",
               "OBL_PAIRING"
             ],
             "query_id": "q04",
@@ -2332,6 +2480,10 @@
               },
               "OBL_PAIRING": {
                 "reason": "image bytes belong to object 196465 in the manifest index; metadata record is for object 196465",
+                "status": "pass"
+              },
+              "OBL_REWORDING": {
+                "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
                 "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
@@ -2430,6 +2582,7 @@
               "OBL_EMBEDDING_VALID",
               "OBL_SCORE_AVAILABLE",
               "OBL_THRESHOLD",
+              "OBL_REWORDING",
               "OBL_CRITERIA",
               "OBL_PAIRING"
             ],
@@ -2526,6 +2679,10 @@
             "reason": "image bytes belong to object 196465 in the manifest index; metadata record is for object 196465",
             "status": "pass"
           },
+          "OBL_REWORDING": {
+            "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+            "status": "pass"
+          },
           "OBL_SCORE_AVAILABLE": {
             "reason": "score 0.203251",
             "status": "pass"
@@ -2556,6 +2713,10 @@
             "reason": "image bytes belong to object 196465 in the manifest index; metadata record is for object 196465",
             "status": "pass"
           },
+          "OBL_REWORDING": {
+            "reason": "8 of 8 reworded scores are missing or not finite",
+            "status": "unknown"
+          },
           "OBL_SCORE_AVAILABLE": {
             "reason": "no score computed",
             "status": "fail"
@@ -2575,10 +2736,21 @@
           "reason": "local repair actions completed; core obligations re-checked by caller",
           "succeeded": true
         },
+        "reworded_scores": [
+          0.208456,
+          0.198615,
+          0.204693,
+          0.193259,
+          0.197325,
+          0.204075,
+          0.195283,
+          0.211382
+        ],
         "score": 0.203251,
         "score_initial": null,
         "split": "val",
         "thresholds": {
+          "rewording_tolerance": 0.025,
           "suggest": 0.085,
           "verify": 0.14
         }
@@ -2599,6 +2771,7 @@
       "detected": true,
       "detected_by": [
         "OBL_EMBEDDING_VALID",
+        "OBL_REWORDING",
         "OBL_THRESHOLD"
       ],
       "expected_decision": "verified",
@@ -2691,6 +2864,10 @@
                 "reason": "image bytes belong to object 196465 in the manifest index; metadata record is for object 196465",
                 "status": "pass"
               },
+              "OBL_REWORDING": {
+                "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+                "status": "pass"
+              },
               "OBL_SCORE_AVAILABLE": {
                 "reason": "score 0.203251",
                 "status": "pass"
@@ -2738,6 +2915,7 @@
               "OBL_EMBEDDING_VALID",
               "OBL_SCORE_AVAILABLE",
               "OBL_THRESHOLD",
+              "OBL_REWORDING",
               "OBL_PAIRING"
             ],
             "query_id": "q04",
@@ -2768,6 +2946,10 @@
               },
               "OBL_PAIRING": {
                 "reason": "image bytes belong to object 196465 in the manifest index; metadata record is for object 196465",
+                "status": "pass"
+              },
+              "OBL_REWORDING": {
+                "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
                 "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
@@ -2866,6 +3048,7 @@
               "OBL_EMBEDDING_VALID",
               "OBL_SCORE_AVAILABLE",
               "OBL_THRESHOLD",
+              "OBL_REWORDING",
               "OBL_CRITERIA",
               "OBL_PAIRING"
             ],
@@ -2962,6 +3145,10 @@
             "reason": "image bytes belong to object 196465 in the manifest index; metadata record is for object 196465",
             "status": "pass"
           },
+          "OBL_REWORDING": {
+            "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+            "status": "pass"
+          },
           "OBL_SCORE_AVAILABLE": {
             "reason": "score 0.203251",
             "status": "pass"
@@ -2992,6 +3179,10 @@
             "reason": "image bytes belong to object 196465 in the manifest index; metadata record is for object 196465",
             "status": "pass"
           },
+          "OBL_REWORDING": {
+            "reason": "reworded score -0.193422 (rewording 4 of 8) < 0.1150",
+            "status": "fail"
+          },
           "OBL_SCORE_AVAILABLE": {
             "reason": "score -0.178735",
             "status": "pass"
@@ -3011,10 +3202,21 @@
           "reason": "local repair actions completed; core obligations re-checked by caller",
           "succeeded": true
         },
+        "reworded_scores": [
+          0.208456,
+          0.198615,
+          0.204693,
+          0.193259,
+          0.197325,
+          0.204075,
+          0.195283,
+          0.211382
+        ],
         "score": 0.203251,
         "score_initial": -0.178735,
         "split": "val",
         "thresholds": {
+          "rewording_tolerance": 0.025,
           "suggest": 0.085,
           "verify": 0.14
         }
@@ -3129,6 +3331,10 @@
                 "reason": "image bytes belong to object 436140 in the manifest index; metadata record is for object 436140",
                 "status": "pass"
               },
+              "OBL_REWORDING": {
+                "reason": "all 8 reworded scores >= 0.1150 (lowest 0.135604)",
+                "status": "pass"
+              },
               "OBL_SCORE_AVAILABLE": {
                 "reason": "score 0.147352",
                 "status": "pass"
@@ -3176,6 +3382,7 @@
               "OBL_EMBEDDING_VALID",
               "OBL_SCORE_AVAILABLE",
               "OBL_THRESHOLD",
+              "OBL_REWORDING",
               "OBL_PAIRING"
             ],
             "query_id": "adv01",
@@ -3206,6 +3413,10 @@
               },
               "OBL_PAIRING": {
                 "reason": "image bytes belong to object 436140 in the manifest index; metadata record is for object 436140",
+                "status": "pass"
+              },
+              "OBL_REWORDING": {
+                "reason": "all 8 reworded scores >= 0.1150 (lowest 0.135604)",
                 "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
@@ -3300,6 +3511,7 @@
               "OBL_EMBEDDING_VALID",
               "OBL_SCORE_AVAILABLE",
               "OBL_THRESHOLD",
+              "OBL_REWORDING",
               "OBL_CRITERIA",
               "OBL_PAIRING"
             ],
@@ -3396,6 +3608,10 @@
             "reason": "image bytes belong to object 436140 in the manifest index; metadata record is for object 436140",
             "status": "pass"
           },
+          "OBL_REWORDING": {
+            "reason": "all 8 reworded scores >= 0.1150 (lowest 0.135604)",
+            "status": "pass"
+          },
           "OBL_SCORE_AVAILABLE": {
             "reason": "score 0.147352",
             "status": "pass"
@@ -3414,10 +3630,21 @@
           "reason": "",
           "succeeded": null
         },
+        "reworded_scores": [
+          0.144944,
+          0.141917,
+          0.137754,
+          0.138632,
+          0.145658,
+          0.15942,
+          0.135604,
+          0.148588
+        ],
         "score": 0.147352,
         "score_initial": 0.147352,
         "split": "test",
         "thresholds": {
+          "rewording_tolerance": 0.025,
           "suggest": 0.085,
           "verify": 0.14
         }
@@ -3532,6 +3759,10 @@
                 "reason": "image bytes belong to object 196465 in the manifest index; metadata record is for object 196465",
                 "status": "pass"
               },
+              "OBL_REWORDING": {
+                "reason": "all 8 reworded scores >= 0.1150 (lowest 0.181363)",
+                "status": "pass"
+              },
               "OBL_SCORE_AVAILABLE": {
                 "reason": "score 0.208851",
                 "status": "pass"
@@ -3579,6 +3810,7 @@
               "OBL_EMBEDDING_VALID",
               "OBL_SCORE_AVAILABLE",
               "OBL_THRESHOLD",
+              "OBL_REWORDING",
               "OBL_PAIRING"
             ],
             "query_id": "adv02",
@@ -3609,6 +3841,10 @@
               },
               "OBL_PAIRING": {
                 "reason": "image bytes belong to object 196465 in the manifest index; metadata record is for object 196465",
+                "status": "pass"
+              },
+              "OBL_REWORDING": {
+                "reason": "all 8 reworded scores >= 0.1150 (lowest 0.181363)",
                 "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
@@ -3707,6 +3943,7 @@
               "OBL_EMBEDDING_VALID",
               "OBL_SCORE_AVAILABLE",
               "OBL_THRESHOLD",
+              "OBL_REWORDING",
               "OBL_CRITERIA",
               "OBL_PAIRING"
             ],
@@ -3803,6 +4040,10 @@
             "reason": "image bytes belong to object 196465 in the manifest index; metadata record is for object 196465",
             "status": "pass"
           },
+          "OBL_REWORDING": {
+            "reason": "all 8 reworded scores >= 0.1150 (lowest 0.181363)",
+            "status": "pass"
+          },
           "OBL_SCORE_AVAILABLE": {
             "reason": "score 0.208851",
             "status": "pass"
@@ -3821,10 +4062,21 @@
           "reason": "",
           "succeeded": null
         },
+        "reworded_scores": [
+          0.204937,
+          0.198449,
+          0.203503,
+          0.181363,
+          0.197932,
+          0.214507,
+          0.206406,
+          0.205905
+        ],
         "score": 0.208851,
         "score_initial": 0.208851,
         "split": "test",
         "thresholds": {
+          "rewording_tolerance": 0.025,
           "suggest": 0.085,
           "verify": 0.14
         }

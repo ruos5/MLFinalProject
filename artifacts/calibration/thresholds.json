@@ -711,6 +711,130 @@
   ],
   "labels_status": "draft",
   "model_weight_sha256": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f",
+  "rewording": {
+    "enabled": true,
+    "floor": 0.115,
+    "grid": {
+      "max": 0.05,
+      "step": 0.005
+    },
+    "grid_table": [
+      {
+        "blocked": 14,
+        "floor": 0.14,
+        "kept": 8,
+        "relevant_blocked": 10,
+        "relevant_kept": 8,
+        "tolerance": 0.0
+      },
+      {
+        "blocked": 14,
+        "floor": 0.135,
+        "kept": 8,
+        "relevant_blocked": 10,
+        "relevant_kept": 8,
+        "tolerance": 0.005
+      },
+      {
+        "blocked": 10,
+        "floor": 0.13,
+        "kept": 12,
+        "relevant_blocked": 7,
+        "relevant_kept": 11,
+        "tolerance": 0.01
+      },
+      {
+        "blocked": 5,
+        "floor": 0.125,
+        "kept": 17,
+        "relevant_blocked": 3,
+        "relevant_kept": 15,
+        "tolerance": 0.015
+      },
+      {
+        "blocked": 5,
+        "floor": 0.12,
+        "kept": 17,
+        "relevant_blocked": 3,
+        "relevant_kept": 15,
+        "tolerance": 0.02
+      },
+      {
+        "blocked": 2,
+        "floor": 0.115,
+        "kept": 20,
+        "relevant_blocked": 0,
+        "relevant_kept": 18,
+        "tolerance": 0.025
+      },
+      {
+        "blocked": 2,
+        "floor": 0.11,
+        "kept": 20,
+        "relevant_blocked": 0,
+        "relevant_kept": 18,
+        "tolerance": 0.03
+      },
+      {
+        "blocked": 1,
+        "floor": 0.105,
+        "kept": 21,
+        "relevant_blocked": 0,
+        "relevant_kept": 18,
+        "tolerance": 0.035
+      },
+      {
+        "blocked": 1,
+        "floor": 0.1,
+        "kept": 21,
+        "relevant_blocked": 0,
+        "relevant_kept": 18,
+        "tolerance": 0.04
+      },
+      {
+        "blocked": 0,
+        "floor": 0.095,
+        "kept": 22,
+        "relevant_blocked": 0,
+        "relevant_kept": 18,
+        "tolerance": 0.045
+      },
+      {
+        "blocked": 0,
+        "floor": 0.09,
+        "kept": 22,
+        "relevant_blocked": 0,
+        "relevant_kept": 18,
+        "tolerance": 0.05
+      }
+    ],
+    "rule": "tolerance = smallest grid value (0, step, ..., max) for which no relevant validation result with score >= verify_threshold fails the check; if no grid value qualifies, the largest one is used. Unjudged results count as non-relevant.",
+    "rule_met": true,
+    "split": "val",
+    "templates": [
+      "a photo of {q}",
+      "a picture of {q}",
+      "an image of {q}",
+      "an artwork showing {q}",
+      "a museum photograph of {q}",
+      "{q}, in a museum collection",
+      "this is {q}",
+      "a close-up photo of {q}"
+    ],
+    "tolerance": 0.025,
+    "val_metrics": {
+      "at_tolerance": {
+        "blocked": 2,
+        "floor": 0.115,
+        "kept": 20,
+        "relevant_blocked": 0,
+        "relevant_kept": 18,
+        "tolerance": 0.025
+      },
+      "n_admitted": 22,
+      "n_relevant_admitted": 18
+    }
+  },
   "rule": {
     "description": "Threshold calibration on the val split only (A2 interface).\n\nRule (deterministic, documented in thresholds.json):\n  * Candidate thresholds: fixed grid start..stop (inclusive) with `step`.\n  * Admissions at threshold t = val CLIP top-k results with score >= t.\n  * verify_threshold = smallest grid t whose admission set has at least `min_admissions`\n    results and a false-admission rate (non-relevant / admitted) <= `target_false_admission_rate`.\n    If no t qualifies, the most conservative grid value (stop) is used.\n  * suggest_threshold = largest grid t <= verify_threshold such that at least\n    `suggest_relevant_coverage` of the relevant val top-k results have score >= t\n    (so most relevant items are at least suggested). If there are no relevant results,\n    suggest_threshold = verify_threshold.\nUnjudged results count as non-relevant. Thresholds are then held fixed for the test split.",
     "grid": {
