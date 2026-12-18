@@ -24,32 +24,31 @@
   "network_guard": "socket.connect/create_connection replaced with a raising stub; HF_HUB_OFFLINE=1, TRANSFORMERS_OFFLINE=1",
   "network_used_in_run": false,
   "optional_scale_up": {},
-  "peak_rss_mb": 903.5,
+  "peak_rss_mb": 910.2,
   "peak_rss_mb_by_process": {
-    "evaluate": 321.4,
-    "run": 903.5
+    "evaluate": 320.9,
+    "run": 910.2
   },
   "peak_rss_method": "psutil RSS sampled every 20 ms in a background thread (max with OS peak working set on Windows)",
   "ram_gb": 31.1,
   "threads_used": 4,
   "timing_method": "time.perf_counter per stage",
   "wall_clock_seconds": {
-    "evaluate_total": 0.1091,
-    "run_total": 26.7984,
+    "evaluate_total": 0.07,
+    "run_total": 19.5266,
     "stages": {
-      "bm25_index": 0.0048,
-      "calibrate": 0.5139,
-      "conditions": 4.5587,
-      "embed_images": 16.18,
-      "embed_queries": 0.3218,
-      "embed_rewordings": 1.8853,
-      "evaluate": 0.1088,
-      "failure_injection": 0.2888,
-      "load_data": 0.0442,
-      "load_model": 1.7386,
-      "retrieve_and_gate": 1.142,
-      "write_and_replay": 0.0648
+      "bm25_index": 0.0044,
+      "calibrate": 0.0197,
+      "conditions": 2.4338,
+      "embed_images": 13.6313,
+      "embed_queries": 0.2553,
+      "evaluate": 0.0698,
+      "failure_injection": 0.2206,
+      "load_data": 0.0734,
+      "load_model": 1.8366,
+      "retrieve_and_gate": 0.9602,
+      "write_and_replay": 0.0426
     },
-    "total": 26.9075
+    "total": 19.5966
   }
 }

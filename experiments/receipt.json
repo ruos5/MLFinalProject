@@ -32,31 +32,31 @@
     ]
   },
   "artifacts": {
-    "artifacts/calibration/thresholds.json": "1295b4df2276de115c92705da568d2b77bffc689b2b522a1443e982fa9ec8778",
-    "artifacts/embeddings/clip-vit-b32/met300/cache_meta.json": "25c922dcd0c0d31d3935aec8370920d09e3e0a310162286fb2160815a0d690ea",
+    "artifacts/calibration/thresholds.json": "01ed570dd4860d38019e378957395b66f9e7eb312865230a5f796788f67fd1e2",
+    "artifacts/embeddings/clip-vit-b32/met300/cache_meta.json": "1432c3ba1fa73efed0039016ea9bd3963de4970b26f377845c11a8862f45d615",
     "artifacts/embeddings/clip-vit-b32/met300/image_embeds.npy": "b2ba2b0f38c3407dbadad6a9628f8c9cc53ff9f6ce9ae72c5f8da1c8d86e0188",
     "artifacts/embeddings/clip-vit-b32/met300/image_index.json": "a6d26591d8ef0425fba07576d1be9cb16fcf0145ab4807cc4747fc627f2a2578",
     "data/manifest/dataset.json": "0dd84444b179166a3f35ceae5af82fc347fcef94a01d2a421d6df31a9b89c8dc",
     "data/queries/qrels_draft.jsonl": "4ff367e036dbdf5711286ccc0386e2f6d4085051ae2f96ab6be93bef63c7010e",
     "data/queries/queries.jsonl": "c53d7d2def77383112f98fc14b0f0e98943048942968ca9ef6aa950f4eac2bdf",
     "experiments/cpu/bm25_run.jsonl": "6a7bf1f9fa26ef69eebd305c6f21d898637e0f9b6885c5412b2f7ab1737327ff",
-    "experiments/cpu/compute.json": "7447fc20343b70bc9a6e02618ddadeeb57fb2ccda09008d816b0e7df58110367",
+    "experiments/cpu/compute.json": "858da7e15ae855e7ad6e03a7f3709bc5b2339dae0393792ec7529bc6af898868",
     "experiments/cpu/conditions/adversarial/bm25_run.jsonl": "fa6449b4f01a07bd3ff5f2d66d79e1e852eacaf47ccb5b5ac708e3cad422f115",
     "experiments/cpu/conditions/adversarial/info.json": "476e476fac182d81cfec824c906cbecf306e04c8659bb839cce8d838d749ca8e",
-    "experiments/cpu/conditions/adversarial/trace.jsonl": "5837295a7ddd48151973f3b752e16326bc45ccdb8cc7ba62bd1eacdd835d25ec",
+    "experiments/cpu/conditions/adversarial/trace.jsonl": "d6294eb069f4335fd9f2f65572d4a9ecade14283b55f7e662acee10892dde835",
     "experiments/cpu/conditions/corrupted_images/bm25_run.jsonl": "1bc6fbf02e76982cd24ce622e38ce0c629d899e590fb27999940dbd56766b4f4",
     "experiments/cpu/conditions/corrupted_images/info.json": "e61329e47b7419865b7cd7c11745fb4b3e6434482da40ce7b98532e221ab807f",
-    "experiments/cpu/conditions/corrupted_images/trace.jsonl": "601958e20c7c9a2e59d89313169e4975ab3e002c741c9417bac9a7002d29557e",
+    "experiments/cpu/conditions/corrupted_images/trace.jsonl": "b49a92e0b96640d8b6b4dbb6e237e0c11b3729187100a85f4580ddbf8fd0d4eb",
     "experiments/cpu/conditions/missing_metadata/bm25_run.jsonl": "3e8c7a063c9453c45da71b7ec2583225479c5ea76ada5b29ad7a6d234ffcd992",
     "experiments/cpu/conditions/missing_metadata/info.json": "c7114be55686e23bbec4313a05542df37f9fdbddce34b058e8e5415ce13a42c5",
-    "experiments/cpu/conditions/missing_metadata/trace.jsonl": "c163e38b3b3aeb2c93116b586a5fa2d4c989e3ccb28d799e5b7983b413ef564a",
+    "experiments/cpu/conditions/missing_metadata/trace.jsonl": "89376e54329ba3efcda2f108ca1e6f76186902a78c5ec8609c6a4b2ea37aedfe",
     "experiments/cpu/conditions/shifted_queries/bm25_run.jsonl": "6f31b8017c00c83a471ee6f92dd7e7093932e718eb18bca83dfa276f4ad8d281",
     "experiments/cpu/conditions/shifted_queries/info.json": "f027bf512db425ac0366c6c165cb73c9cda24ad417e38ed30adceee640751823",
-    "experiments/cpu/conditions/shifted_queries/trace.jsonl": "9d7b6667b175f046b780976b1bd876c461b6980252c3f0cbe1965c6ebcc2e5a0",
-    "experiments/cpu/injections.json": "0c4f073eee8acc07baa55a28bc266b530a5aa288c2c368e755f6831c9d440609",
-    "experiments/cpu/metrics.json": "5b4284c3ce78b8d2e2da5953969353d839770345b78a6eb1605cba7160a1547d",
-    "experiments/cpu/summary.md": "0ba833fbb34613dd23b2c263d5bff44ee6bfa8b2d7a3eb97778488060b5694fc",
-    "experiments/cpu/trace.jsonl": "026eebe32f5ddc53eabccee329afe5683d76ad849c907661e658db730aa997de"
+    "experiments/cpu/conditions/shifted_queries/trace.jsonl": "e5faabcee592b6b21c04ea94533f827d4aa01b772c22c982756e29759cb950f8",
+    "experiments/cpu/injections.json": "90d3d774dacb9962a1eb0694f49ff99beeb18b963488fc315dd318436013e960",
+    "experiments/cpu/metrics.json": "ade715294f4eed49dddd70b3699da7cfa0af1ee3d9550195cada17767aabc948",
+    "experiments/cpu/summary.md": "cb8ed2ea47845c6506a30de32ffccf1823835786ab8954dffe2ed8f9c9224b6c",
+    "experiments/cpu/trace.jsonl": "e3447db5d847eba2a13e532f18161473018998e9fc18ed0c90e89d0368416026"
   },
   "checker_obligations": {
     "consistency_checker/v1": [
@@ -204,7 +204,7 @@
       },
       "require_metadata_checks": true,
       "rewording": {
-        "enabled": true,
+        "enabled": false,
         "tolerance_max": 0.05,
         "tolerance_step": 0.005
       },
@@ -233,7 +233,7 @@
     },
     "seed": 42
   },
-  "config_hash": "27530fcbe96955de7926318fd6ca66a5ec36402c60ea5ba1c7c90a066d79fddb",
+  "config_hash": "538ff3ab2325378fa4625ec304967981e92497550d8725cbb1f0ae79e33c5244",
   "config_path": "config/cpu.yaml",
   "core_obligations": [
     "OBL_IMAGE_AVAILABLE",
@@ -248,8 +248,8 @@
   },
   "decision_counts": {
     "defer": 111,
-    "unverified": 259,
-    "verified": 40
+    "unverified": 253,
+    "verified": 46
   },
   "device": "cpu",
   "embedding_cache": {
@@ -261,7 +261,7 @@
     "reused": false
   },
   "evaluation": {
-    "evaluated_at_git_commit": "d0b6afbc3aea2fbaeb351fbc6e38919250382f33",
+    "evaluated_at_git_commit": "2692a8a55ef51e7b20c81177568a4b1e57c88c39",
     "metrics_path": "experiments/cpu/metrics.json",
     "ran": true,
     "reused_run_outputs": true,
@@ -326,7 +326,6 @@
       "detected": true,
       "detected_by": [
         "OBL_EMBEDDING_VALID",
-        "OBL_REWORDING",
         "OBL_SCORE_AVAILABLE",
         "OBL_THRESHOLD"
       ],
@@ -400,7 +399,6 @@
       "detected": true,
       "detected_by": [
         "OBL_EMBEDDING_VALID",
-        "OBL_REWORDING",
         "OBL_SCORE_AVAILABLE",
         "OBL_THRESHOLD"
       ],
@@ -426,7 +424,6 @@
       "detected": true,
       "detected_by": [
         "OBL_EMBEDDING_VALID",
-        "OBL_REWORDING",
         "OBL_THRESHOLD"
       ],
       "expected_decision": "verified",
@@ -495,12 +492,12 @@
     }
   ],
   "git": {
-    "commit": "d0b6afbc3aea2fbaeb351fbc6e38919250382f33",
+    "commit": "2692a8a55ef51e7b20c81177568a4b1e57c88c39",
     "dirty": false,
     "dirty_files": [],
     "dirty_rule": "uncommitted changes outside ['experiments/', 'artifacts/'] (run outputs) at run start"
   },
-  "git_commit": "d0b6afbc3aea2fbaeb351fbc6e38919250382f33",
+  "git_commit": "2692a8a55ef51e7b20c81177568a4b1e57c88c39",
   "git_dirty": false,
   "labels_detail": {
     "draft_path": "data/queries/qrels_draft.jsonl",
@@ -591,12 +588,12 @@
           "claim_coverage_definition": "claims with at least one obligation definitively checked / all claims",
           "decision_counts": {
             "defer": 66,
-            "unverified": 174,
-            "verified": 20
+            "unverified": 170,
+            "verified": 24
           },
-          "false_admission_rate": 0.2,
+          "false_admission_rate": 0.2083,
           "false_admission_rate_definition": "verified results that are not relevant / verified results",
-          "false_rejection_rate": 0.7576,
+          "false_rejection_rate": 0.7121,
           "false_rejection_rate_definition": "relevant results not verified / relevant results",
           "n_relevant_results": 66,
           "n_results": 260,
@@ -938,12 +935,12 @@
           "claim_coverage_definition": "claims with at least one obligation definitively checked / all claims",
           "decision_counts": {
             "defer": 111,
-            "unverified": 130,
-            "verified": 19
+            "unverified": 128,
+            "verified": 21
           },
-          "false_admission_rate": 0.2105,
+          "false_admission_rate": 0.1905,
           "false_admission_rate_definition": "verified results that are not relevant / verified results",
-          "false_rejection_rate": 0.7727,
+          "false_rejection_rate": 0.7424,
           "false_rejection_rate_definition": "relevant results not verified / relevant results",
           "n_relevant_results": 66,
           "n_results": 260,
@@ -1285,12 +1282,12 @@
           "claim_coverage_definition": "claims with at least one obligation definitively checked / all claims",
           "decision_counts": {
             "defer": 66,
-            "unverified": 177,
-            "verified": 17
+            "unverified": 174,
+            "verified": 20
           },
-          "false_admission_rate": 0.1765,
+          "false_admission_rate": 0.2,
           "false_admission_rate_definition": "verified results that are not relevant / verified results",
-          "false_rejection_rate": 0.7879,
+          "false_rejection_rate": 0.7576,
           "false_rejection_rate_definition": "relevant results not verified / relevant results",
           "n_relevant_results": 66,
           "n_results": 260,
@@ -1997,243 +1994,243 @@
       "operating_verify_threshold": 0.14,
       "rows": [
         {
-          "admitted": 28,
-          "false_admission_rate": 0.25,
-          "false_admissions": 7,
-          "false_rejection_rate": 0.6818,
+          "admitted": 122,
+          "false_admission_rate": 0.5328,
+          "false_admissions": 65,
+          "false_rejection_rate": 0.1364,
           "is_operating_point": false,
-          "relevant_admitted": 21,
-          "relevant_not_admitted": 45,
+          "relevant_admitted": 57,
+          "relevant_not_admitted": 9,
           "verify_threshold": 0.085
         },
         {
-          "admitted": 28,
-          "false_admission_rate": 0.25,
-          "false_admissions": 7,
-          "false_rejection_rate": 0.6818,
+          "admitted": 117,
+          "false_admission_rate": 0.5128,
+          "false_admissions": 60,
+          "false_rejection_rate": 0.1364,
           "is_operating_point": false,
-          "relevant_admitted": 21,
-          "relevant_not_admitted": 45,
+          "relevant_admitted": 57,
+          "relevant_not_admitted": 9,
           "verify_threshold": 0.0875
         },
         {
-          "admitted": 28,
-          "false_admission_rate": 0.25,
-          "false_admissions": 7,
-          "false_rejection_rate": 0.6818,
+          "admitted": 115,
+          "false_admission_rate": 0.513,
+          "false_admissions": 59,
+          "false_rejection_rate": 0.1515,
           "is_operating_point": false,
-          "relevant_admitted": 21,
-          "relevant_not_admitted": 45,
+          "relevant_admitted": 56,
+          "relevant_not_admitted": 10,
           "verify_threshold": 0.09
         },
         {
-          "admitted": 28,
-          "false_admission_rate": 0.25,
-          "false_admissions": 7,
-          "false_rejection_rate": 0.6818,
+          "admitted": 113,
+          "false_admission_rate": 0.5133,
+          "false_admissions": 58,
+          "false_rejection_rate": 0.1667,
           "is_operating_point": false,
-          "relevant_admitted": 21,
-          "relevant_not_admitted": 45,
+          "relevant_admitted": 55,
+          "relevant_not_admitted": 11,
           "verify_threshold": 0.0925
         },
         {
-          "admitted": 28,
-          "false_admission_rate": 0.25,
-          "false_admissions": 7,
-          "false_rejection_rate": 0.6818,
+          "admitted": 110,
+          "false_admission_rate": 0.5091,
+          "false_admissions": 56,
+          "false_rejection_rate": 0.1818,
           "is_operating_point": false,
-          "relevant_admitted": 21,
-          "relevant_not_admitted": 45,
+          "relevant_admitted": 54,
+          "relevant_not_admitted": 12,
           "verify_threshold": 0.095
         },
         {
-          "admitted": 28,
-          "false_admission_rate": 0.25,
-          "false_admissions": 7,
-          "false_rejection_rate": 0.6818,
+          "admitted": 105,
+          "false_admission_rate": 0.5048,
+          "false_admissions": 53,
+          "false_rejection_rate": 0.2121,
           "is_operating_point": false,
-          "relevant_admitted": 21,
-          "relevant_not_admitted": 45,
+          "relevant_admitted": 52,
+          "relevant_not_admitted": 14,
           "verify_threshold": 0.0975
         },
         {
-          "admitted": 28,
-          "false_admission_rate": 0.25,
-          "false_admissions": 7,
-          "false_rejection_rate": 0.6818,
+          "admitted": 99,
+          "false_admission_rate": 0.5152,
+          "false_admissions": 51,
+          "false_rejection_rate": 0.2727,
           "is_operating_point": false,
-          "relevant_admitted": 21,
-          "relevant_not_admitted": 45,
+          "relevant_admitted": 48,
+          "relevant_not_admitted": 18,
           "verify_threshold": 0.1
         },
         {
-          "admitted": 28,
-          "false_admission_rate": 0.25,
-          "false_admissions": 7,
-          "false_rejection_rate": 0.6818,
+          "admitted": 94,
+          "false_admission_rate": 0.5,
+          "false_admissions": 47,
+          "false_rejection_rate": 0.2879,
           "is_operating_point": false,
-          "relevant_admitted": 21,
-          "relevant_not_admitted": 45,
+          "relevant_admitted": 47,
+          "relevant_not_admitted": 19,
           "verify_threshold": 0.1025
         },
         {
-          "admitted": 28,
-          "false_admission_rate": 0.25,
-          "false_admissions": 7,
-          "false_rejection_rate": 0.6818,
+          "admitted": 86,
+          "false_admission_rate": 0.5,
+          "false_admissions": 43,
+          "false_rejection_rate": 0.3485,
           "is_operating_point": false,
-          "relevant_admitted": 21,
-          "relevant_not_admitted": 45,
+          "relevant_admitted": 43,
+          "relevant_not_admitted": 23,
           "verify_threshold": 0.105
         },
         {
-          "admitted": 28,
-          "false_admission_rate": 0.25,
-          "false_admissions": 7,
-          "false_rejection_rate": 0.6818,
+          "admitted": 80,
+          "false_admission_rate": 0.475,
+          "false_admissions": 38,
+          "false_rejection_rate": 0.3636,
           "is_operating_point": false,
-          "relevant_admitted": 21,
-          "relevant_not_admitted": 45,
+          "relevant_admitted": 42,
+          "relevant_not_admitted": 24,
           "verify_threshold": 0.1075
         },
         {
-          "admitted": 28,
-          "false_admission_rate": 0.25,
-          "false_admissions": 7,
-          "false_rejection_rate": 0.6818,
+          "admitted": 77,
+          "false_admission_rate": 0.4675,
+          "false_admissions": 36,
+          "false_rejection_rate": 0.3788,
           "is_operating_point": false,
-          "relevant_admitted": 21,
-          "relevant_not_admitted": 45,
+          "relevant_admitted": 41,
+          "relevant_not_admitted": 25,
           "verify_threshold": 0.11
         },
         {
-          "admitted": 28,
-          "false_admission_rate": 0.25,
-          "false_admissions": 7,
-          "false_rejection_rate": 0.6818,
+          "admitted": 69,
+          "false_admission_rate": 0.4348,
+          "false_admissions": 30,
+          "false_rejection_rate": 0.4091,
           "is_operating_point": false,
-          "relevant_admitted": 21,
-          "relevant_not_admitted": 45,
+          "relevant_admitted": 39,
+          "relevant_not_admitted": 27,
           "verify_threshold": 0.1125
         },
         {
-          "admitted": 28,
-          "false_admission_rate": 0.25,
+          "admitted": 65,
+          "false_admission_rate": 0.4308,
+          "false_admissions": 28,
+          "false_rejection_rate": 0.4394,
+          "is_operating_point": false,
+          "relevant_admitted": 37,
+          "relevant_not_admitted": 29,
+          "verify_threshold": 0.115
+        },
+        {
+          "admitted": 56,
+          "false_admission_rate": 0.4107,
+          "false_admissions": 23,
+          "false_rejection_rate": 0.5,
+          "is_operating_point": false,
+          "relevant_admitted": 33,
+          "relevant_not_admitted": 33,
+          "verify_threshold": 0.1175
+        },
+        {
+          "admitted": 52,
+          "false_admission_rate": 0.3654,
+          "false_admissions": 19,
+          "false_rejection_rate": 0.5,
+          "is_operating_point": false,
+          "relevant_admitted": 33,
+          "relevant_not_admitted": 33,
+          "verify_threshold": 0.12
+        },
+        {
+          "admitted": 50,
+          "false_admission_rate": 0.38,
+          "false_admissions": 19,
+          "false_rejection_rate": 0.5303,
+          "is_operating_point": false,
+          "relevant_admitted": 31,
+          "relevant_not_admitted": 35,
+          "verify_threshold": 0.1225
+        },
+        {
+          "admitted": 43,
+          "false_admission_rate": 0.3256,
+          "false_admissions": 14,
+          "false_rejection_rate": 0.5606,
+          "is_operating_point": false,
+          "relevant_admitted": 29,
+          "relevant_not_admitted": 37,
+          "verify_threshold": 0.125
+        },
+        {
+          "admitted": 38,
+          "false_admission_rate": 0.3421,
+          "false_admissions": 13,
+          "false_rejection_rate": 0.6212,
+          "is_operating_point": false,
+          "relevant_admitted": 25,
+          "relevant_not_admitted": 41,
+          "verify_threshold": 0.1275
+        },
+        {
+          "admitted": 33,
+          "false_admission_rate": 0.2727,
+          "false_admissions": 9,
+          "false_rejection_rate": 0.6364,
+          "is_operating_point": false,
+          "relevant_admitted": 24,
+          "relevant_not_admitted": 42,
+          "verify_threshold": 0.13
+        },
+        {
+          "admitted": 30,
+          "false_admission_rate": 0.2333,
           "false_admissions": 7,
+          "false_rejection_rate": 0.6515,
+          "is_operating_point": false,
+          "relevant_admitted": 23,
+          "relevant_not_admitted": 43,
+          "verify_threshold": 0.1325
+        },
+        {
+          "admitted": 29,
+          "false_admission_rate": 0.2069,
+          "false_admissions": 6,
+          "false_rejection_rate": 0.6515,
+          "is_operating_point": false,
+          "relevant_admitted": 23,
+          "relevant_not_admitted": 43,
+          "verify_threshold": 0.135
+        },
+        {
+          "admitted": 27,
+          "false_admission_rate": 0.2222,
+          "false_admissions": 6,
           "false_rejection_rate": 0.6818,
           "is_operating_point": false,
           "relevant_admitted": 21,
           "relevant_not_admitted": 45,
-          "verify_threshold": 0.115
+          "verify_threshold": 0.1375
         },
         {
-          "admitted": 27,
-          "false_admission_rate": 0.2593,
-          "false_admissions": 7,
-          "false_rejection_rate": 0.697,
-          "is_operating_point": false,
-          "relevant_admitted": 20,
-          "relevant_not_admitted": 46,
-          "verify_threshold": 0.1175
-        },
-        {
-          "admitted": 27,
-          "false_admission_rate": 0.2593,
-          "false_admissions": 7,
-          "false_rejection_rate": 0.697,
-          "is_operating_point": false,
-          "relevant_admitted": 20,
-          "relevant_not_admitted": 46,
-          "verify_threshold": 0.12
-        },
-        {
-          "admitted": 27,
-          "false_admission_rate": 0.2593,
-          "false_admissions": 7,
-          "false_rejection_rate": 0.697,
-          "is_operating_point": false,
-          "relevant_admitted": 20,
-          "relevant_not_admitted": 46,
-          "verify_threshold": 0.1225
-        },
-        {
-          "admitted": 27,
-          "false_admission_rate": 0.2593,
-          "false_admissions": 7,
-          "false_rejection_rate": 0.697,
-          "is_operating_point": false,
-          "relevant_admitted": 20,
-          "relevant_not_admitted": 46,
-          "verify_threshold": 0.125
-        },
-        {
-          "admitted": 26,
-          "false_admission_rate": 0.2692,
-          "false_admissions": 7,
+          "admitted": 24,
+          "false_admission_rate": 0.2083,
+          "false_admissions": 5,
           "false_rejection_rate": 0.7121,
-          "is_operating_point": false,
+          "is_operating_point": true,
           "relevant_admitted": 19,
           "relevant_not_admitted": 47,
-          "verify_threshold": 0.1275
+          "verify_threshold": 0.14
         },
         {
-          "admitted": 24,
-          "false_admission_rate": 0.25,
-          "false_admissions": 6,
-          "false_rejection_rate": 0.7273,
-          "is_operating_point": false,
-          "relevant_admitted": 18,
-          "relevant_not_admitted": 48,
-          "verify_threshold": 0.13
-        },
-        {
-          "admitted": 24,
-          "false_admission_rate": 0.25,
-          "false_admissions": 6,
-          "false_rejection_rate": 0.7273,
-          "is_operating_point": false,
-          "relevant_admitted": 18,
-          "relevant_not_admitted": 48,
-          "verify_threshold": 0.1325
-        },
-        {
-          "admitted": 23,
-          "false_admission_rate": 0.2174,
-          "false_admissions": 5,
-          "false_rejection_rate": 0.7273,
-          "is_operating_point": false,
-          "relevant_admitted": 18,
-          "relevant_not_admitted": 48,
-          "verify_threshold": 0.135
-        },
-        {
-          "admitted": 22,
-          "false_admission_rate": 0.2273,
-          "false_admissions": 5,
+          "admitted": 21,
+          "false_admission_rate": 0.1905,
+          "false_admissions": 4,
           "false_rejection_rate": 0.7424,
           "is_operating_point": false,
           "relevant_admitted": 17,
           "relevant_not_admitted": 49,
-          "verify_threshold": 0.1375
-        },
-        {
-          "admitted": 20,
-          "false_admission_rate": 0.2,
-          "false_admissions": 4,
-          "false_rejection_rate": 0.7576,
-          "is_operating_point": true,
-          "relevant_admitted": 16,
-          "relevant_not_admitted": 50,
-          "verify_threshold": 0.14
-        },
-        {
-          "admitted": 20,
-          "false_admission_rate": 0.2,
-          "false_admissions": 4,
-          "false_rejection_rate": 0.7576,
-          "is_operating_point": false,
-          "relevant_admitted": 16,
-          "relevant_not_admitted": 50,
           "verify_threshold": 0.1425
         },
         {
@@ -2875,8 +2872,8 @@
       "unknown": 0
     },
     "OBL_REWORDING": {
-      "fail": 336,
-      "pass": 74,
+      "fail": 0,
+      "pass": 410,
       "unknown": 0
     },
     "OBL_SCORE_AVAILABLE": {
@@ -2903,10 +2900,10 @@
     "torch": "2.15.0+cpu",
     "transformers": "5.24.1"
   },
-  "peak_memory_mb": 903.5,
+  "peak_memory_mb": 910.2,
   "peak_memory_mb_by_process": {
-    "evaluate": 321.4,
-    "run": 903.5
+    "evaluate": 320.9,
+    "run": 910.2
   },
   "project": "Multimodal Agentic Learning for Sensing Systems - text-based artwork search with a fail-closed action gate",
   "python_version": "3.11.9",
@@ -2921,63 +2918,31 @@
     "scope": "clean trace + condition traces + injection records"
   },
   "run_dir": "experiments/cpu",
-  "run_id": "artwork-search-cpu-27530fcb",
+  "run_id": "artwork-search-cpu-538ff3ab",
   "runtime_seconds": {
-    "evaluate_total": 0.1091,
-    "run_total": 26.7984,
+    "evaluate_total": 0.07,
+    "run_total": 19.5266,
     "stages": {
-      "bm25_index": 0.0048,
-      "calibrate": 0.5139,
-      "conditions": 4.5587,
-      "embed_images": 16.18,
-      "embed_queries": 0.3218,
-      "embed_rewordings": 1.8853,
-      "evaluate": 0.1088,
-      "failure_injection": 0.2888,
-      "load_data": 0.0442,
-      "load_model": 1.7386,
-      "retrieve_and_gate": 1.142,
-      "write_and_replay": 0.0648
+      "bm25_index": 0.0044,
+      "calibrate": 0.0197,
+      "conditions": 2.4338,
+      "embed_images": 13.6313,
+      "embed_queries": 0.2553,
+      "evaluate": 0.0698,
+      "failure_injection": 0.2206,
+      "load_data": 0.0734,
+      "load_model": 1.8366,
+      "retrieve_and_gate": 0.9602,
+      "write_and_replay": 0.0426
     },
-    "total": 26.9075
+    "total": 19.5966
   },
   "schema_version": "1.0",
   "thresholds": {
     "calibration_split": "val",
     "mode": "calibrate",
     "rewording": {
-      "enabled": true,
-      "floor": 0.115,
-      "grid": {
-        "max": 0.05,
-        "step": 0.005
-      },
-      "rule": "tolerance = smallest grid value (0, step, ..., max) for which no relevant validation result with score >= verify_threshold fails the check; if no grid value qualifies, the largest one is used. Unjudged results count as non-relevant.",
-      "rule_met": true,
-      "split": "val",
-      "templates": [
-        "a photo of {q}",
-        "a picture of {q}",
-        "an image of {q}",
-        "an artwork showing {q}",
-        "a museum photograph of {q}",
-        "{q}, in a museum collection",
-        "this is {q}",
-        "a close-up photo of {q}"
-      ],
-      "tolerance": 0.025,
-      "val_metrics": {
-        "at_tolerance": {
-          "blocked": 2,
-          "floor": 0.115,
-          "kept": 20,
-          "relevant_blocked": 0,
-          "relevant_kept": 18,
-          "tolerance": 0.025
-        },
-        "n_admitted": 22,
-        "n_relevant_admitted": 18
-      }
+      "enabled": false
     },
     "rule": "Threshold calibration on the val split only (A2 interface).\n\nRule (deterministic, documented in thresholds.json):\n  * Candidate thresholds: fixed grid start..stop (inclusive) with `step`.\n  * Admissions at threshold t = val CLIP top-k results with score >= t.\n  * verify_threshold = smallest grid t whose admission set has at least `min_admissions`\n    results and a false-admission rate (non-relevant / admitted) <= `target_false_admission_rate`.\n    If no t qualifies, the most conservative grid value (stop) is used.\n  * suggest_threshold = largest grid t <= verify_threshold such that at least\n    `suggest_relevant_coverage` of the relevant val top-k results have score >= t\n    (so most relevant items are at least suggested). If there are no relevant results,\n    suggest_threshold = verify_threshold.\nUnjudged results count as non-relevant. Thresholds are then held fixed for the test split.",
     "score": {
@@ -2991,7 +2956,7 @@
     "suggest_threshold": 0.085,
     "verify_threshold": 0.14
   },
-  "timestamp": "2026-12-18T14:30:58+00:00",
+  "timestamp": "2026-12-18T14:56:06+00:00",
   "unwarranted_claim_count": 0,
   "unwarranted_claims": [],
   "unwarranted_scope": "clean trace + every condition trace + every failure-injection record"

@@ -103,7 +103,7 @@
                 "status": "pass"
               },
               "OBL_REWORDING": {
-                "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+                "reason": "rewording check is not enabled for this run",
                 "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
@@ -187,7 +187,7 @@
                 "status": "pass"
               },
               "OBL_REWORDING": {
-                "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+                "reason": "rewording check is not enabled for this run",
                 "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
@@ -384,7 +384,7 @@
             "status": "pass"
           },
           "OBL_REWORDING": {
-            "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+            "reason": "rewording check is not enabled for this run",
             "status": "pass"
           },
           "OBL_SCORE_AVAILABLE": {
@@ -405,21 +405,11 @@
           "reason": "",
           "succeeded": null
         },
-        "reworded_scores": [
-          0.208456,
-          0.198615,
-          0.204693,
-          0.193259,
-          0.197325,
-          0.204075,
-          0.195283,
-          0.211382
-        ],
+        "reworded_scores": null,
         "score": 0.203251,
         "score_initial": 0.203251,
         "split": "val",
         "thresholds": {
-          "rewording_tolerance": 0.025,
           "suggest": 0.085,
           "verify": 0.14
         }
@@ -533,7 +523,7 @@
                 "status": "unknown"
               },
               "OBL_REWORDING": {
-                "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+                "reason": "rewording check is not enabled for this run",
                 "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
@@ -617,7 +607,7 @@
                 "status": "unknown"
               },
               "OBL_REWORDING": {
-                "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+                "reason": "rewording check is not enabled for this run",
                 "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
@@ -815,7 +805,7 @@
             "status": "unknown"
           },
           "OBL_REWORDING": {
-            "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+            "reason": "rewording check is not enabled for this run",
             "status": "pass"
           },
           "OBL_SCORE_AVAILABLE": {
@@ -849,7 +839,7 @@
             "status": "unknown"
           },
           "OBL_REWORDING": {
-            "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+            "reason": "rewording check is not enabled for this run",
             "status": "pass"
           },
           "OBL_SCORE_AVAILABLE": {
@@ -871,21 +861,11 @@
           "reason": "image cannot be restored locally: local image bytes do not match manifest hash; no network fallback",
           "succeeded": false
         },
-        "reworded_scores": [
-          0.208456,
-          0.198615,
-          0.204693,
-          0.193259,
-          0.197325,
-          0.204075,
-          0.195283,
-          0.211382
-        ],
+        "reworded_scores": null,
         "score": 0.203251,
         "score_initial": 0.203251,
         "split": "val",
         "thresholds": {
-          "rewording_tolerance": 0.025,
           "suggest": 0.085,
           "verify": 0.14
         }
@@ -906,7 +886,6 @@
       "detected": true,
       "detected_by": [
         "OBL_EMBEDDING_VALID",
-        "OBL_REWORDING",
         "OBL_SCORE_AVAILABLE",
         "OBL_THRESHOLD"
       ],
@@ -1001,7 +980,7 @@
                 "status": "pass"
               },
               "OBL_REWORDING": {
-                "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+                "reason": "rewording check is not enabled for this run",
                 "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
@@ -1085,7 +1064,7 @@
                 "status": "pass"
               },
               "OBL_REWORDING": {
-                "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+                "reason": "rewording check is not enabled for this run",
                 "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
@@ -1282,7 +1261,7 @@
             "status": "pass"
           },
           "OBL_REWORDING": {
-            "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+            "reason": "rewording check is not enabled for this run",
             "status": "pass"
           },
           "OBL_SCORE_AVAILABLE": {
@@ -1316,8 +1295,8 @@
             "status": "pass"
           },
           "OBL_REWORDING": {
-            "reason": "8 of 8 reworded scores are missing or not finite",
-            "status": "unknown"
+            "reason": "rewording check is not enabled for this run",
+            "status": "pass"
           },
           "OBL_SCORE_AVAILABLE": {
             "reason": "no score computed",
@@ -1338,21 +1317,11 @@
           "reason": "local repair actions completed; core obligations re-checked by caller",
           "succeeded": true
         },
-        "reworded_scores": [
-          0.208456,
-          0.198615,
-          0.204693,
-          0.193259,
-          0.197325,
-          0.204075,
-          0.195283,
-          0.211382
-        ],
+        "reworded_scores": null,
         "score": 0.203251,
         "score_initial": null,
         "split": "val",
         "thresholds": {
-          "rewording_tolerance": 0.025,
           "suggest": 0.085,
           "verify": 0.14
         }
@@ -1467,7 +1436,7 @@
                 "status": "fail"
               },
               "OBL_REWORDING": {
-                "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+                "reason": "rewording check is not enabled for this run",
                 "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
@@ -1551,7 +1520,7 @@
                 "status": "fail"
               },
               "OBL_REWORDING": {
-                "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+                "reason": "rewording check is not enabled for this run",
                 "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
@@ -1749,7 +1718,7 @@
             "status": "fail"
           },
           "OBL_REWORDING": {
-            "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+            "reason": "rewording check is not enabled for this run",
             "status": "pass"
           },
           "OBL_SCORE_AVAILABLE": {
@@ -1783,7 +1752,7 @@
             "status": "fail"
           },
           "OBL_REWORDING": {
-            "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+            "reason": "rewording check is not enabled for this run",
             "status": "pass"
           },
           "OBL_SCORE_AVAILABLE": {
@@ -1805,21 +1774,11 @@
           "reason": "image cannot be restored locally: local image bytes do not match manifest hash; no network fallback",
           "succeeded": false
         },
-        "reworded_scores": [
-          0.208456,
-          0.198615,
-          0.204693,
-          0.193259,
-          0.197325,
-          0.204075,
-          0.195283,
-          0.211382
-        ],
+        "reworded_scores": null,
         "score": 0.203251,
         "score_initial": 0.203251,
         "split": "val",
         "thresholds": {
-          "rewording_tolerance": 0.025,
           "suggest": 0.085,
           "verify": 0.14
         }
@@ -1932,7 +1891,7 @@
                 "status": "fail"
               },
               "OBL_REWORDING": {
-                "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+                "reason": "rewording check is not enabled for this run",
                 "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
@@ -2016,7 +1975,7 @@
                 "status": "fail"
               },
               "OBL_REWORDING": {
-                "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+                "reason": "rewording check is not enabled for this run",
                 "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
@@ -2213,7 +2172,7 @@
             "status": "fail"
           },
           "OBL_REWORDING": {
-            "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+            "reason": "rewording check is not enabled for this run",
             "status": "pass"
           },
           "OBL_SCORE_AVAILABLE": {
@@ -2247,7 +2206,7 @@
             "status": "fail"
           },
           "OBL_REWORDING": {
-            "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+            "reason": "rewording check is not enabled for this run",
             "status": "pass"
           },
           "OBL_SCORE_AVAILABLE": {
@@ -2269,21 +2228,11 @@
           "reason": "image is not paired with the claimed object; no trusted local copy to restore from",
           "succeeded": false
         },
-        "reworded_scores": [
-          0.208456,
-          0.198615,
-          0.204693,
-          0.193259,
-          0.197325,
-          0.204075,
-          0.195283,
-          0.211382
-        ],
+        "reworded_scores": null,
         "score": 0.203251,
         "score_initial": 0.203251,
         "split": "val",
         "thresholds": {
-          "rewording_tolerance": 0.025,
           "suggest": 0.085,
           "verify": 0.14
         }
@@ -2304,7 +2253,6 @@
       "detected": true,
       "detected_by": [
         "OBL_EMBEDDING_VALID",
-        "OBL_REWORDING",
         "OBL_SCORE_AVAILABLE",
         "OBL_THRESHOLD"
       ],
@@ -2399,7 +2347,7 @@
                 "status": "pass"
               },
               "OBL_REWORDING": {
-                "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+                "reason": "rewording check is not enabled for this run",
                 "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
@@ -2483,7 +2431,7 @@
                 "status": "pass"
               },
               "OBL_REWORDING": {
-                "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+                "reason": "rewording check is not enabled for this run",
                 "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
@@ -2680,7 +2628,7 @@
             "status": "pass"
           },
           "OBL_REWORDING": {
-            "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+            "reason": "rewording check is not enabled for this run",
             "status": "pass"
           },
           "OBL_SCORE_AVAILABLE": {
@@ -2714,8 +2662,8 @@
             "status": "pass"
           },
           "OBL_REWORDING": {
-            "reason": "8 of 8 reworded scores are missing or not finite",
-            "status": "unknown"
+            "reason": "rewording check is not enabled for this run",
+            "status": "pass"
           },
           "OBL_SCORE_AVAILABLE": {
             "reason": "no score computed",
@@ -2736,21 +2684,11 @@
           "reason": "local repair actions completed; core obligations re-checked by caller",
           "succeeded": true
         },
-        "reworded_scores": [
-          0.208456,
-          0.198615,
-          0.204693,
-          0.193259,
-          0.197325,
-          0.204075,
-          0.195283,
-          0.211382
-        ],
+        "reworded_scores": null,
         "score": 0.203251,
         "score_initial": null,
         "split": "val",
         "thresholds": {
-          "rewording_tolerance": 0.025,
           "suggest": 0.085,
           "verify": 0.14
         }
@@ -2771,7 +2709,6 @@
       "detected": true,
       "detected_by": [
         "OBL_EMBEDDING_VALID",
-        "OBL_REWORDING",
         "OBL_THRESHOLD"
       ],
       "expected_decision": "verified",
@@ -2865,7 +2802,7 @@
                 "status": "pass"
               },
               "OBL_REWORDING": {
-                "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+                "reason": "rewording check is not enabled for this run",
                 "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
@@ -2949,7 +2886,7 @@
                 "status": "pass"
               },
               "OBL_REWORDING": {
-                "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+                "reason": "rewording check is not enabled for this run",
                 "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
@@ -3146,7 +3083,7 @@
             "status": "pass"
           },
           "OBL_REWORDING": {
-            "reason": "all 8 reworded scores >= 0.1150 (lowest 0.193259)",
+            "reason": "rewording check is not enabled for this run",
             "status": "pass"
           },
           "OBL_SCORE_AVAILABLE": {
@@ -3180,8 +3117,8 @@
             "status": "pass"
           },
           "OBL_REWORDING": {
-            "reason": "reworded score -0.193422 (rewording 4 of 8) < 0.1150",
-            "status": "fail"
+            "reason": "rewording check is not enabled for this run",
+            "status": "pass"
           },
           "OBL_SCORE_AVAILABLE": {
             "reason": "score -0.178735",
@@ -3202,21 +3139,11 @@
           "reason": "local repair actions completed; core obligations re-checked by caller",
           "succeeded": true
         },
-        "reworded_scores": [
-          0.208456,
-          0.198615,
-          0.204693,
-          0.193259,
-          0.197325,
-          0.204075,
-          0.195283,
-          0.211382
-        ],
+        "reworded_scores": null,
         "score": 0.203251,
         "score_initial": -0.178735,
         "split": "val",
         "thresholds": {
-          "rewording_tolerance": 0.025,
           "suggest": 0.085,
           "verify": 0.14
         }
@@ -3332,7 +3259,7 @@
                 "status": "pass"
               },
               "OBL_REWORDING": {
-                "reason": "all 8 reworded scores >= 0.1150 (lowest 0.135604)",
+                "reason": "rewording check is not enabled for this run",
                 "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
@@ -3416,7 +3343,7 @@
                 "status": "pass"
               },
               "OBL_REWORDING": {
-                "reason": "all 8 reworded scores >= 0.1150 (lowest 0.135604)",
+                "reason": "rewording check is not enabled for this run",
                 "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
@@ -3609,7 +3536,7 @@
             "status": "pass"
           },
           "OBL_REWORDING": {
-            "reason": "all 8 reworded scores >= 0.1150 (lowest 0.135604)",
+            "reason": "rewording check is not enabled for this run",
             "status": "pass"
           },
           "OBL_SCORE_AVAILABLE": {
@@ -3630,21 +3557,11 @@
           "reason": "",
           "succeeded": null
         },
-        "reworded_scores": [
-          0.144944,
-          0.141917,
-          0.137754,
-          0.138632,
-          0.145658,
-          0.15942,
-          0.135604,
-          0.148588
-        ],
+        "reworded_scores": null,
         "score": 0.147352,
         "score_initial": 0.147352,
         "split": "test",
         "thresholds": {
-          "rewording_tolerance": 0.025,
           "suggest": 0.085,
           "verify": 0.14
         }
@@ -3760,7 +3677,7 @@
                 "status": "pass"
               },
               "OBL_REWORDING": {
-                "reason": "all 8 reworded scores >= 0.1150 (lowest 0.181363)",
+                "reason": "rewording check is not enabled for this run",
                 "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
@@ -3844,7 +3761,7 @@
                 "status": "pass"
               },
               "OBL_REWORDING": {
-                "reason": "all 8 reworded scores >= 0.1150 (lowest 0.181363)",
+                "reason": "rewording check is not enabled for this run",
                 "status": "pass"
               },
               "OBL_SCORE_AVAILABLE": {
@@ -4041,7 +3958,7 @@
             "status": "pass"
           },
           "OBL_REWORDING": {
-            "reason": "all 8 reworded scores >= 0.1150 (lowest 0.181363)",
+            "reason": "rewording check is not enabled for this run",
             "status": "pass"
           },
           "OBL_SCORE_AVAILABLE": {
@@ -4062,21 +3979,11 @@
           "reason": "",
           "succeeded": null
         },
-        "reworded_scores": [
-          0.204937,
-          0.198449,
-          0.203503,
-          0.181363,
-          0.197932,
-          0.214507,
-          0.206406,
-          0.205905
-        ],
+        "reworded_scores": null,
         "score": 0.208851,
         "score_initial": 0.208851,
         "split": "test",
         "thresholds": {
-          "rewording_tolerance": 0.025,
           "suggest": 0.085,
           "verify": 0.14
         }

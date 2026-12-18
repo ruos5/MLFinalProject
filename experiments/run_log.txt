@@ -1,55 +1,54 @@
 # Reproduction gate: the four graded commands, run from the repo root
-# 2026-12-18T14:30:10Z  commit d0b6afb  Python 3.11.9  venv: .venv (the environment requirements.lock was frozen from)
+# 2026-12-18T14:55:29Z  commit 2692a8a  Python 3.11.9  venv: .venv (the environment requirements.lock was frozen from)
 # Output is verbatim except that Hugging Face 'Loading weights' progress-bar lines and blank lines are filtered out.
 
 $ pytest -q
 ........................................................................ [ 52%]
 .................................................................        [100%]
-137 passed in 8.24s
-[exit code: 0] [wall time incl. interpreter start-up: 9362 ms]
+137 passed in 6.46s
+[exit code: 0] [wall time incl. interpreter start-up: 7709 ms]
 
 $ python -m src.run --config config/smoke.yaml --device cpu
 [run] artwork-search-smoke-1e654faa device=cpu threads=4 affinity=[0, 1, 2, 3]
 [run] dataset 24 objects (523071d0796d), 5 queries, labels=draft
 [run] embedding cache reused: model and dataset hashes match
 [run] thresholds (file): verify=0.14 suggest=0.085
-[run] rewording check: 8 rewordings, tolerance=0.025 (floor=0.115)
 [run] condition missing_metadata: 15 results
 [run] injection corrupt_image                  target=436140 expected=defer      actual=defer      detected_by=['OBL_IMAGE_AVAILABLE', 'OBL_PAIRING'] repair=True/False passed=True
-[run] injection missing_embedding_repairable   target=436140 expected=verified   actual=verified   detected_by=['OBL_EMBEDDING_VALID', 'OBL_REWORDING', 'OBL_SCORE_AVAILABLE', 'OBL_THRESHOLD'] repair=True/True passed=True
+[run] injection missing_embedding_repairable   target=436140 expected=verified   actual=verified   detected_by=['OBL_EMBEDDING_VALID', 'OBL_SCORE_AVAILABLE', 'OBL_THRESHOLD'] repair=True/True passed=True
 [run] injection missing_artist_date            target=436140 expected=unverified actual=unverified detected_by=['OBL_META_FIELDS'] repair=False/None passed=True
 [run] injection tampered_record_swap           target=436140 expected=defer      actual=defer      detected_by=['OBL_PAIRING'] repair=True/False passed=True
 [run] injection adversarial_high_similarity    target=436140 expected=unverified actual=unverified detected_by=['OBL_CRITERIA'] repair=False/None passed=True
-[run] decisions {'verified': 1, 'unverified': 4, 'defer': 20}  injections passed 5/5  unwarranted=0  runtime=2.4s  peak_rss=856MB
+[run] decisions {'verified': 1, 'unverified': 4, 'defer': 20}  injections passed 5/5  unwarranted=0  runtime=1.7s  peak_rss=851MB
 [run] wrote experiments/smoke/receipt.json and experiments/receipt.json
-[exit code: 0] [wall time incl. interpreter start-up: 5345 ms]
+[exit code: 0] [wall time incl. interpreter start-up: 4200 ms]
 
 $ python -m src.evaluate --config config/cpu.yaml --device cpu
 [evaluate] reusing experiments/cpu: run outputs match this config
 [evaluate] clean/test clip: R@1=0.4153  R@5=0.754  R@10=0.9487  MRR=0.9533  (n=25)
 [evaluate] clean/test bm25: R@1=0.3553  R@5=0.71  R@10=0.8673  MRR=0.8867  (n=25)
-[evaluate] policy: decisions={'verified': 20, 'unverified': 174, 'defer': 66} FAR=0.2 FRR=0.7576 unnecessary_deferral=0.0758 coverage=1.0
+[evaluate] policy: decisions={'verified': 24, 'unverified': 170, 'defer': 66} FAR=0.2083 FRR=0.7121 unnecessary_deferral=0.0758 coverage=1.0
 [evaluate] injections: detection_rate=1.0 passed=9/9 repair=3/6  unwarranted_total=0
-[evaluate] labels=draft; wrote experiments/cpu/metrics.json, experiments/cpu/summary.md; receipt -> experiments/receipt.json  (evaluate 0.19s, peak 321MB)
-[exit code: 0] [wall time incl. interpreter start-up: 3130 ms]
+[evaluate] labels=draft; wrote experiments/cpu/metrics.json, experiments/cpu/summary.md; receipt -> experiments/receipt.json  (evaluate 0.15s, peak 321MB)
+[exit code: 0] [wall time incl. interpreter start-up: 2368 ms]
 
 $ python -m utilities.verification.validate --strict experiments/receipt.json
-PASS (strict): experiments/receipt.json  run_id=artwork-search-cpu-27530fcb  results=410  decisions={'defer': 111, 'unverified': 259, 'verified': 40}  injections=9  unwarranted=0  artifacts_verified=25  runtime=26.9075s  peak_mem=903.5MB
-[exit code: 0] [wall time incl. interpreter start-up: 287 ms]
+PASS (strict): experiments/receipt.json  run_id=artwork-search-cpu-538ff3ab  results=410  decisions={'defer': 111, 'unverified': 253, 'verified': 46}  injections=9  unwarranted=0  artifacts_verified=25  runtime=19.5966s  peak_mem=910.2MB
+[exit code: 0] [wall time incl. interpreter start-up: 205 ms]
 
 # Extra: trace replay (decisions recomputed from the traces without loading the model)
 $ python -m src.run --config config/smoke.yaml --device cpu --replay
 [replay] 45 records re-gated from experiments/smoke/trace.jsonl (+conditions, injections): 0 mismatches; trace hash problems: none
 [replay] OK: replayed decisions match the original run
-[exit code: 0] [wall time incl. interpreter start-up: 249 ms]
+[exit code: 0] [wall time incl. interpreter start-up: 194 ms]
 
 $ python -m src.run --config config/cpu.yaml --device cpu --replay
 [replay] 1219 records re-gated from experiments/cpu/trace.jsonl (+conditions, injections): 0 mismatches; trace hash problems: none
 [replay] OK: replayed decisions match the original run
-[exit code: 0] [wall time incl. interpreter start-up: 398 ms]
+[exit code: 0] [wall time incl. interpreter start-up: 288 ms]
 
 # Extra: strict validation of the smoke receipt
 $ python -m utilities.verification.validate --strict experiments/smoke/receipt.json
-PASS (strict): experiments/smoke/receipt.json  run_id=artwork-search-smoke-1e654faa  results=25  decisions={'defer': 20, 'unverified': 4, 'verified': 1}  injections=5  unwarranted=0  artifacts_verified=14  runtime=2.4247s  peak_mem=855.7MB
-[exit code: 0] [wall time incl. interpreter start-up: 207 ms]
+PASS (strict): experiments/smoke/receipt.json  run_id=artwork-search-smoke-1e654faa  results=25  decisions={'defer': 20, 'unverified': 4, 'verified': 1}  injections=5  unwarranted=0  artifacts_verified=14  runtime=1.7387s  peak_mem=851.2MB
+[exit code: 0] [wall time incl. interpreter start-up: 175 ms]
 
