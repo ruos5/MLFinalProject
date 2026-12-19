@@ -142,10 +142,10 @@ thread. Sources: `experiments/*/compute.json` and the two logs.
 
 | Run | Wall-clock | Peak RSS |
 |---|---|---|
-| Full `config/cpu.yaml` baseline, cold (300 images embedded, 41 queries, 4 conditions, 9 injections, evaluation) | 19.5 s, of which 13.6 s is image embedding | 910 MB |
-| `src.evaluate` on existing run outputs | 0.15 s (2.4 s with interpreter start-up) | 321 MB |
-| Smoke run | 1.7 s (4.2 s with interpreter start-up) | 851 MB |
-| `pytest -q` (137 tests) | 6.5 s | not measured |
+| Full `config/cpu.yaml` baseline, cold (300 images embedded, 41 queries, 4 conditions, 9 injections, evaluation) | 20.5 s, of which 14.4 s is image embedding | 924 MB |
+| `src.evaluate` on existing run outputs | 0.13 s (2.4 s with interpreter start-up) | 320 MB |
+| Smoke run | 1.8 s (4.2 s with interpreter start-up) | 849 MB |
+| `pytest -q` (137 tests) | 7.5 s | not measured |
 
 The limits are 4 hours on 4 CPU cores with 16 GB RAM for the baseline and 2 CPU hours for the
 evaluator.

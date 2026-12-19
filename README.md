@@ -105,10 +105,10 @@ pinned to 4 CPUs. The source files are `experiments/*/compute.json` and
 
 | Run | Wall-clock | Peak RSS |
 |---|---|---|
-| Full `config/cpu.yaml` baseline, cold: 300 images embedded, 41 queries, 4 conditions, 9 injections, evaluation | **19.5 s** (13.6 s of it image embedding) | **910 MB** |
-| `src.evaluate` on existing run outputs | 0.15 s (2.4 s including interpreter start-up) | 321 MB |
-| Smoke run (`config/smoke.yaml`) | **1.7 s** (4.2 s including interpreter start-up) | **851 MB** |
-| `pytest -q` (137 tests) | 6.5 s | – |
+| Full `config/cpu.yaml` baseline, cold: 300 images embedded, 41 queries, 4 conditions, 9 injections, evaluation | **20.5 s** (14.4 s of it image embedding) | **924 MB** |
+| `src.evaluate` on existing run outputs | 0.13 s (2.4 s including interpreter start-up) | 320 MB |
+| Smoke run (`config/smoke.yaml`) | **1.8 s** (4.2 s including interpreter start-up) | **849 MB** |
+| `pytest -q` (137 tests) | 7.5 s | – |
 
 The limits are 4 h and 16 GB for the baseline and 2 CPU-hours for the evaluator.
 `bash scripts/regenerate_evidence.sh` reproduces these runs and rewrites the two logs. See
