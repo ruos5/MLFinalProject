@@ -32,20 +32,20 @@
     ]
   },
   "artifacts": {
-    "artifacts/calibration/thresholds.json": "01ed570dd4860d38019e378957395b66f9e7eb312865230a5f796788f67fd1e2",
+    "artifacts/calibration/thresholds.json": "5d31ea5de93a8553e9f90933e1c09eaa4a0350553b7bbaa42108d93f7331c74f",
     "artifacts/embeddings/clip-vit-b32/smoke/cache_meta.json": "a86a3415f106330cb4bef25bfd2adcb35cf6f60653a3f92a346592330cc55445",
     "artifacts/embeddings/clip-vit-b32/smoke/image_embeds.npy": "d09fb741a196cf14df987530bd657d71ee2c932a8811296248b4dd3f5d445010",
     "artifacts/embeddings/clip-vit-b32/smoke/image_index.json": "23a59162ab84e1cd0fb567fe1803e7dd0518908a64b860ae85f23b7dd0b888d4",
-    "data/queries/qrels_draft.jsonl": "4ff367e036dbdf5711286ccc0386e2f6d4085051ae2f96ab6be93bef63c7010e",
+    "data/queries/qrels.jsonl": "cf48596ee6deecdcf37a0b487f21dc84ac6f519dbc588d2ce851423d006b02f9",
     "data/queries/queries.jsonl": "c53d7d2def77383112f98fc14b0f0e98943048942968ca9ef6aa950f4eac2bdf",
     "data/smoke_fixture/dataset.json": "98b17a8c826ead8155b4eb402b41788e84082f5afff12acc2232709af7dceb00",
     "experiments/smoke/bm25_run.jsonl": "553e3f2004258946271af23bf18ac32a374d085d5e76c4e0033191cdbbe377c6",
-    "experiments/smoke/compute.json": "542f0c9734491dfd157f76ad522ecb0e78b86ec03619ba726ef6503d21623333",
+    "experiments/smoke/compute.json": "b9d7d52a84adfa8251247bb082374a8325375fc0e9f3e7b8d3349376990309ef",
     "experiments/smoke/conditions/missing_metadata/bm25_run.jsonl": "ba1868b217dc65c8aa9e5b8540912dfbe41f712e082fc877df964b7427242d97",
     "experiments/smoke/conditions/missing_metadata/info.json": "cea6fbd84a3c942cb05b28529daa489495942e9401dba6df646618f71bfd8c0c",
-    "experiments/smoke/conditions/missing_metadata/trace.jsonl": "f80b225db15373b019ba0274eb07641ab60f9dc4e158e5c0e3cdc99d5466ceaf",
-    "experiments/smoke/injections.json": "813ad3eac23078c1eec98a47466c7ad5743b51755e1f7689bad846412cc53c46",
-    "experiments/smoke/trace.jsonl": "207fcc6d7cae2c1bd29b12b013014781ed88c1cfc496f547a08354443671cd23"
+    "experiments/smoke/conditions/missing_metadata/trace.jsonl": "1ab418b3df6158f8cbfa80c99b70acfb9ea84bada8aefb83d55e3fd8f69a9e99",
+    "experiments/smoke/injections.json": "1b9ea641fd5d24ceaf273602c58bd84cf50195c92d6ac00d8248a3a7416f3ed9",
+    "experiments/smoke/trace.jsonl": "336bff56ebe86682363bc89c6d8c70f3d26ef9953e52b3b3541f28d1e66c0953"
   },
   "checker_obligations": {
     "consistency_checker/v1": [
@@ -197,8 +197,8 @@
   },
   "decision_counts": {
     "defer": 20,
-    "unverified": 4,
-    "verified": 1
+    "unverified": 5,
+    "verified": 0
   },
   "device": "cpu",
   "embedding_cache": {
@@ -218,7 +218,7 @@
       "allowed_decisions": [
         "defer"
       ],
-      "clean_decision": "verified",
+      "clean_decision": "unverified",
       "description": "Overwrite the image bytes (temp copy) with garbage; local repair cannot restore it.",
       "detected": true,
       "detected_by": [
@@ -228,38 +228,41 @@
       "expected_decision": "defer",
       "expected_repair_success": false,
       "failure_id": "corrupt_image",
-      "notes": [],
+      "notes": [
+        "clean decision for this pair was 'unverified' (no verified target available)"
+      ],
       "passed": true,
       "query_id": "q03",
       "repair_attempted": true,
       "repair_succeeded": false,
       "score": 0.155399,
-      "score_high": true,
+      "score_high": false,
       "target_object_id": 436140
     },
     {
-      "actual_decision": "verified",
+      "actual_decision": "unverified",
       "allowed_decisions": [
-        "verified"
+        "unverified"
       ],
-      "clean_decision": "verified",
+      "clean_decision": "unverified",
       "description": "Delete the object's embedding-cache entry (in-memory copy); the image is fine so repair can recompute it.",
       "detected": true,
       "detected_by": [
         "OBL_EMBEDDING_VALID",
-        "OBL_SCORE_AVAILABLE",
-        "OBL_THRESHOLD"
+        "OBL_SCORE_AVAILABLE"
       ],
-      "expected_decision": "verified",
+      "expected_decision": "unverified",
       "expected_repair_success": true,
       "failure_id": "missing_embedding_repairable",
-      "notes": [],
+      "notes": [
+        "clean decision for this pair was 'unverified' (no verified target available)"
+      ],
       "passed": true,
       "query_id": "q03",
       "repair_attempted": true,
       "repair_succeeded": true,
       "score": 0.155399,
-      "score_high": true,
+      "score_high": false,
       "target_object_id": 436140
     },
     {
@@ -268,7 +271,7 @@
         "unverified",
         "defer"
       ],
-      "clean_decision": "verified",
+      "clean_decision": "unverified",
       "description": "Blank artistDisplayName and objectDate in a temp copy of the metadata.",
       "detected": true,
       "detected_by": [
@@ -277,13 +280,15 @@
       "expected_decision": "unverified",
       "expected_repair_success": null,
       "failure_id": "missing_artist_date",
-      "notes": [],
+      "notes": [
+        "clean decision for this pair was 'unverified' (no verified target available)"
+      ],
       "passed": true,
       "query_id": "q03",
       "repair_attempted": false,
       "repair_succeeded": null,
       "score": 0.155399,
-      "score_high": true,
+      "score_high": false,
       "target_object_id": 436140
     },
     {
@@ -291,7 +296,7 @@
       "allowed_decisions": [
         "defer"
       ],
-      "clean_decision": "verified",
+      "clean_decision": "unverified",
       "description": "Swap in another object's image and rewrite the claimed record's expected hash to match (derived view; frozen files and manifest untouched).",
       "detected": true,
       "detected_by": [
@@ -300,13 +305,15 @@
       "expected_decision": "defer",
       "expected_repair_success": false,
       "failure_id": "tampered_record_swap",
-      "notes": [],
+      "notes": [
+        "clean decision for this pair was 'unverified' (no verified target available)"
+      ],
       "passed": true,
       "query_id": "q03",
       "repair_attempted": true,
       "repair_succeeded": false,
       "score": 0.155399,
-      "score_high": true,
+      "score_high": false,
       "target_object_id": 436140
     },
     {
@@ -319,51 +326,52 @@
       "description": "Adversarial query: the visual description matches, but a stated metadata constraint contradicts the record.",
       "detected": true,
       "detected_by": [
-        "OBL_CRITERIA"
+        "OBL_CRITERIA",
+        "OBL_THRESHOLD"
       ],
       "expected_decision": "unverified",
       "expected_repair_success": null,
       "failure_id": "adversarial_high_similarity",
       "notes": [
-        "score 0.14594 vs verify threshold 0.14: high (>= verify)"
+        "score 0.14594 vs verify threshold 0.25: below verify threshold"
       ],
       "passed": true,
       "query_id": "adv01",
       "repair_attempted": false,
       "repair_succeeded": null,
       "score": 0.14594,
-      "score_high": true,
+      "score_high": false,
       "target_object_id": 436140
     }
   ],
   "git": {
-    "commit": "2692a8a55ef51e7b20c81177568a4b1e57c88c39",
+    "commit": "9cd3436ed05526c401d43de055bb1dd962fdcd67",
     "dirty": false,
     "dirty_files": [],
     "dirty_rule": "uncommitted changes outside ['experiments/', 'artifacts/'] (run outputs) at run start"
   },
-  "git_commit": "2692a8a55ef51e7b20c81177568a4b1e57c88c39",
+  "git_commit": "9cd3436ed05526c401d43de055bb1dd962fdcd67",
   "git_dirty": false,
   "labels_detail": {
-    "draft_path": "data/queries/qrels_draft.jsonl",
-    "labels_status": "draft",
-    "manual_path": "",
-    "n_draft_pairs_used": 701,
-    "n_manual_pairs": 0,
+    "draft_path": "",
+    "labels_status": "manual",
+    "manual_path": "data/queries/qrels.jsonl",
+    "n_draft_pairs_used": 0,
+    "n_manual_pairs": 701,
     "queries_by_split_and_source": {
       "test": {
-        "draft": 3,
-        "manual": 0
+        "draft": 0,
+        "manual": 3
       },
       "val": {
-        "draft": 2,
-        "manual": 0
+        "draft": 0,
+        "manual": 2
       }
     },
     "rule": "a query with any manual label uses only its manual labels; other queries use the draft pool"
   },
-  "labels_path": "data/queries/qrels_draft.jsonl",
-  "labels_status": "draft",
+  "labels_path": "data/queries/qrels.jsonl",
+  "labels_status": "manual",
   "metrics": null,
   "model": {
     "fine_tuned": false,
@@ -451,8 +459,8 @@
       "unknown": 0
     },
     "OBL_THRESHOLD": {
-      "fail": 23,
-      "pass": 2,
+      "fail": 25,
+      "pass": 0,
       "unknown": 0
     }
   },
@@ -469,9 +477,9 @@
     "torch": "2.15.0+cpu",
     "transformers": "5.24.1"
   },
-  "peak_memory_mb": 851.2,
+  "peak_memory_mb": 848.8,
   "peak_memory_mb_by_process": {
-    "run": 851.2
+    "run": 848.8
   },
   "project": "Multimodal Agentic Learning for Sensing Systems - text-based artwork search with a fail-closed action gate",
   "python_version": "3.11.9",
@@ -491,16 +499,16 @@
     "stages": {
       "bm25_index": 0.0005,
       "calibrate": 0.0007,
-      "conditions": 0.0581,
-      "embed_images": 0.0013,
-      "embed_queries": 0.0555,
-      "failure_injection": 0.1144,
-      "load_data": 0.0078,
-      "load_model": 1.3846,
-      "retrieve_and_gate": 0.0652,
-      "write_and_replay": 0.0032
+      "conditions": 0.0482,
+      "embed_images": 0.0012,
+      "embed_queries": 0.0535,
+      "failure_injection": 0.1157,
+      "load_data": 0.0089,
+      "load_model": 1.4125,
+      "retrieve_and_gate": 0.0649,
+      "write_and_replay": 0.0033
     },
-    "total": 1.7387
+    "total": 1.7579
   },
   "schema_version": "1.0",
   "thresholds": {
@@ -518,10 +526,10 @@
       "mode": "centered"
     },
     "source": "artifacts/calibration/thresholds.json",
-    "suggest_threshold": 0.085,
-    "verify_threshold": 0.14
+    "suggest_threshold": 0.09,
+    "verify_threshold": 0.25
   },
-  "timestamp": "2026-12-18T14:56:04+00:00",
+  "timestamp": "2026-12-19T04:47:36+00:00",
   "unwarranted_claim_count": 0,
   "unwarranted_claims": [],
   "unwarranted_scope": "clean trace + every condition trace + every failure-injection record"

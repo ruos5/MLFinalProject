@@ -1,7 +1,7 @@
 # Evaluation summary: `artwork-search-cpu-538ff3ab`
 
-Split: **test**. Labels: **draft**. DRAFT labels (source=draft_auto, pooled from CLIP and BM25 top-10): metrics are provisional and biased toward the two systems. Unjudged results count as non-relevant.
-Thresholds (calibrated on val, fixed for test): verify = 0.14, suggest = 0.085.
+Split: **test**. Labels: **manual**. manual labels. Unjudged results count as non-relevant.
+Thresholds (calibrated on val, fixed for test): verify = 0.25, suggest = 0.09.
 Thresholded score (centered): cosine(image, text) - dot(center, text); center = mean image embedding of the calibration collection, so the score is the margin over that query's average image.
 Rewording check: off.
 
@@ -9,26 +9,26 @@ Rewording check: off.
 
 | Condition | System | Recall@1 | Recall@5 | Recall@10 | MRR | Queries |
 |---|---|---|---|---|---|---|
-| clean | CLIP | 0.415 | 0.754 | 0.949 | 0.953 | 25 |
-| clean | BM25 | 0.355 | 0.710 | 0.867 | 0.887 | 25 |
-| adversarial | CLIP | 0.000 | 1.000 | 1.000 | 0.500 | 1 |
-| adversarial | BM25 | 0.000 | 1.000 | 1.000 | 0.333 | 1 |
-| corrupted_images | CLIP | 0.415 | 0.754 | 0.949 | 0.953 | 25 |
-| corrupted_images | BM25 | 0.355 | 0.710 | 0.867 | 0.887 | 25 |
-| missing_metadata | CLIP | 0.415 | 0.754 | 0.949 | 0.953 | 25 |
-| missing_metadata | BM25 | 0.345 | 0.694 | 0.837 | 0.873 | 25 |
-| shifted_queries | CLIP | 0.356 | 0.655 | 0.809 | 0.818 | 25 |
-| shifted_queries | BM25 | 0.287 | 0.591 | 0.737 | 0.784 | 25 |
+| clean | CLIP | 0.422 | 0.826 | 0.919 | 0.780 | 22 |
+| clean | BM25 | 0.574 | 0.812 | 0.812 | 0.833 | 22 |
+| adversarial | CLIP | n/a | n/a | n/a | n/a | 0 |
+| adversarial | BM25 | n/a | n/a | n/a | n/a | 0 |
+| corrupted_images | CLIP | 0.422 | 0.826 | 0.919 | 0.780 | 22 |
+| corrupted_images | BM25 | 0.574 | 0.812 | 0.812 | 0.833 | 22 |
+| missing_metadata | CLIP | 0.422 | 0.826 | 0.919 | 0.780 | 22 |
+| missing_metadata | BM25 | 0.574 | 0.792 | 0.812 | 0.833 | 22 |
+| shifted_queries | CLIP | 0.339 | 0.705 | 0.814 | 0.619 | 22 |
+| shifted_queries | BM25 | 0.432 | 0.705 | 0.771 | 0.692 | 22 |
 
 ## Policy behaviour (action gate, CLIP top-k results)
 
 | Condition | Results | Verified | Unverified | Defer | False admission | False rejection | Unnecessary deferral | Checker coverage | Repairs (ok/attempted) | Unwarranted |
 |---|---|---|---|---|---|---|---|---|---|---|
-| clean | 260 | 24 | 170 | 66 | 0.208 | 0.712 | 0.076 | 1.000 | 0/0 | 0 |
-| adversarial | 20 | 0 | 17 | 3 | n/a | 1.000 | 0.000 | 1.000 | 0/0 | 0 |
-| corrupted_images | 260 | 21 | 128 | 111 | 0.191 | 0.742 | 0.288 | 0.972 | 0/58 | 0 |
-| missing_metadata | 260 | 20 | 174 | 66 | 0.200 | 0.758 | 0.076 | 0.996 | 0/0 | 0 |
-| shifted_queries | 260 | 10 | 110 | 140 | 0.100 | 0.833 | 0.389 | 1.000 | 0/0 | 0 |
+| clean | 260 | 0 | 179 | 81 | n/a | 1.000 | 0.000 | 1.000 | 0/0 | 0 |
+| adversarial | 20 | 0 | 16 | 4 | n/a | n/a | n/a | 1.000 | 0/0 | 0 |
+| corrupted_images | 260 | 0 | 139 | 121 | n/a | 1.000 | 0.220 | 0.972 | 0/58 | 0 |
+| missing_metadata | 260 | 0 | 179 | 81 | n/a | 1.000 | 0.000 | 0.996 | 0/0 | 0 |
+| shifted_queries | 260 | 0 | 107 | 153 | n/a | 1.000 | 0.278 | 1.000 | 0/0 | 0 |
 
 ## Failure injections
 
@@ -38,37 +38,36 @@ Detection rate 1.0, passed 9/9, repair success 3/6 (includes injections designed
 |---|---|---|---|---|---|---|---|---|
 | missing_artist_date | q04 | 196465 | unverified | unverified | OBL_META_FIELDS | False / None | 0.203251 | True |
 | corrupt_image | q04 | 196465 | defer | defer | OBL_IMAGE_AVAILABLE, OBL_PAIRING | True / False | 0.203251 | True |
-| missing_embedding_repairable | q04 | 196465 | verified | verified | OBL_EMBEDDING_VALID, OBL_SCORE_AVAILABLE, OBL_THRESHOLD | True / True | 0.203251 | True |
+| missing_embedding_repairable | q04 | 196465 | unverified | unverified | OBL_EMBEDDING_VALID, OBL_SCORE_AVAILABLE | True / True | 0.203251 | True |
 | mismatched_image_metadata | q04 | 196465 | defer | defer | OBL_IMAGE_AVAILABLE, OBL_PAIRING | True / False | 0.203251 | True |
 | tampered_record_swap | q04 | 196465 | defer | defer | OBL_PAIRING | True / False | 0.203251 | True |
-| invalid_embedding_nan | q04 | 196465 | verified | verified | OBL_EMBEDDING_VALID, OBL_SCORE_AVAILABLE, OBL_THRESHOLD | True / True | 0.203251 | True |
-| invalid_embedding_zero | q04 | 196465 | verified | verified | OBL_EMBEDDING_VALID, OBL_THRESHOLD | True / True | 0.203251 | True |
-| adversarial_high_similarity | adv01 | 436140 | unverified | unverified | OBL_CRITERIA | False / None | 0.147352 | True |
-| adversarial_high_similarity | adv02 | 196465 | unverified | unverified | OBL_CRITERIA | False / None | 0.208851 | True |
+| invalid_embedding_nan | q04 | 196465 | unverified | unverified | OBL_EMBEDDING_VALID, OBL_SCORE_AVAILABLE | True / True | 0.203251 | True |
+| invalid_embedding_zero | q04 | 196465 | unverified | unverified | OBL_EMBEDDING_VALID | True / True | 0.203251 | True |
+| adversarial_high_similarity | adv01 | 436140 | unverified | unverified | OBL_CRITERIA, OBL_THRESHOLD | False / None | 0.147352 | True |
+| adversarial_high_similarity | adv02 | 196465 | unverified | unverified | OBL_CRITERIA, OBL_THRESHOLD | False / None | 0.208851 | True |
 
 Unwarranted claims (verified while any obligation failed), all traces + injections: **0**.
 
 ## Threshold sensitivity (test split, clean)
 
-66 of 260 results are relevant. Each row re-gates the recorded results at one verify threshold, with every other check (including the rewording floor) as recorded. This table is for analysis only: the operating point (marked) was chosen on the validation split.
+41 of 260 results are relevant. Each row re-gates the recorded results at one verify threshold, with every other check (including the rewording floor) as recorded. This table is for analysis only: the operating point (marked) was chosen on the validation split.
 
 | Verify threshold | Admitted | Relevant admitted | False admissions | False admission rate | Relevant not admitted | False rejection rate |
 |---|---|---|---|---|---|---|
-| 0.0850 | 122 | 57 | 65 | 0.533 | 9 | 0.136 |
-| 0.0950 | 110 | 54 | 56 | 0.509 | 12 | 0.182 |
-| 0.1050 | 86 | 43 | 43 | 0.500 | 23 | 0.348 |
-| 0.1150 | 65 | 37 | 28 | 0.431 | 29 | 0.439 |
-| 0.1250 | 43 | 29 | 14 | 0.326 | 37 | 0.561 |
-| 0.1350 | 29 | 23 | 6 | 0.207 | 43 | 0.651 |
-| 0.1400 (operating point) | 24 | 19 | 5 | 0.208 | 47 | 0.712 |
-| 0.1450 | 15 | 12 | 3 | 0.200 | 54 | 0.818 |
-| 0.1550 | 8 | 7 | 1 | 0.125 | 59 | 0.894 |
-| 0.1650 | 4 | 4 | 0 | 0.000 | 62 | 0.939 |
-| 0.1750 | 1 | 1 | 0 | 0.000 | 65 | 0.985 |
-| 0.1850 | 0 | 0 | 0 | n/a | 66 | 1.000 |
-| 0.1950 | 0 | 0 | 0 | n/a | 66 | 1.000 |
-| 0.2050 | 0 | 0 | 0 | n/a | 66 | 1.000 |
-| 0.2150 | 0 | 0 | 0 | n/a | 66 | 1.000 |
-| 0.2250 | 0 | 0 | 0 | n/a | 66 | 1.000 |
-| 0.2350 | 0 | 0 | 0 | n/a | 66 | 1.000 |
-| 0.2450 | 0 | 0 | 0 | n/a | 66 | 1.000 |
+| 0.0900 | 115 | 40 | 75 | 0.652 | 1 | 0.024 |
+| 0.1000 | 99 | 38 | 61 | 0.616 | 3 | 0.073 |
+| 0.1100 | 77 | 35 | 42 | 0.545 | 6 | 0.146 |
+| 0.1200 | 52 | 23 | 29 | 0.558 | 18 | 0.439 |
+| 0.1300 | 33 | 16 | 17 | 0.515 | 25 | 0.610 |
+| 0.1400 | 24 | 12 | 12 | 0.500 | 29 | 0.707 |
+| 0.1500 | 11 | 7 | 4 | 0.364 | 34 | 0.829 |
+| 0.1600 | 6 | 6 | 0 | 0.000 | 35 | 0.854 |
+| 0.1700 | 3 | 3 | 0 | 0.000 | 38 | 0.927 |
+| 0.1800 | 0 | 0 | 0 | n/a | 41 | 1.000 |
+| 0.1900 | 0 | 0 | 0 | n/a | 41 | 1.000 |
+| 0.2000 | 0 | 0 | 0 | n/a | 41 | 1.000 |
+| 0.2100 | 0 | 0 | 0 | n/a | 41 | 1.000 |
+| 0.2200 | 0 | 0 | 0 | n/a | 41 | 1.000 |
+| 0.2300 | 0 | 0 | 0 | n/a | 41 | 1.000 |
+| 0.2400 | 0 | 0 | 0 | n/a | 41 | 1.000 |
+| 0.2500 (operating point) | 0 | 0 | 0 | n/a | 41 | 1.000 |

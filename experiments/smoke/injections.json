@@ -5,7 +5,7 @@
       "allowed_decisions": [
         "defer"
       ],
-      "clean_decision": "verified",
+      "clean_decision": "unverified",
       "description": "Overwrite the image bytes (temp copy) with garbage; local repair cannot restore it.",
       "detected": true,
       "detected_by": [
@@ -15,7 +15,9 @@
       "expected_decision": "defer",
       "expected_repair_success": false,
       "failure_id": "corrupt_image",
-      "notes": [],
+      "notes": [
+        "clean decision for this pair was 'unverified' (no verified target available)"
+      ],
       "passed": true,
       "query_id": "q03",
       "record": {
@@ -111,8 +113,8 @@
                 "status": "pass"
               },
               "OBL_THRESHOLD": {
-                "reason": "score 0.155399 >= verify threshold 0.1400",
-                "status": "pass"
+                "reason": "score 0.155399 < verify threshold 0.2500",
+                "status": "fail"
               }
             },
             "claim_id": "q03:436140:visual_match",
@@ -195,8 +197,8 @@
                 "status": "pass"
               },
               "OBL_THRESHOLD": {
-                "reason": "score 0.155399 >= verify threshold 0.1400",
-                "status": "pass"
+                "reason": "score 0.155399 < verify threshold 0.2500",
+                "status": "fail"
               }
             },
             "claim_id": "q03:436140:search_result",
@@ -387,8 +389,8 @@
             "status": "pass"
           },
           "OBL_THRESHOLD": {
-            "reason": "score 0.155399 >= verify threshold 0.1400",
-            "status": "pass"
+            "reason": "score 0.155399 < verify threshold 0.2500",
+            "status": "fail"
           }
         },
         "obligations_before_repair": {
@@ -421,8 +423,8 @@
             "status": "pass"
           },
           "OBL_THRESHOLD": {
-            "reason": "score 0.155399 >= verify threshold 0.1400",
-            "status": "pass"
+            "reason": "score 0.155399 < verify threshold 0.2500",
+            "status": "fail"
           }
         },
         "query_id": "q03",
@@ -440,33 +442,34 @@
         "score_initial": 0.155399,
         "split": "test",
         "thresholds": {
-          "suggest": 0.085,
-          "verify": 0.14
+          "suggest": 0.09,
+          "verify": 0.25
         }
       },
       "repair_attempted": true,
       "repair_succeeded": false,
       "score": 0.155399,
-      "score_high": true,
+      "score_high": false,
       "target_object_id": 436140
     },
     {
-      "actual_decision": "verified",
+      "actual_decision": "unverified",
       "allowed_decisions": [
-        "verified"
+        "unverified"
       ],
-      "clean_decision": "verified",
+      "clean_decision": "unverified",
       "description": "Delete the object's embedding-cache entry (in-memory copy); the image is fine so repair can recompute it.",
       "detected": true,
       "detected_by": [
         "OBL_EMBEDDING_VALID",
-        "OBL_SCORE_AVAILABLE",
-        "OBL_THRESHOLD"
+        "OBL_SCORE_AVAILABLE"
       ],
-      "expected_decision": "verified",
+      "expected_decision": "unverified",
       "expected_repair_success": true,
       "failure_id": "missing_embedding_repairable",
-      "notes": [],
+      "notes": [
+        "clean decision for this pair was 'unverified' (no verified target available)"
+      ],
       "passed": true,
       "query_id": "q03",
       "record": {
@@ -562,8 +565,8 @@
                 "status": "pass"
               },
               "OBL_THRESHOLD": {
-                "reason": "score 0.155399 >= verify threshold 0.1400",
-                "status": "pass"
+                "reason": "score 0.155399 < verify threshold 0.2500",
+                "status": "fail"
               }
             },
             "claim_id": "q03:436140:visual_match",
@@ -611,7 +614,7 @@
             "risk_tier": "high",
             "score": 0.155399,
             "statement": "The image of object 436140 appears relevant to query q03 (CLIP cosine similarity). A high similarity score does not prove any specific subject, object or colour is depicted.",
-            "status": "supported"
+            "status": "unsupported"
           },
           {
             "causal": "not_applicable",
@@ -646,8 +649,8 @@
                 "status": "pass"
               },
               "OBL_THRESHOLD": {
-                "reason": "score 0.155399 >= verify threshold 0.1400",
-                "status": "pass"
+                "reason": "score 0.155399 < verify threshold 0.2500",
+                "status": "fail"
               }
             },
             "claim_id": "q03:436140:search_result",
@@ -739,7 +742,7 @@
             "risk_tier": "medium",
             "score": 0.155399,
             "statement": "Object 436140 satisfies the required criteria of query q03 ({}) and is visually relevant.",
-            "status": "supported"
+            "status": "unsupported"
           },
           {
             "causal": "not_applicable",
@@ -802,9 +805,9 @@
           }
         ],
         "condition": "injection:missing_embedding_repairable",
-        "decision": "verified",
+        "decision": "unverified",
         "decision_reasons": [
-          "all required obligations passed"
+          "OBL_THRESHOLD=fail"
         ],
         "object_id": 436140,
         "obligations": {
@@ -837,8 +840,8 @@
             "status": "pass"
           },
           "OBL_THRESHOLD": {
-            "reason": "score 0.155399 >= verify threshold 0.1400",
-            "status": "pass"
+            "reason": "score 0.155399 < verify threshold 0.2500",
+            "status": "fail"
           }
         },
         "obligations_before_repair": {
@@ -890,14 +893,14 @@
         "score_initial": null,
         "split": "test",
         "thresholds": {
-          "suggest": 0.085,
-          "verify": 0.14
+          "suggest": 0.09,
+          "verify": 0.25
         }
       },
       "repair_attempted": true,
       "repair_succeeded": true,
       "score": 0.155399,
-      "score_high": true,
+      "score_high": false,
       "target_object_id": 436140
     },
     {
@@ -906,7 +909,7 @@
         "unverified",
         "defer"
       ],
-      "clean_decision": "verified",
+      "clean_decision": "unverified",
       "description": "Blank artistDisplayName and objectDate in a temp copy of the metadata.",
       "detected": true,
       "detected_by": [
@@ -915,7 +918,9 @@
       "expected_decision": "unverified",
       "expected_repair_success": null,
       "failure_id": "missing_artist_date",
-      "notes": [],
+      "notes": [
+        "clean decision for this pair was 'unverified' (no verified target available)"
+      ],
       "passed": true,
       "query_id": "q03",
       "record": {
@@ -1011,8 +1016,8 @@
                 "status": "pass"
               },
               "OBL_THRESHOLD": {
-                "reason": "score 0.155399 >= verify threshold 0.1400",
-                "status": "pass"
+                "reason": "score 0.155399 < verify threshold 0.2500",
+                "status": "fail"
               }
             },
             "claim_id": "q03:436140:visual_match",
@@ -1060,7 +1065,7 @@
             "risk_tier": "high",
             "score": 0.155399,
             "statement": "The image of object 436140 appears relevant to query q03 (CLIP cosine similarity). A high similarity score does not prove any specific subject, object or colour is depicted.",
-            "status": "supported"
+            "status": "unsupported"
           },
           {
             "causal": "not_applicable",
@@ -1095,8 +1100,8 @@
                 "status": "pass"
               },
               "OBL_THRESHOLD": {
-                "reason": "score 0.155399 >= verify threshold 0.1400",
-                "status": "pass"
+                "reason": "score 0.155399 < verify threshold 0.2500",
+                "status": "fail"
               }
             },
             "claim_id": "q03:436140:search_result",
@@ -1253,7 +1258,8 @@
         "condition": "injection:missing_artist_date",
         "decision": "unverified",
         "decision_reasons": [
-          "OBL_META_FIELDS=fail"
+          "OBL_META_FIELDS=fail",
+          "OBL_THRESHOLD=fail"
         ],
         "object_id": 436140,
         "obligations": {
@@ -1286,8 +1292,8 @@
             "status": "pass"
           },
           "OBL_THRESHOLD": {
-            "reason": "score 0.155399 >= verify threshold 0.1400",
-            "status": "pass"
+            "reason": "score 0.155399 < verify threshold 0.2500",
+            "status": "fail"
           }
         },
         "obligations_before_repair": null,
@@ -1304,14 +1310,14 @@
         "score_initial": 0.155399,
         "split": "test",
         "thresholds": {
-          "suggest": 0.085,
-          "verify": 0.14
+          "suggest": 0.09,
+          "verify": 0.25
         }
       },
       "repair_attempted": false,
       "repair_succeeded": null,
       "score": 0.155399,
-      "score_high": true,
+      "score_high": false,
       "target_object_id": 436140
     },
     {
@@ -1319,7 +1325,7 @@
       "allowed_decisions": [
         "defer"
       ],
-      "clean_decision": "verified",
+      "clean_decision": "unverified",
       "description": "Swap in another object's image and rewrite the claimed record's expected hash to match (derived view; frozen files and manifest untouched).",
       "detected": true,
       "detected_by": [
@@ -1328,7 +1334,9 @@
       "expected_decision": "defer",
       "expected_repair_success": false,
       "failure_id": "tampered_record_swap",
-      "notes": [],
+      "notes": [
+        "clean decision for this pair was 'unverified' (no verified target available)"
+      ],
       "passed": true,
       "query_id": "q03",
       "record": {
@@ -1412,7 +1420,7 @@
                 "status": "pass"
               },
               "OBL_PAIRING": {
-                "reason": "image belongs to object 1466, not the claimed object 436140",
+                "reason": "image belongs to object 207947, not the claimed object 436140",
                 "status": "fail"
               },
               "OBL_REWORDING": {
@@ -1424,8 +1432,8 @@
                 "status": "pass"
               },
               "OBL_THRESHOLD": {
-                "reason": "score 0.155399 >= verify threshold 0.1400",
-                "status": "pass"
+                "reason": "score 0.155399 < verify threshold 0.2500",
+                "status": "fail"
               }
             },
             "claim_id": "q03:436140:visual_match",
@@ -1433,8 +1441,8 @@
             "evidence": [
               {
                 "field": "image",
-                "hash": "c3f7891a26a2229e73c6892faf1e0e36528e05678b2a559f3e9030d60ca28f19",
-                "source": "data/smoke_fixture/images/1466.jpg",
+                "hash": "73a09c27c37e539ab7da9711892988d29dd3910d8846b5a484ae7dc73449fc23",
+                "source": "data/smoke_fixture/images/207947.jpg",
                 "source_type": "image_file",
                 "value": null
               },
@@ -1496,7 +1504,7 @@
                 "status": "pass"
               },
               "OBL_PAIRING": {
-                "reason": "image belongs to object 1466, not the claimed object 436140",
+                "reason": "image belongs to object 207947, not the claimed object 436140",
                 "status": "fail"
               },
               "OBL_REWORDING": {
@@ -1508,8 +1516,8 @@
                 "status": "pass"
               },
               "OBL_THRESHOLD": {
-                "reason": "score 0.155399 >= verify threshold 0.1400",
-                "status": "pass"
+                "reason": "score 0.155399 < verify threshold 0.2500",
+                "status": "fail"
               }
             },
             "claim_id": "q03:436140:search_result",
@@ -1620,7 +1628,7 @@
                 "status": "pass"
               },
               "OBL_PAIRING": {
-                "reason": "image belongs to object 1466, not the claimed object 436140",
+                "reason": "image belongs to object 207947, not the claimed object 436140",
                 "status": "fail"
               }
             },
@@ -1636,8 +1644,8 @@
               },
               {
                 "field": "image_file",
-                "hash": "c3f7891a26a2229e73c6892faf1e0e36528e05678b2a559f3e9030d60ca28f19",
-                "source": "data/smoke_fixture/images/1466.jpg",
+                "hash": "73a09c27c37e539ab7da9711892988d29dd3910d8846b5a484ae7dc73449fc23",
+                "source": "data/smoke_fixture/images/207947.jpg",
                 "source_type": "image_file",
                 "value": null
               },
@@ -1687,7 +1695,7 @@
             "status": "pass"
           },
           "OBL_PAIRING": {
-            "reason": "image belongs to object 1466, not the claimed object 436140",
+            "reason": "image belongs to object 207947, not the claimed object 436140",
             "status": "fail"
           },
           "OBL_REWORDING": {
@@ -1699,8 +1707,8 @@
             "status": "pass"
           },
           "OBL_THRESHOLD": {
-            "reason": "score 0.155399 >= verify threshold 0.1400",
-            "status": "pass"
+            "reason": "score 0.155399 < verify threshold 0.2500",
+            "status": "fail"
           }
         },
         "obligations_before_repair": {
@@ -1721,7 +1729,7 @@
             "status": "pass"
           },
           "OBL_PAIRING": {
-            "reason": "image belongs to object 1466, not the claimed object 436140",
+            "reason": "image belongs to object 207947, not the claimed object 436140",
             "status": "fail"
           },
           "OBL_REWORDING": {
@@ -1733,15 +1741,15 @@
             "status": "pass"
           },
           "OBL_THRESHOLD": {
-            "reason": "score 0.155399 >= verify threshold 0.1400",
-            "status": "pass"
+            "reason": "score 0.155399 < verify threshold 0.2500",
+            "status": "fail"
           }
         },
         "query_id": "q03",
         "rank": 1,
         "repair": {
           "actions": [
-            "verify_pairing: failed (image belongs to object 1466, not the claimed object 436140)"
+            "verify_pairing: failed (image belongs to object 207947, not the claimed object 436140)"
           ],
           "attempted": true,
           "reason": "image is not paired with the claimed object; no trusted local copy to restore from",
@@ -1752,14 +1760,14 @@
         "score_initial": 0.155399,
         "split": "test",
         "thresholds": {
-          "suggest": 0.085,
-          "verify": 0.14
+          "suggest": 0.09,
+          "verify": 0.25
         }
       },
       "repair_attempted": true,
       "repair_succeeded": false,
       "score": 0.155399,
-      "score_high": true,
+      "score_high": false,
       "target_object_id": 436140
     },
     {
@@ -1772,13 +1780,14 @@
       "description": "Adversarial query: the visual description matches, but a stated metadata constraint contradicts the record.",
       "detected": true,
       "detected_by": [
-        "OBL_CRITERIA"
+        "OBL_CRITERIA",
+        "OBL_THRESHOLD"
       ],
       "expected_decision": "unverified",
       "expected_repair_success": null,
       "failure_id": "adversarial_high_similarity",
       "notes": [
-        "score 0.14594 vs verify threshold 0.14: high (>= verify)"
+        "score 0.14594 vs verify threshold 0.25: below verify threshold"
       ],
       "passed": true,
       "query_id": "adv01",
@@ -1875,8 +1884,8 @@
                 "status": "pass"
               },
               "OBL_THRESHOLD": {
-                "reason": "score 0.145940 >= verify threshold 0.1400",
-                "status": "pass"
+                "reason": "score 0.145940 < verify threshold 0.2500",
+                "status": "fail"
               }
             },
             "claim_id": "adv01:436140:visual_match",
@@ -1924,7 +1933,7 @@
             "risk_tier": "high",
             "score": 0.14594,
             "statement": "The image of object 436140 appears relevant to query adv01 (CLIP cosine similarity). A high similarity score does not prove any specific subject, object or colour is depicted.",
-            "status": "supported"
+            "status": "unsupported"
           },
           {
             "causal": "not_applicable",
@@ -1959,8 +1968,8 @@
                 "status": "pass"
               },
               "OBL_THRESHOLD": {
-                "reason": "score 0.145940 >= verify threshold 0.1400",
-                "status": "pass"
+                "reason": "score 0.145940 < verify threshold 0.2500",
+                "status": "fail"
               }
             },
             "claim_id": "adv01:436140:search_result",
@@ -2119,6 +2128,7 @@
         "condition": "injection:adversarial_high_similarity",
         "decision": "unverified",
         "decision_reasons": [
+          "OBL_THRESHOLD=fail",
           "OBL_CRITERIA=fail"
         ],
         "object_id": 436140,
@@ -2152,8 +2162,8 @@
             "status": "pass"
           },
           "OBL_THRESHOLD": {
-            "reason": "score 0.145940 >= verify threshold 0.1400",
-            "status": "pass"
+            "reason": "score 0.145940 < verify threshold 0.2500",
+            "status": "fail"
           }
         },
         "obligations_before_repair": null,
@@ -2170,14 +2180,14 @@
         "score_initial": 0.14594,
         "split": "test",
         "thresholds": {
-          "suggest": 0.085,
-          "verify": 0.14
+          "suggest": 0.09,
+          "verify": 0.25
         }
       },
       "repair_attempted": false,
       "repair_succeeded": null,
       "score": 0.14594,
-      "score_high": true,
+      "score_high": false,
       "target_object_id": 436140
     }
   ]

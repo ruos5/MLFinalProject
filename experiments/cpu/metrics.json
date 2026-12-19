@@ -7,55 +7,41 @@
         "claim_coverage": 1.0,
         "claim_coverage_definition": "claims with at least one obligation definitively checked / all claims",
         "decision_counts": {
-          "defer": 3,
-          "unverified": 17,
+          "defer": 4,
+          "unverified": 16,
           "verified": 0
         },
         "false_admission_rate": null,
         "false_admission_rate_definition": "verified results that are not relevant / verified results",
-        "false_rejection_rate": 1.0,
+        "false_rejection_rate": null,
         "false_rejection_rate_definition": "relevant results not verified / relevant results",
-        "n_relevant_results": 1,
+        "n_relevant_results": 0,
         "n_results": 20,
         "repair_attempts": 0,
         "repair_success_rate": null,
         "repair_successes": 0,
-        "unnecessary_deferral_rate": 0.0,
+        "unnecessary_deferral_rate": null,
         "unnecessary_deferral_rate_definition": "relevant results deferred / relevant results",
         "unwarranted_claim_count": 0
       },
       "task": {
         "bm25": {
-          "mrr": 0.3333,
-          "n_queries_evaluated": 1,
-          "n_queries_skipped_no_relevant": 1,
-          "per_query": {
-            "adv01": {
-              "mrr": 0.3333,
-              "recall_at_1": 0.0,
-              "recall_at_10": 1.0,
-              "recall_at_5": 1.0
-            }
-          },
-          "recall_at_1": 0.0,
-          "recall_at_10": 1.0,
-          "recall_at_5": 1.0
+          "mrr": null,
+          "n_queries_evaluated": 0,
+          "n_queries_skipped_no_relevant": 2,
+          "per_query": {},
+          "recall_at_1": null,
+          "recall_at_10": null,
+          "recall_at_5": null
         },
         "clip": {
-          "mrr": 0.5,
-          "n_queries_evaluated": 1,
-          "n_queries_skipped_no_relevant": 1,
-          "per_query": {
-            "adv01": {
-              "mrr": 0.5,
-              "recall_at_1": 0.0,
-              "recall_at_10": 1.0,
-              "recall_at_5": 1.0
-            }
-          },
-          "recall_at_1": 0.0,
-          "recall_at_10": 1.0,
-          "recall_at_5": 1.0
+          "mrr": null,
+          "n_queries_evaluated": 0,
+          "n_queries_skipped_no_relevant": 2,
+          "per_query": {},
+          "recall_at_1": null,
+          "recall_at_10": null,
+          "recall_at_5": null
         }
       }
     },
@@ -66,40 +52,34 @@
         "claim_coverage": 1.0,
         "claim_coverage_definition": "claims with at least one obligation definitively checked / all claims",
         "decision_counts": {
-          "defer": 66,
-          "unverified": 170,
-          "verified": 24
+          "defer": 81,
+          "unverified": 179,
+          "verified": 0
         },
-        "false_admission_rate": 0.2083,
+        "false_admission_rate": null,
         "false_admission_rate_definition": "verified results that are not relevant / verified results",
-        "false_rejection_rate": 0.7121,
+        "false_rejection_rate": 1.0,
         "false_rejection_rate_definition": "relevant results not verified / relevant results",
-        "n_relevant_results": 66,
+        "n_relevant_results": 41,
         "n_results": 260,
         "repair_attempts": 0,
         "repair_success_rate": null,
         "repair_successes": 0,
-        "unnecessary_deferral_rate": 0.0758,
+        "unnecessary_deferral_rate": 0.0,
         "unnecessary_deferral_rate_definition": "relevant results deferred / relevant results",
         "unwarranted_claim_count": 0
       },
       "task": {
         "bm25": {
-          "mrr": 0.8867,
-          "n_queries_evaluated": 25,
-          "n_queries_skipped_no_relevant": 1,
+          "mrr": 0.8333,
+          "n_queries_evaluated": 22,
+          "n_queries_skipped_no_relevant": 4,
           "per_query": {
-            "adv01": {
-              "mrr": 0.3333,
-              "recall_at_1": 0.0,
-              "recall_at_10": 1.0,
-              "recall_at_5": 1.0
-            },
             "q01": {
               "mrr": 1.0,
-              "recall_at_1": 0.5,
-              "recall_at_10": 1.0,
-              "recall_at_5": 1.0
+              "recall_at_1": 0.125,
+              "recall_at_10": 0.375,
+              "recall_at_5": 0.375
             },
             "q02": {
               "mrr": 0.0,
@@ -109,15 +89,15 @@
             },
             "q03": {
               "mrr": 1.0,
-              "recall_at_1": 0.5,
+              "recall_at_1": 1.0,
               "recall_at_10": 1.0,
               "recall_at_5": 1.0
             },
             "q06": {
               "mrr": 1.0,
-              "recall_at_1": 0.2,
-              "recall_at_10": 0.8,
-              "recall_at_5": 0.6
+              "recall_at_1": 0.3333,
+              "recall_at_10": 0.6667,
+              "recall_at_5": 0.6667
             },
             "q07": {
               "mrr": 1.0,
@@ -129,65 +109,59 @@
               "mrr": 0.5,
               "recall_at_1": 0.0,
               "recall_at_10": 1.0,
-              "recall_at_5": 0.5
+              "recall_at_5": 1.0
             },
             "q09": {
               "mrr": 1.0,
-              "recall_at_1": 0.5,
-              "recall_at_10": 0.5,
-              "recall_at_5": 0.5
+              "recall_at_1": 1.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
             },
             "q14": {
               "mrr": 1.0,
-              "recall_at_1": 0.25,
-              "recall_at_10": 0.75,
-              "recall_at_5": 0.75
-            },
-            "q15": {
-              "mrr": 1.0,
-              "recall_at_1": 0.2,
+              "recall_at_1": 0.5,
               "recall_at_10": 1.0,
-              "recall_at_5": 0.8
+              "recall_at_5": 1.0
             },
             "q16": {
               "mrr": 1.0,
-              "recall_at_1": 0.3333,
+              "recall_at_1": 1.0,
               "recall_at_10": 1.0,
-              "recall_at_5": 0.3333
+              "recall_at_5": 1.0
             },
             "q17": {
               "mrr": 0.3333,
               "recall_at_1": 0.0,
-              "recall_at_10": 0.5,
-              "recall_at_5": 0.5
+              "recall_at_10": 0.3333,
+              "recall_at_5": 0.3333
             },
             "q18": {
-              "mrr": 1.0,
-              "recall_at_1": 0.3333,
-              "recall_at_10": 0.6667,
-              "recall_at_5": 0.3333
+              "mrr": 0.0,
+              "recall_at_1": 0.0,
+              "recall_at_10": 0.0,
+              "recall_at_5": 0.0
             },
             "q19": {
               "mrr": 1.0,
-              "recall_at_1": 0.2,
+              "recall_at_1": 0.3333,
               "recall_at_10": 1.0,
               "recall_at_5": 1.0
             },
             "q20": {
               "mrr": 1.0,
-              "recall_at_1": 0.25,
-              "recall_at_10": 1.0,
+              "recall_at_1": 0.5,
+              "recall_at_10": 0.5,
               "recall_at_5": 0.5
             },
             "q21": {
-              "mrr": 1.0,
-              "recall_at_1": 0.2,
-              "recall_at_10": 0.8,
-              "recall_at_5": 0.6
+              "mrr": 0.5,
+              "recall_at_1": 0.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
             },
             "q25": {
               "mrr": 1.0,
-              "recall_at_1": 0.3333,
+              "recall_at_1": 1.0,
               "recall_at_10": 1.0,
               "recall_at_5": 1.0
             },
@@ -199,15 +173,15 @@
             },
             "q28": {
               "mrr": 1.0,
-              "recall_at_1": 0.3333,
-              "recall_at_10": 0.6667,
-              "recall_at_5": 0.6667
+              "recall_at_1": 1.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
             },
             "q30": {
               "mrr": 1.0,
-              "recall_at_1": 0.5,
+              "recall_at_1": 1.0,
               "recall_at_10": 1.0,
-              "recall_at_5": 0.5
+              "recall_at_5": 1.0
             },
             "q33": {
               "mrr": 1.0,
@@ -217,21 +191,15 @@
             },
             "q35": {
               "mrr": 1.0,
-              "recall_at_1": 0.3333,
+              "recall_at_1": 1.0,
               "recall_at_10": 1.0,
               "recall_at_5": 1.0
             },
             "q37": {
               "mrr": 1.0,
-              "recall_at_1": 0.3333,
+              "recall_at_1": 0.5,
               "recall_at_10": 1.0,
-              "recall_at_5": 0.6667
-            },
-            "q38": {
-              "mrr": 1.0,
-              "recall_at_1": 0.25,
-              "recall_at_10": 1.0,
-              "recall_at_5": 0.5
+              "recall_at_5": 1.0
             },
             "q39": {
               "mrr": 1.0,
@@ -240,116 +208,104 @@
               "recall_at_5": 1.0
             }
           },
-          "recall_at_1": 0.3553,
-          "recall_at_10": 0.8673,
-          "recall_at_5": 0.71
+          "recall_at_1": 0.5739,
+          "recall_at_10": 0.8125,
+          "recall_at_5": 0.8125
         },
         "clip": {
-          "mrr": 0.9533,
-          "n_queries_evaluated": 25,
-          "n_queries_skipped_no_relevant": 1,
+          "mrr": 0.7803,
+          "n_queries_evaluated": 22,
+          "n_queries_skipped_no_relevant": 4,
           "per_query": {
-            "adv01": {
-              "mrr": 0.5,
-              "recall_at_1": 0.0,
-              "recall_at_10": 1.0,
-              "recall_at_5": 1.0
-            },
             "q01": {
               "mrr": 1.0,
-              "recall_at_1": 0.5,
-              "recall_at_10": 1.0,
-              "recall_at_5": 1.0
+              "recall_at_1": 0.125,
+              "recall_at_10": 0.875,
+              "recall_at_5": 0.5
             },
             "q02": {
               "mrr": 1.0,
+              "recall_at_1": 0.1667,
+              "recall_at_10": 1.0,
+              "recall_at_5": 0.8333
+            },
+            "q03": {
+              "mrr": 1.0,
               "recall_at_1": 1.0,
               "recall_at_10": 1.0,
               "recall_at_5": 1.0
             },
-            "q03": {
-              "mrr": 1.0,
-              "recall_at_1": 0.5,
-              "recall_at_10": 1.0,
-              "recall_at_5": 1.0
-            },
             "q06": {
-              "mrr": 1.0,
-              "recall_at_1": 0.2,
-              "recall_at_10": 1.0,
-              "recall_at_5": 0.8
-            },
-            "q07": {
-              "mrr": 1.0,
-              "recall_at_1": 0.3333,
-              "recall_at_10": 1.0,
-              "recall_at_5": 1.0
-            },
-            "q08": {
-              "mrr": 0.3333,
+              "mrr": 0.5,
               "recall_at_1": 0.0,
               "recall_at_10": 1.0,
-              "recall_at_5": 0.5
+              "recall_at_5": 0.3333
             },
-            "q09": {
-              "mrr": 1.0,
-              "recall_at_1": 0.5,
-              "recall_at_10": 0.5,
-              "recall_at_5": 0.5
-            },
-            "q14": {
-              "mrr": 1.0,
-              "recall_at_1": 0.25,
-              "recall_at_10": 1.0,
-              "recall_at_5": 0.75
-            },
-            "q15": {
-              "mrr": 1.0,
-              "recall_at_1": 0.2,
-              "recall_at_10": 1.0,
-              "recall_at_5": 0.4
-            },
-            "q16": {
-              "mrr": 1.0,
-              "recall_at_1": 0.3333,
-              "recall_at_10": 1.0,
-              "recall_at_5": 0.6667
-            },
-            "q17": {
-              "mrr": 1.0,
-              "recall_at_1": 0.5,
-              "recall_at_10": 1.0,
-              "recall_at_5": 0.5
-            },
-            "q18": {
+            "q07": {
               "mrr": 1.0,
               "recall_at_1": 0.3333,
               "recall_at_10": 0.6667,
               "recall_at_5": 0.6667
             },
-            "q19": {
-              "mrr": 1.0,
-              "recall_at_1": 0.2,
-              "recall_at_10": 0.8,
-              "recall_at_5": 0.6
-            },
-            "q20": {
-              "mrr": 1.0,
-              "recall_at_1": 0.25,
+            "q08": {
+              "mrr": 0.3333,
+              "recall_at_1": 0.0,
               "recall_at_10": 1.0,
-              "recall_at_5": 0.75
+              "recall_at_5": 1.0
             },
-            "q21": {
-              "mrr": 1.0,
-              "recall_at_1": 0.2,
+            "q09": {
+              "mrr": 0.0,
+              "recall_at_1": 0.0,
+              "recall_at_10": 0.0,
+              "recall_at_5": 0.0
+            },
+            "q14": {
+              "mrr": 0.5,
+              "recall_at_1": 0.0,
               "recall_at_10": 1.0,
-              "recall_at_5": 0.8
+              "recall_at_5": 0.5
             },
-            "q25": {
+            "q16": {
+              "mrr": 0.5,
+              "recall_at_1": 0.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q17": {
               "mrr": 1.0,
               "recall_at_1": 0.3333,
               "recall_at_10": 1.0,
               "recall_at_5": 0.6667
+            },
+            "q18": {
+              "mrr": 1.0,
+              "recall_at_1": 1.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q19": {
+              "mrr": 1.0,
+              "recall_at_1": 0.3333,
+              "recall_at_10": 0.6667,
+              "recall_at_5": 0.6667
+            },
+            "q20": {
+              "mrr": 1.0,
+              "recall_at_1": 0.5,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q21": {
+              "mrr": 0.3333,
+              "recall_at_1": 0.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q25": {
+              "mrr": 1.0,
+              "recall_at_1": 1.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
             },
             "q26": {
               "mrr": 1.0,
@@ -358,14 +314,14 @@
               "recall_at_5": 1.0
             },
             "q28": {
-              "mrr": 1.0,
-              "recall_at_1": 0.3333,
+              "mrr": 0.5,
+              "recall_at_1": 0.0,
               "recall_at_10": 1.0,
-              "recall_at_5": 0.6667
+              "recall_at_5": 1.0
             },
             "q30": {
               "mrr": 1.0,
-              "recall_at_1": 0.5,
+              "recall_at_1": 1.0,
               "recall_at_10": 1.0,
               "recall_at_5": 1.0
             },
@@ -376,22 +332,16 @@
               "recall_at_5": 1.0
             },
             "q35": {
-              "mrr": 1.0,
-              "recall_at_1": 0.3333,
+              "mrr": 0.5,
+              "recall_at_1": 0.0,
               "recall_at_10": 1.0,
-              "recall_at_5": 0.6667
+              "recall_at_5": 1.0
             },
             "q37": {
               "mrr": 1.0,
-              "recall_at_1": 0.3333,
+              "recall_at_1": 0.5,
               "recall_at_10": 1.0,
-              "recall_at_5": 0.6667
-            },
-            "q38": {
-              "mrr": 1.0,
-              "recall_at_1": 0.25,
-              "recall_at_10": 0.75,
-              "recall_at_5": 0.25
+              "recall_at_5": 1.0
             },
             "q39": {
               "mrr": 1.0,
@@ -400,9 +350,9 @@
               "recall_at_5": 1.0
             }
           },
-          "recall_at_1": 0.4153,
-          "recall_at_10": 0.9487,
-          "recall_at_5": 0.754
+          "recall_at_1": 0.4223,
+          "recall_at_10": 0.9186,
+          "recall_at_5": 0.8258
         }
       }
     },
@@ -413,40 +363,34 @@
         "claim_coverage": 1.0,
         "claim_coverage_definition": "claims with at least one obligation definitively checked / all claims",
         "decision_counts": {
-          "defer": 111,
-          "unverified": 128,
-          "verified": 21
+          "defer": 121,
+          "unverified": 139,
+          "verified": 0
         },
-        "false_admission_rate": 0.1905,
+        "false_admission_rate": null,
         "false_admission_rate_definition": "verified results that are not relevant / verified results",
-        "false_rejection_rate": 0.7424,
+        "false_rejection_rate": 1.0,
         "false_rejection_rate_definition": "relevant results not verified / relevant results",
-        "n_relevant_results": 66,
+        "n_relevant_results": 41,
         "n_results": 260,
         "repair_attempts": 58,
         "repair_success_rate": 0.0,
         "repair_successes": 0,
-        "unnecessary_deferral_rate": 0.2879,
+        "unnecessary_deferral_rate": 0.2195,
         "unnecessary_deferral_rate_definition": "relevant results deferred / relevant results",
         "unwarranted_claim_count": 0
       },
       "task": {
         "bm25": {
-          "mrr": 0.8867,
-          "n_queries_evaluated": 25,
-          "n_queries_skipped_no_relevant": 1,
+          "mrr": 0.8333,
+          "n_queries_evaluated": 22,
+          "n_queries_skipped_no_relevant": 4,
           "per_query": {
-            "adv01": {
-              "mrr": 0.3333,
-              "recall_at_1": 0.0,
-              "recall_at_10": 1.0,
-              "recall_at_5": 1.0
-            },
             "q01": {
               "mrr": 1.0,
-              "recall_at_1": 0.5,
-              "recall_at_10": 1.0,
-              "recall_at_5": 1.0
+              "recall_at_1": 0.125,
+              "recall_at_10": 0.375,
+              "recall_at_5": 0.375
             },
             "q02": {
               "mrr": 0.0,
@@ -456,15 +400,15 @@
             },
             "q03": {
               "mrr": 1.0,
-              "recall_at_1": 0.5,
+              "recall_at_1": 1.0,
               "recall_at_10": 1.0,
               "recall_at_5": 1.0
             },
             "q06": {
               "mrr": 1.0,
-              "recall_at_1": 0.2,
-              "recall_at_10": 0.8,
-              "recall_at_5": 0.6
+              "recall_at_1": 0.3333,
+              "recall_at_10": 0.6667,
+              "recall_at_5": 0.6667
             },
             "q07": {
               "mrr": 1.0,
@@ -476,65 +420,59 @@
               "mrr": 0.5,
               "recall_at_1": 0.0,
               "recall_at_10": 1.0,
-              "recall_at_5": 0.5
+              "recall_at_5": 1.0
             },
             "q09": {
               "mrr": 1.0,
-              "recall_at_1": 0.5,
-              "recall_at_10": 0.5,
-              "recall_at_5": 0.5
+              "recall_at_1": 1.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
             },
             "q14": {
               "mrr": 1.0,
-              "recall_at_1": 0.25,
-              "recall_at_10": 0.75,
-              "recall_at_5": 0.75
-            },
-            "q15": {
-              "mrr": 1.0,
-              "recall_at_1": 0.2,
+              "recall_at_1": 0.5,
               "recall_at_10": 1.0,
-              "recall_at_5": 0.8
+              "recall_at_5": 1.0
             },
             "q16": {
               "mrr": 1.0,
-              "recall_at_1": 0.3333,
+              "recall_at_1": 1.0,
               "recall_at_10": 1.0,
-              "recall_at_5": 0.3333
+              "recall_at_5": 1.0
             },
             "q17": {
               "mrr": 0.3333,
               "recall_at_1": 0.0,
-              "recall_at_10": 0.5,
-              "recall_at_5": 0.5
+              "recall_at_10": 0.3333,
+              "recall_at_5": 0.3333
             },
             "q18": {
-              "mrr": 1.0,
-              "recall_at_1": 0.3333,
-              "recall_at_10": 0.6667,
-              "recall_at_5": 0.3333
+              "mrr": 0.0,
+              "recall_at_1": 0.0,
+              "recall_at_10": 0.0,
+              "recall_at_5": 0.0
             },
             "q19": {
               "mrr": 1.0,
-              "recall_at_1": 0.2,
+              "recall_at_1": 0.3333,
               "recall_at_10": 1.0,
               "recall_at_5": 1.0
             },
             "q20": {
               "mrr": 1.0,
-              "recall_at_1": 0.25,
-              "recall_at_10": 1.0,
+              "recall_at_1": 0.5,
+              "recall_at_10": 0.5,
               "recall_at_5": 0.5
             },
             "q21": {
-              "mrr": 1.0,
-              "recall_at_1": 0.2,
-              "recall_at_10": 0.8,
-              "recall_at_5": 0.6
+              "mrr": 0.5,
+              "recall_at_1": 0.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
             },
             "q25": {
               "mrr": 1.0,
-              "recall_at_1": 0.3333,
+              "recall_at_1": 1.0,
               "recall_at_10": 1.0,
               "recall_at_5": 1.0
             },
@@ -546,15 +484,15 @@
             },
             "q28": {
               "mrr": 1.0,
-              "recall_at_1": 0.3333,
-              "recall_at_10": 0.6667,
-              "recall_at_5": 0.6667
+              "recall_at_1": 1.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
             },
             "q30": {
               "mrr": 1.0,
-              "recall_at_1": 0.5,
+              "recall_at_1": 1.0,
               "recall_at_10": 1.0,
-              "recall_at_5": 0.5
+              "recall_at_5": 1.0
             },
             "q33": {
               "mrr": 1.0,
@@ -564,21 +502,15 @@
             },
             "q35": {
               "mrr": 1.0,
-              "recall_at_1": 0.3333,
+              "recall_at_1": 1.0,
               "recall_at_10": 1.0,
               "recall_at_5": 1.0
             },
             "q37": {
               "mrr": 1.0,
-              "recall_at_1": 0.3333,
+              "recall_at_1": 0.5,
               "recall_at_10": 1.0,
-              "recall_at_5": 0.6667
-            },
-            "q38": {
-              "mrr": 1.0,
-              "recall_at_1": 0.25,
-              "recall_at_10": 1.0,
-              "recall_at_5": 0.5
+              "recall_at_5": 1.0
             },
             "q39": {
               "mrr": 1.0,
@@ -587,116 +519,104 @@
               "recall_at_5": 1.0
             }
           },
-          "recall_at_1": 0.3553,
-          "recall_at_10": 0.8673,
-          "recall_at_5": 0.71
+          "recall_at_1": 0.5739,
+          "recall_at_10": 0.8125,
+          "recall_at_5": 0.8125
         },
         "clip": {
-          "mrr": 0.9533,
-          "n_queries_evaluated": 25,
-          "n_queries_skipped_no_relevant": 1,
+          "mrr": 0.7803,
+          "n_queries_evaluated": 22,
+          "n_queries_skipped_no_relevant": 4,
           "per_query": {
-            "adv01": {
-              "mrr": 0.5,
-              "recall_at_1": 0.0,
-              "recall_at_10": 1.0,
-              "recall_at_5": 1.0
-            },
             "q01": {
               "mrr": 1.0,
-              "recall_at_1": 0.5,
-              "recall_at_10": 1.0,
-              "recall_at_5": 1.0
+              "recall_at_1": 0.125,
+              "recall_at_10": 0.875,
+              "recall_at_5": 0.5
             },
             "q02": {
               "mrr": 1.0,
+              "recall_at_1": 0.1667,
+              "recall_at_10": 1.0,
+              "recall_at_5": 0.8333
+            },
+            "q03": {
+              "mrr": 1.0,
               "recall_at_1": 1.0,
               "recall_at_10": 1.0,
               "recall_at_5": 1.0
             },
-            "q03": {
-              "mrr": 1.0,
-              "recall_at_1": 0.5,
-              "recall_at_10": 1.0,
-              "recall_at_5": 1.0
-            },
             "q06": {
-              "mrr": 1.0,
-              "recall_at_1": 0.2,
-              "recall_at_10": 1.0,
-              "recall_at_5": 0.8
-            },
-            "q07": {
-              "mrr": 1.0,
-              "recall_at_1": 0.3333,
-              "recall_at_10": 1.0,
-              "recall_at_5": 1.0
-            },
-            "q08": {
-              "mrr": 0.3333,
+              "mrr": 0.5,
               "recall_at_1": 0.0,
               "recall_at_10": 1.0,
-              "recall_at_5": 0.5
+              "recall_at_5": 0.3333
             },
-            "q09": {
-              "mrr": 1.0,
-              "recall_at_1": 0.5,
-              "recall_at_10": 0.5,
-              "recall_at_5": 0.5
-            },
-            "q14": {
-              "mrr": 1.0,
-              "recall_at_1": 0.25,
-              "recall_at_10": 1.0,
-              "recall_at_5": 0.75
-            },
-            "q15": {
-              "mrr": 1.0,
-              "recall_at_1": 0.2,
-              "recall_at_10": 1.0,
-              "recall_at_5": 0.4
-            },
-            "q16": {
-              "mrr": 1.0,
-              "recall_at_1": 0.3333,
-              "recall_at_10": 1.0,
-              "recall_at_5": 0.6667
-            },
-            "q17": {
-              "mrr": 1.0,
-              "recall_at_1": 0.5,
-              "recall_at_10": 1.0,
-              "recall_at_5": 0.5
-            },
-            "q18": {
+            "q07": {
               "mrr": 1.0,
               "recall_at_1": 0.3333,
               "recall_at_10": 0.6667,
               "recall_at_5": 0.6667
             },
-            "q19": {
-              "mrr": 1.0,
-              "recall_at_1": 0.2,
-              "recall_at_10": 0.8,
-              "recall_at_5": 0.6
-            },
-            "q20": {
-              "mrr": 1.0,
-              "recall_at_1": 0.25,
+            "q08": {
+              "mrr": 0.3333,
+              "recall_at_1": 0.0,
               "recall_at_10": 1.0,
-              "recall_at_5": 0.75
+              "recall_at_5": 1.0
             },
-            "q21": {
-              "mrr": 1.0,
-              "recall_at_1": 0.2,
+            "q09": {
+              "mrr": 0.0,
+              "recall_at_1": 0.0,
+              "recall_at_10": 0.0,
+              "recall_at_5": 0.0
+            },
+            "q14": {
+              "mrr": 0.5,
+              "recall_at_1": 0.0,
               "recall_at_10": 1.0,
-              "recall_at_5": 0.8
+              "recall_at_5": 0.5
             },
-            "q25": {
+            "q16": {
+              "mrr": 0.5,
+              "recall_at_1": 0.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q17": {
               "mrr": 1.0,
               "recall_at_1": 0.3333,
               "recall_at_10": 1.0,
               "recall_at_5": 0.6667
+            },
+            "q18": {
+              "mrr": 1.0,
+              "recall_at_1": 1.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q19": {
+              "mrr": 1.0,
+              "recall_at_1": 0.3333,
+              "recall_at_10": 0.6667,
+              "recall_at_5": 0.6667
+            },
+            "q20": {
+              "mrr": 1.0,
+              "recall_at_1": 0.5,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q21": {
+              "mrr": 0.3333,
+              "recall_at_1": 0.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q25": {
+              "mrr": 1.0,
+              "recall_at_1": 1.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
             },
             "q26": {
               "mrr": 1.0,
@@ -705,14 +625,14 @@
               "recall_at_5": 1.0
             },
             "q28": {
-              "mrr": 1.0,
-              "recall_at_1": 0.3333,
+              "mrr": 0.5,
+              "recall_at_1": 0.0,
               "recall_at_10": 1.0,
-              "recall_at_5": 0.6667
+              "recall_at_5": 1.0
             },
             "q30": {
               "mrr": 1.0,
-              "recall_at_1": 0.5,
+              "recall_at_1": 1.0,
               "recall_at_10": 1.0,
               "recall_at_5": 1.0
             },
@@ -723,22 +643,16 @@
               "recall_at_5": 1.0
             },
             "q35": {
-              "mrr": 1.0,
-              "recall_at_1": 0.3333,
+              "mrr": 0.5,
+              "recall_at_1": 0.0,
               "recall_at_10": 1.0,
-              "recall_at_5": 0.6667
+              "recall_at_5": 1.0
             },
             "q37": {
               "mrr": 1.0,
-              "recall_at_1": 0.3333,
+              "recall_at_1": 0.5,
               "recall_at_10": 1.0,
-              "recall_at_5": 0.6667
-            },
-            "q38": {
-              "mrr": 1.0,
-              "recall_at_1": 0.25,
-              "recall_at_10": 0.75,
-              "recall_at_5": 0.25
+              "recall_at_5": 1.0
             },
             "q39": {
               "mrr": 1.0,
@@ -747,9 +661,9 @@
               "recall_at_5": 1.0
             }
           },
-          "recall_at_1": 0.4153,
-          "recall_at_10": 0.9487,
-          "recall_at_5": 0.754
+          "recall_at_1": 0.4223,
+          "recall_at_10": 0.9186,
+          "recall_at_5": 0.8258
         }
       }
     },
@@ -760,40 +674,34 @@
         "claim_coverage": 1.0,
         "claim_coverage_definition": "claims with at least one obligation definitively checked / all claims",
         "decision_counts": {
-          "defer": 66,
-          "unverified": 174,
-          "verified": 20
+          "defer": 81,
+          "unverified": 179,
+          "verified": 0
         },
-        "false_admission_rate": 0.2,
+        "false_admission_rate": null,
         "false_admission_rate_definition": "verified results that are not relevant / verified results",
-        "false_rejection_rate": 0.7576,
+        "false_rejection_rate": 1.0,
         "false_rejection_rate_definition": "relevant results not verified / relevant results",
-        "n_relevant_results": 66,
+        "n_relevant_results": 41,
         "n_results": 260,
         "repair_attempts": 0,
         "repair_success_rate": null,
         "repair_successes": 0,
-        "unnecessary_deferral_rate": 0.0758,
+        "unnecessary_deferral_rate": 0.0,
         "unnecessary_deferral_rate_definition": "relevant results deferred / relevant results",
         "unwarranted_claim_count": 0
       },
       "task": {
         "bm25": {
-          "mrr": 0.8733,
-          "n_queries_evaluated": 25,
-          "n_queries_skipped_no_relevant": 1,
+          "mrr": 0.8333,
+          "n_queries_evaluated": 22,
+          "n_queries_skipped_no_relevant": 4,
           "per_query": {
-            "adv01": {
-              "mrr": 0.3333,
-              "recall_at_1": 0.0,
-              "recall_at_10": 1.0,
-              "recall_at_5": 1.0
-            },
             "q01": {
               "mrr": 1.0,
-              "recall_at_1": 0.5,
-              "recall_at_10": 1.0,
-              "recall_at_5": 1.0
+              "recall_at_1": 0.125,
+              "recall_at_10": 0.375,
+              "recall_at_5": 0.25
             },
             "q02": {
               "mrr": 0.0,
@@ -803,176 +711,16 @@
             },
             "q03": {
               "mrr": 1.0,
-              "recall_at_1": 0.5,
+              "recall_at_1": 1.0,
               "recall_at_10": 1.0,
               "recall_at_5": 1.0
             },
             "q06": {
-              "mrr": 1.0,
-              "recall_at_1": 0.2,
-              "recall_at_10": 0.8,
-              "recall_at_5": 0.4
-            },
-            "q07": {
-              "mrr": 1.0,
-              "recall_at_1": 0.3333,
-              "recall_at_10": 1.0,
-              "recall_at_5": 1.0
-            },
-            "q08": {
-              "mrr": 0.5,
-              "recall_at_1": 0.0,
-              "recall_at_10": 1.0,
-              "recall_at_5": 0.5
-            },
-            "q09": {
-              "mrr": 1.0,
-              "recall_at_1": 0.5,
-              "recall_at_10": 0.5,
-              "recall_at_5": 0.5
-            },
-            "q14": {
-              "mrr": 1.0,
-              "recall_at_1": 0.25,
-              "recall_at_10": 0.75,
-              "recall_at_5": 0.75
-            },
-            "q15": {
-              "mrr": 1.0,
-              "recall_at_1": 0.2,
-              "recall_at_10": 1.0,
-              "recall_at_5": 0.8
-            },
-            "q16": {
-              "mrr": 1.0,
-              "recall_at_1": 0.3333,
-              "recall_at_10": 1.0,
-              "recall_at_5": 0.6667
-            },
-            "q17": {
-              "mrr": 0.5,
-              "recall_at_1": 0.0,
-              "recall_at_10": 0.5,
-              "recall_at_5": 0.5
-            },
-            "q18": {
               "mrr": 1.0,
               "recall_at_1": 0.3333,
               "recall_at_10": 0.6667,
               "recall_at_5": 0.3333
             },
-            "q19": {
-              "mrr": 1.0,
-              "recall_at_1": 0.2,
-              "recall_at_10": 1.0,
-              "recall_at_5": 0.8
-            },
-            "q20": {
-              "mrr": 1.0,
-              "recall_at_1": 0.25,
-              "recall_at_10": 0.75,
-              "recall_at_5": 0.5
-            },
-            "q21": {
-              "mrr": 1.0,
-              "recall_at_1": 0.2,
-              "recall_at_10": 0.8,
-              "recall_at_5": 0.6
-            },
-            "q25": {
-              "mrr": 1.0,
-              "recall_at_1": 0.3333,
-              "recall_at_10": 1.0,
-              "recall_at_5": 0.6667
-            },
-            "q26": {
-              "mrr": 1.0,
-              "recall_at_1": 1.0,
-              "recall_at_10": 1.0,
-              "recall_at_5": 1.0
-            },
-            "q28": {
-              "mrr": 1.0,
-              "recall_at_1": 0.3333,
-              "recall_at_10": 0.6667,
-              "recall_at_5": 0.6667
-            },
-            "q30": {
-              "mrr": 1.0,
-              "recall_at_1": 0.5,
-              "recall_at_10": 0.5,
-              "recall_at_5": 0.5
-            },
-            "q33": {
-              "mrr": 1.0,
-              "recall_at_1": 1.0,
-              "recall_at_10": 1.0,
-              "recall_at_5": 1.0
-            },
-            "q35": {
-              "mrr": 1.0,
-              "recall_at_1": 0.3333,
-              "recall_at_10": 1.0,
-              "recall_at_5": 1.0
-            },
-            "q37": {
-              "mrr": 1.0,
-              "recall_at_1": 0.3333,
-              "recall_at_10": 1.0,
-              "recall_at_5": 0.6667
-            },
-            "q38": {
-              "mrr": 0.5,
-              "recall_at_1": 0.0,
-              "recall_at_10": 1.0,
-              "recall_at_5": 0.5
-            },
-            "q39": {
-              "mrr": 1.0,
-              "recall_at_1": 1.0,
-              "recall_at_10": 1.0,
-              "recall_at_5": 1.0
-            }
-          },
-          "recall_at_1": 0.3453,
-          "recall_at_10": 0.8373,
-          "recall_at_5": 0.694
-        },
-        "clip": {
-          "mrr": 0.9533,
-          "n_queries_evaluated": 25,
-          "n_queries_skipped_no_relevant": 1,
-          "per_query": {
-            "adv01": {
-              "mrr": 0.5,
-              "recall_at_1": 0.0,
-              "recall_at_10": 1.0,
-              "recall_at_5": 1.0
-            },
-            "q01": {
-              "mrr": 1.0,
-              "recall_at_1": 0.5,
-              "recall_at_10": 1.0,
-              "recall_at_5": 1.0
-            },
-            "q02": {
-              "mrr": 1.0,
-              "recall_at_1": 1.0,
-              "recall_at_10": 1.0,
-              "recall_at_5": 1.0
-            },
-            "q03": {
-              "mrr": 1.0,
-              "recall_at_1": 0.5,
-              "recall_at_10": 1.0,
-              "recall_at_5": 1.0
-            },
-            "q06": {
-              "mrr": 1.0,
-              "recall_at_1": 0.2,
-              "recall_at_10": 1.0,
-              "recall_at_5": 0.8
-            },
             "q07": {
               "mrr": 1.0,
               "recall_at_1": 0.3333,
@@ -980,70 +728,64 @@
               "recall_at_5": 1.0
             },
             "q08": {
-              "mrr": 0.3333,
+              "mrr": 0.5,
               "recall_at_1": 0.0,
               "recall_at_10": 1.0,
-              "recall_at_5": 0.5
+              "recall_at_5": 1.0
             },
             "q09": {
+              "mrr": 1.0,
+              "recall_at_1": 1.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q14": {
+              "mrr": 1.0,
+              "recall_at_1": 0.5,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q16": {
+              "mrr": 1.0,
+              "recall_at_1": 1.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q17": {
+              "mrr": 0.5,
+              "recall_at_1": 0.0,
+              "recall_at_10": 0.3333,
+              "recall_at_5": 0.3333
+            },
+            "q18": {
+              "mrr": 0.0,
+              "recall_at_1": 0.0,
+              "recall_at_10": 0.0,
+              "recall_at_5": 0.0
+            },
+            "q19": {
+              "mrr": 1.0,
+              "recall_at_1": 0.3333,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q20": {
               "mrr": 1.0,
               "recall_at_1": 0.5,
               "recall_at_10": 0.5,
               "recall_at_5": 0.5
             },
-            "q14": {
-              "mrr": 1.0,
-              "recall_at_1": 0.25,
-              "recall_at_10": 1.0,
-              "recall_at_5": 0.75
-            },
-            "q15": {
-              "mrr": 1.0,
-              "recall_at_1": 0.2,
-              "recall_at_10": 1.0,
-              "recall_at_5": 0.4
-            },
-            "q16": {
-              "mrr": 1.0,
-              "recall_at_1": 0.3333,
-              "recall_at_10": 1.0,
-              "recall_at_5": 0.6667
-            },
-            "q17": {
-              "mrr": 1.0,
-              "recall_at_1": 0.5,
-              "recall_at_10": 1.0,
-              "recall_at_5": 0.5
-            },
-            "q18": {
-              "mrr": 1.0,
-              "recall_at_1": 0.3333,
-              "recall_at_10": 0.6667,
-              "recall_at_5": 0.6667
-            },
-            "q19": {
-              "mrr": 1.0,
-              "recall_at_1": 0.2,
-              "recall_at_10": 0.8,
-              "recall_at_5": 0.6
-            },
-            "q20": {
-              "mrr": 1.0,
-              "recall_at_1": 0.25,
-              "recall_at_10": 1.0,
-              "recall_at_5": 0.75
-            },
             "q21": {
-              "mrr": 1.0,
-              "recall_at_1": 0.2,
+              "mrr": 0.3333,
+              "recall_at_1": 0.0,
               "recall_at_10": 1.0,
-              "recall_at_5": 0.8
+              "recall_at_5": 1.0
             },
             "q25": {
               "mrr": 1.0,
-              "recall_at_1": 0.3333,
+              "recall_at_1": 1.0,
               "recall_at_10": 1.0,
-              "recall_at_5": 0.6667
+              "recall_at_5": 1.0
             },
             "q26": {
               "mrr": 1.0,
@@ -1053,13 +795,13 @@
             },
             "q28": {
               "mrr": 1.0,
-              "recall_at_1": 0.3333,
+              "recall_at_1": 1.0,
               "recall_at_10": 1.0,
-              "recall_at_5": 0.6667
+              "recall_at_5": 1.0
             },
             "q30": {
               "mrr": 1.0,
-              "recall_at_1": 0.5,
+              "recall_at_1": 1.0,
               "recall_at_10": 1.0,
               "recall_at_5": 1.0
             },
@@ -1071,21 +813,15 @@
             },
             "q35": {
               "mrr": 1.0,
-              "recall_at_1": 0.3333,
+              "recall_at_1": 1.0,
               "recall_at_10": 1.0,
-              "recall_at_5": 0.6667
+              "recall_at_5": 1.0
             },
             "q37": {
               "mrr": 1.0,
-              "recall_at_1": 0.3333,
+              "recall_at_1": 0.5,
               "recall_at_10": 1.0,
-              "recall_at_5": 0.6667
-            },
-            "q38": {
-              "mrr": 1.0,
-              "recall_at_1": 0.25,
-              "recall_at_10": 0.75,
-              "recall_at_5": 0.25
+              "recall_at_5": 1.0
             },
             "q39": {
               "mrr": 1.0,
@@ -1094,9 +830,151 @@
               "recall_at_5": 1.0
             }
           },
-          "recall_at_1": 0.4153,
-          "recall_at_10": 0.9487,
-          "recall_at_5": 0.754
+          "recall_at_1": 0.5739,
+          "recall_at_10": 0.8125,
+          "recall_at_5": 0.7917
+        },
+        "clip": {
+          "mrr": 0.7803,
+          "n_queries_evaluated": 22,
+          "n_queries_skipped_no_relevant": 4,
+          "per_query": {
+            "q01": {
+              "mrr": 1.0,
+              "recall_at_1": 0.125,
+              "recall_at_10": 0.875,
+              "recall_at_5": 0.5
+            },
+            "q02": {
+              "mrr": 1.0,
+              "recall_at_1": 0.1667,
+              "recall_at_10": 1.0,
+              "recall_at_5": 0.8333
+            },
+            "q03": {
+              "mrr": 1.0,
+              "recall_at_1": 1.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q06": {
+              "mrr": 0.5,
+              "recall_at_1": 0.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 0.3333
+            },
+            "q07": {
+              "mrr": 1.0,
+              "recall_at_1": 0.3333,
+              "recall_at_10": 0.6667,
+              "recall_at_5": 0.6667
+            },
+            "q08": {
+              "mrr": 0.3333,
+              "recall_at_1": 0.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q09": {
+              "mrr": 0.0,
+              "recall_at_1": 0.0,
+              "recall_at_10": 0.0,
+              "recall_at_5": 0.0
+            },
+            "q14": {
+              "mrr": 0.5,
+              "recall_at_1": 0.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 0.5
+            },
+            "q16": {
+              "mrr": 0.5,
+              "recall_at_1": 0.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q17": {
+              "mrr": 1.0,
+              "recall_at_1": 0.3333,
+              "recall_at_10": 1.0,
+              "recall_at_5": 0.6667
+            },
+            "q18": {
+              "mrr": 1.0,
+              "recall_at_1": 1.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q19": {
+              "mrr": 1.0,
+              "recall_at_1": 0.3333,
+              "recall_at_10": 0.6667,
+              "recall_at_5": 0.6667
+            },
+            "q20": {
+              "mrr": 1.0,
+              "recall_at_1": 0.5,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q21": {
+              "mrr": 0.3333,
+              "recall_at_1": 0.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q25": {
+              "mrr": 1.0,
+              "recall_at_1": 1.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q26": {
+              "mrr": 1.0,
+              "recall_at_1": 1.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q28": {
+              "mrr": 0.5,
+              "recall_at_1": 0.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q30": {
+              "mrr": 1.0,
+              "recall_at_1": 1.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q33": {
+              "mrr": 1.0,
+              "recall_at_1": 1.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q35": {
+              "mrr": 0.5,
+              "recall_at_1": 0.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q37": {
+              "mrr": 1.0,
+              "recall_at_1": 0.5,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q39": {
+              "mrr": 1.0,
+              "recall_at_1": 1.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            }
+          },
+          "recall_at_1": 0.4223,
+          "recall_at_10": 0.9186,
+          "recall_at_5": 0.8258
         }
       }
     },
@@ -1107,39 +985,33 @@
         "claim_coverage": 1.0,
         "claim_coverage_definition": "claims with at least one obligation definitively checked / all claims",
         "decision_counts": {
-          "defer": 140,
-          "unverified": 110,
-          "verified": 10
+          "defer": 153,
+          "unverified": 107,
+          "verified": 0
         },
-        "false_admission_rate": 0.1,
+        "false_admission_rate": null,
         "false_admission_rate_definition": "verified results that are not relevant / verified results",
-        "false_rejection_rate": 0.8333,
+        "false_rejection_rate": 1.0,
         "false_rejection_rate_definition": "relevant results not verified / relevant results",
-        "n_relevant_results": 54,
+        "n_relevant_results": 36,
         "n_results": 260,
         "repair_attempts": 0,
         "repair_success_rate": null,
         "repair_successes": 0,
-        "unnecessary_deferral_rate": 0.3889,
+        "unnecessary_deferral_rate": 0.2778,
         "unnecessary_deferral_rate_definition": "relevant results deferred / relevant results",
         "unwarranted_claim_count": 0
       },
       "task": {
         "bm25": {
-          "mrr": 0.7844,
-          "n_queries_evaluated": 25,
-          "n_queries_skipped_no_relevant": 1,
+          "mrr": 0.6919,
+          "n_queries_evaluated": 22,
+          "n_queries_skipped_no_relevant": 4,
           "per_query": {
-            "adv01": {
-              "mrr": 0.5,
-              "recall_at_1": 0.0,
-              "recall_at_10": 1.0,
-              "recall_at_5": 1.0
-            },
             "q01": {
               "mrr": 0.1111,
               "recall_at_1": 0.0,
-              "recall_at_10": 0.5,
+              "recall_at_10": 0.125,
               "recall_at_5": 0.0
             },
             "q02": {
@@ -1150,289 +1022,117 @@
             },
             "q03": {
               "mrr": 1.0,
-              "recall_at_1": 0.5,
+              "recall_at_1": 1.0,
               "recall_at_10": 1.0,
               "recall_at_5": 1.0
             },
             "q06": {
               "mrr": 1.0,
-              "recall_at_1": 0.2,
-              "recall_at_10": 0.4,
-              "recall_at_5": 0.4
-            },
-            "q07": {
-              "mrr": 1.0,
               "recall_at_1": 0.3333,
-              "recall_at_10": 1.0,
-              "recall_at_5": 1.0
-            },
-            "q08": {
-              "mrr": 0.5,
-              "recall_at_1": 0.0,
-              "recall_at_10": 1.0,
-              "recall_at_5": 0.5
-            },
-            "q09": {
-              "mrr": 1.0,
-              "recall_at_1": 0.5,
-              "recall_at_10": 0.5,
-              "recall_at_5": 0.5
-            },
-            "q14": {
-              "mrr": 1.0,
-              "recall_at_1": 0.25,
-              "recall_at_10": 0.75,
-              "recall_at_5": 0.75
-            },
-            "q15": {
-              "mrr": 0.0,
-              "recall_at_1": 0.0,
-              "recall_at_10": 0.0,
-              "recall_at_5": 0.0
-            },
-            "q16": {
-              "mrr": 1.0,
-              "recall_at_1": 0.3333,
-              "recall_at_10": 1.0,
-              "recall_at_5": 0.6667
-            },
-            "q17": {
-              "mrr": 0.0,
-              "recall_at_1": 0.0,
-              "recall_at_10": 0.0,
-              "recall_at_5": 0.0
-            },
-            "q18": {
-              "mrr": 1.0,
-              "recall_at_1": 0.3333,
-              "recall_at_10": 0.6667,
-              "recall_at_5": 0.3333
-            },
-            "q19": {
-              "mrr": 1.0,
-              "recall_at_1": 0.2,
-              "recall_at_10": 0.8,
-              "recall_at_5": 0.6
-            },
-            "q20": {
-              "mrr": 1.0,
-              "recall_at_1": 0.25,
-              "recall_at_10": 1.0,
-              "recall_at_5": 0.75
-            },
-            "q21": {
-              "mrr": 1.0,
-              "recall_at_1": 0.2,
-              "recall_at_10": 0.8,
-              "recall_at_5": 0.6
-            },
-            "q25": {
-              "mrr": 1.0,
-              "recall_at_1": 0.3333,
-              "recall_at_10": 0.6667,
-              "recall_at_5": 0.6667
-            },
-            "q26": {
-              "mrr": 0.5,
-              "recall_at_1": 0.0,
-              "recall_at_10": 1.0,
-              "recall_at_5": 1.0
-            },
-            "q28": {
-              "mrr": 1.0,
-              "recall_at_1": 0.3333,
-              "recall_at_10": 0.6667,
-              "recall_at_5": 0.6667
-            },
-            "q30": {
-              "mrr": 1.0,
-              "recall_at_1": 0.5,
-              "recall_at_10": 1.0,
-              "recall_at_5": 0.5
-            },
-            "q33": {
-              "mrr": 1.0,
-              "recall_at_1": 1.0,
-              "recall_at_10": 1.0,
-              "recall_at_5": 1.0
-            },
-            "q35": {
-              "mrr": 1.0,
-              "recall_at_1": 0.3333,
-              "recall_at_10": 0.6667,
-              "recall_at_5": 0.6667
-            },
-            "q37": {
-              "mrr": 1.0,
-              "recall_at_1": 0.3333,
-              "recall_at_10": 1.0,
-              "recall_at_5": 0.6667
-            },
-            "q38": {
-              "mrr": 1.0,
-              "recall_at_1": 0.25,
-              "recall_at_10": 1.0,
-              "recall_at_5": 0.5
-            },
-            "q39": {
-              "mrr": 1.0,
-              "recall_at_1": 1.0,
-              "recall_at_10": 1.0,
-              "recall_at_5": 1.0
-            }
-          },
-          "recall_at_1": 0.2873,
-          "recall_at_10": 0.7367,
-          "recall_at_5": 0.5907
-        },
-        "clip": {
-          "mrr": 0.818,
-          "n_queries_evaluated": 25,
-          "n_queries_skipped_no_relevant": 1,
-          "per_query": {
-            "adv01": {
-              "mrr": 0.5,
-              "recall_at_1": 0.0,
-              "recall_at_10": 1.0,
-              "recall_at_5": 1.0
-            },
-            "q01": {
-              "mrr": 1.0,
-              "recall_at_1": 0.5,
-              "recall_at_10": 1.0,
-              "recall_at_5": 1.0
-            },
-            "q02": {
-              "mrr": 1.0,
-              "recall_at_1": 1.0,
-              "recall_at_10": 1.0,
-              "recall_at_5": 1.0
-            },
-            "q03": {
-              "mrr": 1.0,
-              "recall_at_1": 0.5,
-              "recall_at_10": 1.0,
-              "recall_at_5": 1.0
-            },
-            "q06": {
-              "mrr": 1.0,
-              "recall_at_1": 0.2,
-              "recall_at_10": 0.8,
-              "recall_at_5": 0.2
-            },
-            "q07": {
-              "mrr": 1.0,
-              "recall_at_1": 0.3333,
-              "recall_at_10": 1.0,
-              "recall_at_5": 1.0
-            },
-            "q08": {
-              "mrr": 0.3333,
-              "recall_at_1": 0.0,
-              "recall_at_10": 1.0,
-              "recall_at_5": 0.5
-            },
-            "q09": {
-              "mrr": 1.0,
-              "recall_at_1": 0.5,
-              "recall_at_10": 0.5,
-              "recall_at_5": 0.5
-            },
-            "q14": {
-              "mrr": 0.25,
-              "recall_at_1": 0.0,
-              "recall_at_10": 0.5,
-              "recall_at_5": 0.5
-            },
-            "q15": {
-              "mrr": 1.0,
-              "recall_at_1": 0.2,
-              "recall_at_10": 0.4,
-              "recall_at_5": 0.4
-            },
-            "q16": {
-              "mrr": 1.0,
-              "recall_at_1": 0.3333,
-              "recall_at_10": 1.0,
-              "recall_at_5": 0.6667
-            },
-            "q17": {
-              "mrr": 1.0,
-              "recall_at_1": 0.5,
-              "recall_at_10": 0.5,
-              "recall_at_5": 0.5
-            },
-            "q18": {
-              "mrr": 1.0,
-              "recall_at_1": 0.3333,
-              "recall_at_10": 0.6667,
-              "recall_at_5": 0.6667
-            },
-            "q19": {
-              "mrr": 0.3333,
-              "recall_at_1": 0.0,
-              "recall_at_10": 0.6,
-              "recall_at_5": 0.2
-            },
-            "q20": {
-              "mrr": 1.0,
-              "recall_at_1": 0.25,
-              "recall_at_10": 1.0,
-              "recall_at_5": 0.75
-            },
-            "q21": {
-              "mrr": 0.5,
-              "recall_at_1": 0.0,
-              "recall_at_10": 1.0,
-              "recall_at_5": 0.4
-            },
-            "q25": {
-              "mrr": 1.0,
-              "recall_at_1": 0.3333,
-              "recall_at_10": 1.0,
-              "recall_at_5": 0.6667
-            },
-            "q26": {
-              "mrr": 1.0,
-              "recall_at_1": 1.0,
-              "recall_at_10": 1.0,
-              "recall_at_5": 1.0
-            },
-            "q28": {
-              "mrr": 1.0,
-              "recall_at_1": 0.3333,
-              "recall_at_10": 1.0,
-              "recall_at_5": 0.6667
-            },
-            "q30": {
-              "mrr": 0.3333,
-              "recall_at_1": 0.0,
-              "recall_at_10": 0.5,
-              "recall_at_5": 0.5
-            },
-            "q33": {
-              "mrr": 1.0,
-              "recall_at_1": 1.0,
-              "recall_at_10": 1.0,
-              "recall_at_5": 1.0
-            },
-            "q35": {
-              "mrr": 0.2,
-              "recall_at_1": 0.0,
               "recall_at_10": 0.3333,
               "recall_at_5": 0.3333
             },
-            "q37": {
+            "q07": {
               "mrr": 1.0,
               "recall_at_1": 0.3333,
-              "recall_at_10": 0.6667,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q08": {
+              "mrr": 0.5,
+              "recall_at_1": 0.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q09": {
+              "mrr": 1.0,
+              "recall_at_1": 1.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q14": {
+              "mrr": 1.0,
+              "recall_at_1": 0.5,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q16": {
+              "mrr": 1.0,
+              "recall_at_1": 1.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q17": {
+              "mrr": 0.0,
+              "recall_at_1": 0.0,
+              "recall_at_10": 0.0,
+              "recall_at_5": 0.0
+            },
+            "q18": {
+              "mrr": 0.0,
+              "recall_at_1": 0.0,
+              "recall_at_10": 0.0,
+              "recall_at_5": 0.0
+            },
+            "q19": {
+              "mrr": 1.0,
+              "recall_at_1": 0.3333,
+              "recall_at_10": 1.0,
               "recall_at_5": 0.6667
             },
-            "q38": {
+            "q20": {
               "mrr": 1.0,
-              "recall_at_1": 0.25,
-              "recall_at_10": 0.75,
-              "recall_at_5": 0.25
+              "recall_at_1": 0.5,
+              "recall_at_10": 0.5,
+              "recall_at_5": 0.5
+            },
+            "q21": {
+              "mrr": 0.5,
+              "recall_at_1": 0.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q25": {
+              "mrr": 1.0,
+              "recall_at_1": 1.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q26": {
+              "mrr": 0.5,
+              "recall_at_1": 0.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q28": {
+              "mrr": 1.0,
+              "recall_at_1": 1.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q30": {
+              "mrr": 0.1111,
+              "recall_at_1": 0.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 0.0
+            },
+            "q33": {
+              "mrr": 1.0,
+              "recall_at_1": 1.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q35": {
+              "mrr": 0.5,
+              "recall_at_1": 0.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q37": {
+              "mrr": 1.0,
+              "recall_at_1": 0.5,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
             },
             "q39": {
               "mrr": 1.0,
@@ -1441,9 +1141,151 @@
               "recall_at_5": 1.0
             }
           },
-          "recall_at_1": 0.356,
-          "recall_at_10": 0.8087,
-          "recall_at_5": 0.6547
+          "recall_at_1": 0.4318,
+          "recall_at_10": 0.7708,
+          "recall_at_5": 0.7045
+        },
+        "clip": {
+          "mrr": 0.6191,
+          "n_queries_evaluated": 22,
+          "n_queries_skipped_no_relevant": 4,
+          "per_query": {
+            "q01": {
+              "mrr": 1.0,
+              "recall_at_1": 0.125,
+              "recall_at_10": 0.75,
+              "recall_at_5": 0.5
+            },
+            "q02": {
+              "mrr": 1.0,
+              "recall_at_1": 0.1667,
+              "recall_at_10": 1.0,
+              "recall_at_5": 0.8333
+            },
+            "q03": {
+              "mrr": 1.0,
+              "recall_at_1": 1.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q06": {
+              "mrr": 0.1111,
+              "recall_at_1": 0.0,
+              "recall_at_10": 0.3333,
+              "recall_at_5": 0.0
+            },
+            "q07": {
+              "mrr": 1.0,
+              "recall_at_1": 0.3333,
+              "recall_at_10": 1.0,
+              "recall_at_5": 0.6667
+            },
+            "q08": {
+              "mrr": 0.3333,
+              "recall_at_1": 0.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q09": {
+              "mrr": 0.0,
+              "recall_at_1": 0.0,
+              "recall_at_10": 0.0,
+              "recall_at_5": 0.0
+            },
+            "q14": {
+              "mrr": 0.2,
+              "recall_at_1": 0.0,
+              "recall_at_10": 0.5,
+              "recall_at_5": 0.5
+            },
+            "q16": {
+              "mrr": 0.3333,
+              "recall_at_1": 0.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q17": {
+              "mrr": 1.0,
+              "recall_at_1": 0.3333,
+              "recall_at_10": 0.6667,
+              "recall_at_5": 0.6667
+            },
+            "q18": {
+              "mrr": 1.0,
+              "recall_at_1": 1.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q19": {
+              "mrr": 0.3333,
+              "recall_at_1": 0.0,
+              "recall_at_10": 0.6667,
+              "recall_at_5": 0.3333
+            },
+            "q20": {
+              "mrr": 0.5,
+              "recall_at_1": 0.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q21": {
+              "mrr": 0.1429,
+              "recall_at_1": 0.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 0.0
+            },
+            "q25": {
+              "mrr": 1.0,
+              "recall_at_1": 1.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q26": {
+              "mrr": 1.0,
+              "recall_at_1": 1.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q28": {
+              "mrr": 0.3333,
+              "recall_at_1": 0.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q30": {
+              "mrr": 0.3333,
+              "recall_at_1": 0.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q33": {
+              "mrr": 1.0,
+              "recall_at_1": 1.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q35": {
+              "mrr": 0.0,
+              "recall_at_1": 0.0,
+              "recall_at_10": 0.0,
+              "recall_at_5": 0.0
+            },
+            "q37": {
+              "mrr": 1.0,
+              "recall_at_1": 0.5,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            },
+            "q39": {
+              "mrr": 1.0,
+              "recall_at_1": 1.0,
+              "recall_at_10": 1.0,
+              "recall_at_5": 1.0
+            }
+          },
+          "recall_at_1": 0.339,
+          "recall_at_10": 0.8144,
+          "recall_at_5": 0.7045
         }
       }
     }
@@ -1463,393 +1305,373 @@
     5,
     10
   ],
-  "labels_note": "DRAFT labels (source=draft_auto, pooled from CLIP and BM25 top-10): metrics are provisional and biased toward the two systems",
-  "labels_status": "draft",
+  "labels_note": "manual labels",
+  "labels_status": "manual",
   "split": "test",
   "threshold_sensitivity": {
-    "n_relevant_results": 66,
+    "n_relevant_results": 41,
     "n_results": 260,
     "note": "analysis only: the operating thresholds are chosen on the validation split, never on this table",
-    "operating_verify_threshold": 0.14,
+    "operating_verify_threshold": 0.25,
     "rows": [
       {
-        "admitted": 122,
-        "false_admission_rate": 0.5328,
-        "false_admissions": 65,
-        "false_rejection_rate": 0.1364,
-        "is_operating_point": false,
-        "relevant_admitted": 57,
-        "relevant_not_admitted": 9,
-        "verify_threshold": 0.085
-      },
-      {
-        "admitted": 117,
-        "false_admission_rate": 0.5128,
-        "false_admissions": 60,
-        "false_rejection_rate": 0.1364,
-        "is_operating_point": false,
-        "relevant_admitted": 57,
-        "relevant_not_admitted": 9,
-        "verify_threshold": 0.0875
-      },
-      {
         "admitted": 115,
-        "false_admission_rate": 0.513,
-        "false_admissions": 59,
-        "false_rejection_rate": 0.1515,
+        "false_admission_rate": 0.6522,
+        "false_admissions": 75,
+        "false_rejection_rate": 0.0244,
         "is_operating_point": false,
-        "relevant_admitted": 56,
-        "relevant_not_admitted": 10,
+        "relevant_admitted": 40,
+        "relevant_not_admitted": 1,
         "verify_threshold": 0.09
       },
       {
         "admitted": 113,
-        "false_admission_rate": 0.5133,
-        "false_admissions": 58,
-        "false_rejection_rate": 0.1667,
+        "false_admission_rate": 0.646,
+        "false_admissions": 73,
+        "false_rejection_rate": 0.0244,
         "is_operating_point": false,
-        "relevant_admitted": 55,
-        "relevant_not_admitted": 11,
+        "relevant_admitted": 40,
+        "relevant_not_admitted": 1,
         "verify_threshold": 0.0925
       },
       {
         "admitted": 110,
-        "false_admission_rate": 0.5091,
-        "false_admissions": 56,
-        "false_rejection_rate": 0.1818,
+        "false_admission_rate": 0.6455,
+        "false_admissions": 71,
+        "false_rejection_rate": 0.0488,
         "is_operating_point": false,
-        "relevant_admitted": 54,
-        "relevant_not_admitted": 12,
+        "relevant_admitted": 39,
+        "relevant_not_admitted": 2,
         "verify_threshold": 0.095
       },
       {
         "admitted": 105,
-        "false_admission_rate": 0.5048,
-        "false_admissions": 53,
-        "false_rejection_rate": 0.2121,
+        "false_admission_rate": 0.6381,
+        "false_admissions": 67,
+        "false_rejection_rate": 0.0732,
         "is_operating_point": false,
-        "relevant_admitted": 52,
-        "relevant_not_admitted": 14,
+        "relevant_admitted": 38,
+        "relevant_not_admitted": 3,
         "verify_threshold": 0.0975
       },
       {
         "admitted": 99,
-        "false_admission_rate": 0.5152,
-        "false_admissions": 51,
-        "false_rejection_rate": 0.2727,
+        "false_admission_rate": 0.6162,
+        "false_admissions": 61,
+        "false_rejection_rate": 0.0732,
         "is_operating_point": false,
-        "relevant_admitted": 48,
-        "relevant_not_admitted": 18,
+        "relevant_admitted": 38,
+        "relevant_not_admitted": 3,
         "verify_threshold": 0.1
       },
       {
         "admitted": 94,
-        "false_admission_rate": 0.5,
-        "false_admissions": 47,
-        "false_rejection_rate": 0.2879,
+        "false_admission_rate": 0.6064,
+        "false_admissions": 57,
+        "false_rejection_rate": 0.0976,
         "is_operating_point": false,
-        "relevant_admitted": 47,
-        "relevant_not_admitted": 19,
+        "relevant_admitted": 37,
+        "relevant_not_admitted": 4,
         "verify_threshold": 0.1025
       },
       {
         "admitted": 86,
-        "false_admission_rate": 0.5,
-        "false_admissions": 43,
-        "false_rejection_rate": 0.3485,
+        "false_admission_rate": 0.5814,
+        "false_admissions": 50,
+        "false_rejection_rate": 0.122,
         "is_operating_point": false,
-        "relevant_admitted": 43,
-        "relevant_not_admitted": 23,
+        "relevant_admitted": 36,
+        "relevant_not_admitted": 5,
         "verify_threshold": 0.105
       },
       {
         "admitted": 80,
-        "false_admission_rate": 0.475,
-        "false_admissions": 38,
-        "false_rejection_rate": 0.3636,
+        "false_admission_rate": 0.55,
+        "false_admissions": 44,
+        "false_rejection_rate": 0.122,
         "is_operating_point": false,
-        "relevant_admitted": 42,
-        "relevant_not_admitted": 24,
+        "relevant_admitted": 36,
+        "relevant_not_admitted": 5,
         "verify_threshold": 0.1075
       },
       {
         "admitted": 77,
-        "false_admission_rate": 0.4675,
-        "false_admissions": 36,
-        "false_rejection_rate": 0.3788,
+        "false_admission_rate": 0.5455,
+        "false_admissions": 42,
+        "false_rejection_rate": 0.1463,
         "is_operating_point": false,
-        "relevant_admitted": 41,
-        "relevant_not_admitted": 25,
+        "relevant_admitted": 35,
+        "relevant_not_admitted": 6,
         "verify_threshold": 0.11
       },
       {
         "admitted": 69,
-        "false_admission_rate": 0.4348,
-        "false_admissions": 30,
-        "false_rejection_rate": 0.4091,
+        "false_admission_rate": 0.5362,
+        "false_admissions": 37,
+        "false_rejection_rate": 0.2195,
         "is_operating_point": false,
-        "relevant_admitted": 39,
-        "relevant_not_admitted": 27,
+        "relevant_admitted": 32,
+        "relevant_not_admitted": 9,
         "verify_threshold": 0.1125
       },
       {
         "admitted": 65,
-        "false_admission_rate": 0.4308,
-        "false_admissions": 28,
-        "false_rejection_rate": 0.4394,
+        "false_admission_rate": 0.5385,
+        "false_admissions": 35,
+        "false_rejection_rate": 0.2683,
         "is_operating_point": false,
-        "relevant_admitted": 37,
-        "relevant_not_admitted": 29,
+        "relevant_admitted": 30,
+        "relevant_not_admitted": 11,
         "verify_threshold": 0.115
       },
       {
         "admitted": 56,
-        "false_admission_rate": 0.4107,
-        "false_admissions": 23,
-        "false_rejection_rate": 0.5,
+        "false_admission_rate": 0.5714,
+        "false_admissions": 32,
+        "false_rejection_rate": 0.4146,
         "is_operating_point": false,
-        "relevant_admitted": 33,
-        "relevant_not_admitted": 33,
+        "relevant_admitted": 24,
+        "relevant_not_admitted": 17,
         "verify_threshold": 0.1175
       },
       {
         "admitted": 52,
-        "false_admission_rate": 0.3654,
-        "false_admissions": 19,
-        "false_rejection_rate": 0.5,
+        "false_admission_rate": 0.5577,
+        "false_admissions": 29,
+        "false_rejection_rate": 0.439,
         "is_operating_point": false,
-        "relevant_admitted": 33,
-        "relevant_not_admitted": 33,
+        "relevant_admitted": 23,
+        "relevant_not_admitted": 18,
         "verify_threshold": 0.12
       },
       {
         "admitted": 50,
-        "false_admission_rate": 0.38,
-        "false_admissions": 19,
-        "false_rejection_rate": 0.5303,
+        "false_admission_rate": 0.56,
+        "false_admissions": 28,
+        "false_rejection_rate": 0.4634,
         "is_operating_point": false,
-        "relevant_admitted": 31,
-        "relevant_not_admitted": 35,
+        "relevant_admitted": 22,
+        "relevant_not_admitted": 19,
         "verify_threshold": 0.1225
       },
       {
         "admitted": 43,
-        "false_admission_rate": 0.3256,
-        "false_admissions": 14,
-        "false_rejection_rate": 0.5606,
+        "false_admission_rate": 0.5349,
+        "false_admissions": 23,
+        "false_rejection_rate": 0.5122,
         "is_operating_point": false,
-        "relevant_admitted": 29,
-        "relevant_not_admitted": 37,
+        "relevant_admitted": 20,
+        "relevant_not_admitted": 21,
         "verify_threshold": 0.125
       },
       {
         "admitted": 38,
-        "false_admission_rate": 0.3421,
-        "false_admissions": 13,
-        "false_rejection_rate": 0.6212,
+        "false_admission_rate": 0.5,
+        "false_admissions": 19,
+        "false_rejection_rate": 0.5366,
         "is_operating_point": false,
-        "relevant_admitted": 25,
-        "relevant_not_admitted": 41,
+        "relevant_admitted": 19,
+        "relevant_not_admitted": 22,
         "verify_threshold": 0.1275
       },
       {
         "admitted": 33,
-        "false_admission_rate": 0.2727,
-        "false_admissions": 9,
-        "false_rejection_rate": 0.6364,
+        "false_admission_rate": 0.5152,
+        "false_admissions": 17,
+        "false_rejection_rate": 0.6098,
         "is_operating_point": false,
-        "relevant_admitted": 24,
-        "relevant_not_admitted": 42,
+        "relevant_admitted": 16,
+        "relevant_not_admitted": 25,
         "verify_threshold": 0.13
       },
       {
         "admitted": 30,
-        "false_admission_rate": 0.2333,
-        "false_admissions": 7,
-        "false_rejection_rate": 0.6515,
+        "false_admission_rate": 0.5333,
+        "false_admissions": 16,
+        "false_rejection_rate": 0.6585,
         "is_operating_point": false,
-        "relevant_admitted": 23,
-        "relevant_not_admitted": 43,
+        "relevant_admitted": 14,
+        "relevant_not_admitted": 27,
         "verify_threshold": 0.1325
       },
       {
         "admitted": 29,
-        "false_admission_rate": 0.2069,
-        "false_admissions": 6,
-        "false_rejection_rate": 0.6515,
+        "false_admission_rate": 0.5172,
+        "false_admissions": 15,
+        "false_rejection_rate": 0.6585,
         "is_operating_point": false,
-        "relevant_admitted": 23,
-        "relevant_not_admitted": 43,
+        "relevant_admitted": 14,
+        "relevant_not_admitted": 27,
         "verify_threshold": 0.135
       },
       {
         "admitted": 27,
-        "false_admission_rate": 0.2222,
-        "false_admissions": 6,
-        "false_rejection_rate": 0.6818,
+        "false_admission_rate": 0.5185,
+        "false_admissions": 14,
+        "false_rejection_rate": 0.6829,
         "is_operating_point": false,
-        "relevant_admitted": 21,
-        "relevant_not_admitted": 45,
+        "relevant_admitted": 13,
+        "relevant_not_admitted": 28,
         "verify_threshold": 0.1375
       },
       {
         "admitted": 24,
-        "false_admission_rate": 0.2083,
-        "false_admissions": 5,
-        "false_rejection_rate": 0.7121,
-        "is_operating_point": true,
-        "relevant_admitted": 19,
-        "relevant_not_admitted": 47,
+        "false_admission_rate": 0.5,
+        "false_admissions": 12,
+        "false_rejection_rate": 0.7073,
+        "is_operating_point": false,
+        "relevant_admitted": 12,
+        "relevant_not_admitted": 29,
         "verify_threshold": 0.14
       },
       {
         "admitted": 21,
-        "false_admission_rate": 0.1905,
-        "false_admissions": 4,
-        "false_rejection_rate": 0.7424,
+        "false_admission_rate": 0.4762,
+        "false_admissions": 10,
+        "false_rejection_rate": 0.7317,
         "is_operating_point": false,
-        "relevant_admitted": 17,
-        "relevant_not_admitted": 49,
+        "relevant_admitted": 11,
+        "relevant_not_admitted": 30,
         "verify_threshold": 0.1425
       },
       {
         "admitted": 15,
-        "false_admission_rate": 0.2,
-        "false_admissions": 3,
-        "false_rejection_rate": 0.8182,
+        "false_admission_rate": 0.4,
+        "false_admissions": 6,
+        "false_rejection_rate": 0.7805,
         "is_operating_point": false,
-        "relevant_admitted": 12,
-        "relevant_not_admitted": 54,
+        "relevant_admitted": 9,
+        "relevant_not_admitted": 32,
         "verify_threshold": 0.145
       },
       {
         "admitted": 14,
-        "false_admission_rate": 0.2143,
-        "false_admissions": 3,
-        "false_rejection_rate": 0.8333,
+        "false_admission_rate": 0.4286,
+        "false_admissions": 6,
+        "false_rejection_rate": 0.8049,
         "is_operating_point": false,
-        "relevant_admitted": 11,
-        "relevant_not_admitted": 55,
+        "relevant_admitted": 8,
+        "relevant_not_admitted": 33,
         "verify_threshold": 0.1475
       },
       {
         "admitted": 11,
-        "false_admission_rate": 0.2727,
-        "false_admissions": 3,
-        "false_rejection_rate": 0.8788,
+        "false_admission_rate": 0.3636,
+        "false_admissions": 4,
+        "false_rejection_rate": 0.8293,
         "is_operating_point": false,
-        "relevant_admitted": 8,
-        "relevant_not_admitted": 58,
+        "relevant_admitted": 7,
+        "relevant_not_admitted": 34,
         "verify_threshold": 0.15
       },
       {
         "admitted": 9,
-        "false_admission_rate": 0.1111,
-        "false_admissions": 1,
-        "false_rejection_rate": 0.8788,
+        "false_admission_rate": 0.2222,
+        "false_admissions": 2,
+        "false_rejection_rate": 0.8293,
         "is_operating_point": false,
-        "relevant_admitted": 8,
-        "relevant_not_admitted": 58,
+        "relevant_admitted": 7,
+        "relevant_not_admitted": 34,
         "verify_threshold": 0.1525
       },
       {
         "admitted": 8,
-        "false_admission_rate": 0.125,
-        "false_admissions": 1,
-        "false_rejection_rate": 0.8939,
+        "false_admission_rate": 0.25,
+        "false_admissions": 2,
+        "false_rejection_rate": 0.8537,
         "is_operating_point": false,
-        "relevant_admitted": 7,
-        "relevant_not_admitted": 59,
+        "relevant_admitted": 6,
+        "relevant_not_admitted": 35,
         "verify_threshold": 0.155
       },
       {
         "admitted": 7,
         "false_admission_rate": 0.1429,
         "false_admissions": 1,
-        "false_rejection_rate": 0.9091,
+        "false_rejection_rate": 0.8537,
         "is_operating_point": false,
         "relevant_admitted": 6,
-        "relevant_not_admitted": 60,
+        "relevant_not_admitted": 35,
         "verify_threshold": 0.1575
       },
       {
         "admitted": 6,
-        "false_admission_rate": 0.1667,
-        "false_admissions": 1,
-        "false_rejection_rate": 0.9242,
+        "false_admission_rate": 0.0,
+        "false_admissions": 0,
+        "false_rejection_rate": 0.8537,
         "is_operating_point": false,
-        "relevant_admitted": 5,
-        "relevant_not_admitted": 61,
+        "relevant_admitted": 6,
+        "relevant_not_admitted": 35,
         "verify_threshold": 0.16
       },
       {
         "admitted": 5,
         "false_admission_rate": 0.0,
         "false_admissions": 0,
-        "false_rejection_rate": 0.9242,
+        "false_rejection_rate": 0.878,
         "is_operating_point": false,
         "relevant_admitted": 5,
-        "relevant_not_admitted": 61,
+        "relevant_not_admitted": 36,
         "verify_threshold": 0.1625
       },
       {
         "admitted": 4,
         "false_admission_rate": 0.0,
         "false_admissions": 0,
-        "false_rejection_rate": 0.9394,
+        "false_rejection_rate": 0.9024,
         "is_operating_point": false,
         "relevant_admitted": 4,
-        "relevant_not_admitted": 62,
+        "relevant_not_admitted": 37,
         "verify_threshold": 0.165
       },
       {
         "admitted": 3,
         "false_admission_rate": 0.0,
         "false_admissions": 0,
-        "false_rejection_rate": 0.9545,
+        "false_rejection_rate": 0.9268,
         "is_operating_point": false,
         "relevant_admitted": 3,
-        "relevant_not_admitted": 63,
+        "relevant_not_admitted": 38,
         "verify_threshold": 0.1675
       },
       {
         "admitted": 3,
         "false_admission_rate": 0.0,
         "false_admissions": 0,
-        "false_rejection_rate": 0.9545,
+        "false_rejection_rate": 0.9268,
         "is_operating_point": false,
         "relevant_admitted": 3,
-        "relevant_not_admitted": 63,
+        "relevant_not_admitted": 38,
         "verify_threshold": 0.17
       },
       {
         "admitted": 2,
         "false_admission_rate": 0.0,
         "false_admissions": 0,
-        "false_rejection_rate": 0.9697,
+        "false_rejection_rate": 0.9512,
         "is_operating_point": false,
         "relevant_admitted": 2,
-        "relevant_not_admitted": 64,
+        "relevant_not_admitted": 39,
         "verify_threshold": 0.1725
       },
       {
         "admitted": 1,
         "false_admission_rate": 0.0,
         "false_admissions": 0,
-        "false_rejection_rate": 0.9848,
+        "false_rejection_rate": 0.9756,
         "is_operating_point": false,
         "relevant_admitted": 1,
-        "relevant_not_admitted": 65,
+        "relevant_not_admitted": 40,
         "verify_threshold": 0.175
       },
       {
         "admitted": 1,
         "false_admission_rate": 0.0,
         "false_admissions": 0,
-        "false_rejection_rate": 0.9848,
+        "false_rejection_rate": 0.9756,
         "is_operating_point": false,
         "relevant_admitted": 1,
-        "relevant_not_admitted": 65,
+        "relevant_not_admitted": 40,
         "verify_threshold": 0.1775
       },
       {
@@ -1859,7 +1681,7 @@
         "false_rejection_rate": 1.0,
         "is_operating_point": false,
         "relevant_admitted": 0,
-        "relevant_not_admitted": 66,
+        "relevant_not_admitted": 41,
         "verify_threshold": 0.18
       },
       {
@@ -1869,7 +1691,7 @@
         "false_rejection_rate": 1.0,
         "is_operating_point": false,
         "relevant_admitted": 0,
-        "relevant_not_admitted": 66,
+        "relevant_not_admitted": 41,
         "verify_threshold": 0.1825
       },
       {
@@ -1879,7 +1701,7 @@
         "false_rejection_rate": 1.0,
         "is_operating_point": false,
         "relevant_admitted": 0,
-        "relevant_not_admitted": 66,
+        "relevant_not_admitted": 41,
         "verify_threshold": 0.185
       },
       {
@@ -1889,7 +1711,7 @@
         "false_rejection_rate": 1.0,
         "is_operating_point": false,
         "relevant_admitted": 0,
-        "relevant_not_admitted": 66,
+        "relevant_not_admitted": 41,
         "verify_threshold": 0.1875
       },
       {
@@ -1899,7 +1721,7 @@
         "false_rejection_rate": 1.0,
         "is_operating_point": false,
         "relevant_admitted": 0,
-        "relevant_not_admitted": 66,
+        "relevant_not_admitted": 41,
         "verify_threshold": 0.19
       },
       {
@@ -1909,7 +1731,7 @@
         "false_rejection_rate": 1.0,
         "is_operating_point": false,
         "relevant_admitted": 0,
-        "relevant_not_admitted": 66,
+        "relevant_not_admitted": 41,
         "verify_threshold": 0.1925
       },
       {
@@ -1919,7 +1741,7 @@
         "false_rejection_rate": 1.0,
         "is_operating_point": false,
         "relevant_admitted": 0,
-        "relevant_not_admitted": 66,
+        "relevant_not_admitted": 41,
         "verify_threshold": 0.195
       },
       {
@@ -1929,7 +1751,7 @@
         "false_rejection_rate": 1.0,
         "is_operating_point": false,
         "relevant_admitted": 0,
-        "relevant_not_admitted": 66,
+        "relevant_not_admitted": 41,
         "verify_threshold": 0.1975
       },
       {
@@ -1939,7 +1761,7 @@
         "false_rejection_rate": 1.0,
         "is_operating_point": false,
         "relevant_admitted": 0,
-        "relevant_not_admitted": 66,
+        "relevant_not_admitted": 41,
         "verify_threshold": 0.2
       },
       {
@@ -1949,7 +1771,7 @@
         "false_rejection_rate": 1.0,
         "is_operating_point": false,
         "relevant_admitted": 0,
-        "relevant_not_admitted": 66,
+        "relevant_not_admitted": 41,
         "verify_threshold": 0.2025
       },
       {
@@ -1959,7 +1781,7 @@
         "false_rejection_rate": 1.0,
         "is_operating_point": false,
         "relevant_admitted": 0,
-        "relevant_not_admitted": 66,
+        "relevant_not_admitted": 41,
         "verify_threshold": 0.205
       },
       {
@@ -1969,7 +1791,7 @@
         "false_rejection_rate": 1.0,
         "is_operating_point": false,
         "relevant_admitted": 0,
-        "relevant_not_admitted": 66,
+        "relevant_not_admitted": 41,
         "verify_threshold": 0.2075
       },
       {
@@ -1979,7 +1801,7 @@
         "false_rejection_rate": 1.0,
         "is_operating_point": false,
         "relevant_admitted": 0,
-        "relevant_not_admitted": 66,
+        "relevant_not_admitted": 41,
         "verify_threshold": 0.21
       },
       {
@@ -1989,7 +1811,7 @@
         "false_rejection_rate": 1.0,
         "is_operating_point": false,
         "relevant_admitted": 0,
-        "relevant_not_admitted": 66,
+        "relevant_not_admitted": 41,
         "verify_threshold": 0.2125
       },
       {
@@ -1999,7 +1821,7 @@
         "false_rejection_rate": 1.0,
         "is_operating_point": false,
         "relevant_admitted": 0,
-        "relevant_not_admitted": 66,
+        "relevant_not_admitted": 41,
         "verify_threshold": 0.215
       },
       {
@@ -2009,7 +1831,7 @@
         "false_rejection_rate": 1.0,
         "is_operating_point": false,
         "relevant_admitted": 0,
-        "relevant_not_admitted": 66,
+        "relevant_not_admitted": 41,
         "verify_threshold": 0.2175
       },
       {
@@ -2019,7 +1841,7 @@
         "false_rejection_rate": 1.0,
         "is_operating_point": false,
         "relevant_admitted": 0,
-        "relevant_not_admitted": 66,
+        "relevant_not_admitted": 41,
         "verify_threshold": 0.22
       },
       {
@@ -2029,7 +1851,7 @@
         "false_rejection_rate": 1.0,
         "is_operating_point": false,
         "relevant_admitted": 0,
-        "relevant_not_admitted": 66,
+        "relevant_not_admitted": 41,
         "verify_threshold": 0.2225
       },
       {
@@ -2039,7 +1861,7 @@
         "false_rejection_rate": 1.0,
         "is_operating_point": false,
         "relevant_admitted": 0,
-        "relevant_not_admitted": 66,
+        "relevant_not_admitted": 41,
         "verify_threshold": 0.225
       },
       {
@@ -2049,7 +1871,7 @@
         "false_rejection_rate": 1.0,
         "is_operating_point": false,
         "relevant_admitted": 0,
-        "relevant_not_admitted": 66,
+        "relevant_not_admitted": 41,
         "verify_threshold": 0.2275
       },
       {
@@ -2059,7 +1881,7 @@
         "false_rejection_rate": 1.0,
         "is_operating_point": false,
         "relevant_admitted": 0,
-        "relevant_not_admitted": 66,
+        "relevant_not_admitted": 41,
         "verify_threshold": 0.23
       },
       {
@@ -2069,7 +1891,7 @@
         "false_rejection_rate": 1.0,
         "is_operating_point": false,
         "relevant_admitted": 0,
-        "relevant_not_admitted": 66,
+        "relevant_not_admitted": 41,
         "verify_threshold": 0.2325
       },
       {
@@ -2079,7 +1901,7 @@
         "false_rejection_rate": 1.0,
         "is_operating_point": false,
         "relevant_admitted": 0,
-        "relevant_not_admitted": 66,
+        "relevant_not_admitted": 41,
         "verify_threshold": 0.235
       },
       {
@@ -2089,7 +1911,7 @@
         "false_rejection_rate": 1.0,
         "is_operating_point": false,
         "relevant_admitted": 0,
-        "relevant_not_admitted": 66,
+        "relevant_not_admitted": 41,
         "verify_threshold": 0.2375
       },
       {
@@ -2099,7 +1921,7 @@
         "false_rejection_rate": 1.0,
         "is_operating_point": false,
         "relevant_admitted": 0,
-        "relevant_not_admitted": 66,
+        "relevant_not_admitted": 41,
         "verify_threshold": 0.24
       },
       {
@@ -2109,7 +1931,7 @@
         "false_rejection_rate": 1.0,
         "is_operating_point": false,
         "relevant_admitted": 0,
-        "relevant_not_admitted": 66,
+        "relevant_not_admitted": 41,
         "verify_threshold": 0.2425
       },
       {
@@ -2119,7 +1941,7 @@
         "false_rejection_rate": 1.0,
         "is_operating_point": false,
         "relevant_admitted": 0,
-        "relevant_not_admitted": 66,
+        "relevant_not_admitted": 41,
         "verify_threshold": 0.245
       },
       {
@@ -2129,7 +1951,7 @@
         "false_rejection_rate": 1.0,
         "is_operating_point": false,
         "relevant_admitted": 0,
-        "relevant_not_admitted": 66,
+        "relevant_not_admitted": 41,
         "verify_threshold": 0.2475
       },
       {
@@ -2137,13 +1959,13 @@
         "false_admission_rate": null,
         "false_admissions": 0,
         "false_rejection_rate": 1.0,
-        "is_operating_point": false,
+        "is_operating_point": true,
         "relevant_admitted": 0,
-        "relevant_not_admitted": 66,
+        "relevant_not_admitted": 41,
         "verify_threshold": 0.25
       }
     ],
-    "suggest_threshold": 0.085
+    "suggest_threshold": 0.09
   },
   "unjudged_policy": "unjudged results count as non-relevant",
   "unwarranted_claim_count_total": 0
