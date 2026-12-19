@@ -20,6 +20,22 @@ obligation fails. The gate asserts this and the tests check it exhaustively.
 
 Everything runs on **CPU only, offline after setup, with no paid APIs and no accounts**.
 
+> **Status on December 18, 2026: manual labels are in, and the gate currently verifies nothing.**
+> All 701 pooled pairs are now labeled by hand (`data/queries/qrels.jsonl`, `labels_status = manual`),
+> and the committed evidence in `experiments/` is from a run on those labels. The manual labels are
+> stricter than the drafts (30 instead of 50 relevant results in the validation top-10 lists). On
+> them, no score threshold reaches the calibration target of a false admission rate of 0.20 or
+> less on validation. At the earlier threshold of 0.14, only 9 of 22 admitted validation results
+> are relevant. The calibration rule then falls back to its most conservative value (verify =
+> 0.25), so the test split has 0 verified results, 179 unverified and 81 deferred. Retrieval on the
+> test split with manual labels: CLIP Recall@1 0.42, Recall@10 0.92, MRR 0.78, and BM25 Recall@1
+> 0.57, Recall@10 0.81, MRR 0.83 (22 queries with at least one relevant result).
+>
+> Every table in section 6 that compares verified counts, false admission rates or false rejection
+> rates was measured on the **draft** labels before this date. Those tables are kept as a record of
+> how each design choice was made, and they no longer describe the committed run. The measured
+> results of the committed run are in [experiments/cpu/summary.md](experiments/cpu/summary.md).
+
 ---
 
 ## 1. Clean install (Python 3.11, CPU-only torch)
